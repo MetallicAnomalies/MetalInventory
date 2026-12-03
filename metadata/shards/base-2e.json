@@ -1356,6 +1356,24 @@
     ]
   },
   {
+    "normalizedName": "deathdescends",
+    "displayName": "Death Descends",
+    "albums": [
+      {
+        "name": "1379",
+        "year": "2026",
+        "genres": [
+          "Depressive Metal",
+          "Post-Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Depressive Metal",
+      "Post-Black Metal"
+    ]
+  },
+  {
     "normalizedName": "departe",
     "displayName": "Départe",
     "origin": "AU",
@@ -4032,6 +4050,24 @@
     ]
   },
   {
+    "normalizedName": "pacification",
+    "displayName": "Pacification",
+    "albums": [
+      {
+        "name": "The Sorrow Of Youth",
+        "year": "2026",
+        "genres": [
+          "Depressive Metal",
+          "Post-Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Depressive Metal",
+      "Post-Black Metal"
+    ]
+  },
+  {
     "normalizedName": "panzerfaust",
     "displayName": "Panzerfaust",
     "origin": "CA",
@@ -4137,6 +4173,22 @@
     ]
   },
   {
+    "normalizedName": "permafrost",
+    "displayName": "Permafrost",
+    "albums": [
+      {
+        "name": "Cold Winds Eternal",
+        "year": "2026",
+        "genres": [
+          "Melodic Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Melodic Death Metal"
+    ]
+  },
+  {
     "normalizedName": "pharmacist",
     "displayName": "Pharmacist",
     "albums": [
@@ -4219,10 +4271,18 @@
         "genres": [
           "Heavy Metal"
         ]
+      },
+      {
+        "name": "The Epic and Wild Adventure of the Killer Singer Chapter One: The Darker Side of the Moon",
+        "year": "2027",
+        "genres": [
+          "Thrash Metal"
+        ]
       }
     ],
     "tags": [
-      "Heavy Metal"
+      "Heavy Metal",
+      "Thrash Metal"
     ]
   },
   {

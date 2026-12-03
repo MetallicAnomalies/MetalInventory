@@ -2169,10 +2169,20 @@
         "genres": [
           "Symphonic Black Metal"
         ]
+      },
+      {
+        "name": "Heute: Krake",
+        "year": "2026",
+        "genres": [
+          "Doom Metal",
+          "Stoner Metal"
+        ]
       }
     ],
     "tags": [
-      "Symphonic Black Metal"
+      "Symphonic Black Metal",
+      "Doom Metal",
+      "Stoner Metal"
     ]
   },
   {
@@ -3104,6 +3114,22 @@
     ],
     "tags": [
       "Industrial Black Metal"
+    ]
+  },
+  {
+    "normalizedName": "nattesorg",
+    "displayName": "Nattesorg",
+    "albums": [
+      {
+        "name": "Tilgivelse for synder i Jesu Kristi navn",
+        "year": "2026",
+        "genres": [
+          "Black Metal, Various"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal, Various"
     ]
   },
   {

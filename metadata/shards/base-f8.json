@@ -1160,6 +1160,24 @@
     ]
   },
   {
+    "normalizedName": "chokeholdpolicy",
+    "displayName": "Chokehold Policy",
+    "albums": [
+      {
+        "name": "No Kings",
+        "year": "2026",
+        "genres": [
+          "Death Metal",
+          "Thrash Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Death Metal",
+      "Thrash Metal"
+    ]
+  },
+  {
     "normalizedName": "churchofthecosmicskull",
     "displayName": "Church Of The Cosmic Skull",
     "albums": [
@@ -2763,10 +2781,20 @@
         "genres": [
           "Gothic Doom Metal"
         ]
+      },
+      {
+        "name": "Pieces",
+        "year": "2026",
+        "genres": [
+          "Gothic Metal",
+          "Doom Metal"
+        ]
       }
     ],
     "tags": [
-      "Gothic Doom Metal"
+      "Gothic Doom Metal",
+      "Gothic Metal",
+      "Doom Metal"
     ]
   },
   {

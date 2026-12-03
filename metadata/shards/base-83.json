@@ -1211,6 +1211,22 @@
     ]
   },
   {
+    "normalizedName": "deathward",
+    "displayName": "Death Ward",
+    "albums": [
+      {
+        "name": "Demo",
+        "year": "2026",
+        "genres": [
+          "Melodic Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Melodic Death Metal"
+    ]
+  },
+  {
     "normalizedName": "deathwhite",
     "displayName": "Deathwhite",
     "origin": "US",
@@ -1779,10 +1795,19 @@
         "genres": [
           "Death Metal"
         ]
+      },
+      {
+        "name": "Pareidolia of Resilience",
+        "year": "2026",
+        "genres": [
+          "Death Metal",
+          "Metalcore"
+        ]
       }
     ],
     "tags": [
-      "Death Metal"
+      "Death Metal",
+      "Metalcore"
     ]
   },
   {

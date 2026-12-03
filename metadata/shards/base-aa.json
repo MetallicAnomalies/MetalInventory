@@ -2406,6 +2406,24 @@
     ]
   },
   {
+    "normalizedName": "hellhound",
+    "displayName": "Hellhound",
+    "albums": [
+      {
+        "name": "We Are The Warriors",
+        "year": "2026",
+        "genres": [
+          "Thrash Metal",
+          "Heavy Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Thrash Metal",
+      "Heavy Metal"
+    ]
+  },
+  {
     "normalizedName": "hellwithin",
     "displayName": "Hell Within",
     "origin": "NL",
@@ -4217,6 +4235,24 @@
     ],
     "tags": [
       "Power Metal"
+    ]
+  },
+  {
+    "normalizedName": "suchotnik",
+    "displayName": "Suchotnik",
+    "albums": [
+      {
+        "name": "Demo MMXXVI",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal",
+      "Death Metal"
     ]
   },
   {

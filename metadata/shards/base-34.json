@@ -1036,6 +1036,20 @@
         "genres": [
           "Depressive Black Metal"
         ]
+      },
+      {
+        "name": "Dread Wound",
+        "year": "2026",
+        "genres": [
+          "Depressive Black Metal"
+        ]
+      },
+      {
+        "name": "No Tears in Heaven (Acoustic)",
+        "year": "2026",
+        "genres": [
+          "Depressive Black Metal"
+        ]
       }
     ],
     "tags": [
@@ -2739,6 +2753,22 @@
     ]
   },
   {
+    "normalizedName": "necroticdivinity",
+    "displayName": "Necrotic Divinity",
+    "albums": [
+      {
+        "name": "No Pain, Just Blood",
+        "year": "2027",
+        "genres": [
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Death Metal"
+    ]
+  },
+  {
     "normalizedName": "newhorizon",
     "displayName": "New Horizon",
     "albums": [
@@ -3225,6 +3255,24 @@
     "tags": [
       "Atmospheric Black Metal",
       "Psychedelic Rock"
+    ]
+  },
+  {
+    "normalizedName": "noguidinglight",
+    "displayName": "No Guiding Light",
+    "albums": [
+      {
+        "name": "No Guiding Light",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal",
+      "Death Metal"
     ]
   },
   {

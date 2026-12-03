@@ -3787,6 +3787,46 @@
     ]
   },
   {
+    "normalizedName": "obliviongate",
+    "displayName": "Oblivion Gate",
+    "albums": [
+      {
+        "name": "Existential Dread",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Funeral Doom Metal",
+          "Industrial",
+          "Gothic Rock"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal",
+      "Funeral Doom Metal",
+      "Industrial",
+      "Gothic Rock"
+    ]
+  },
+  {
+    "normalizedName": "odiosordo",
+    "displayName": "Odiosordo",
+    "albums": [
+      {
+        "name": "Effimera",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Hardcore"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal",
+      "Hardcore"
+    ]
+  },
+  {
     "normalizedName": "oldone",
     "displayName": "Old One",
     "albums": [
@@ -5658,6 +5698,22 @@
     ],
     "tags": [
       "Industrial Metal"
+    ]
+  },
+  {
+    "normalizedName": "нежеголь",
+    "displayName": "Нежеголь",
+    "albums": [
+      {
+        "name": "By the Fallen Leaves",
+        "year": "2026",
+        "genres": [
+          "Pagan Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Pagan Metal"
     ]
   }
 ]

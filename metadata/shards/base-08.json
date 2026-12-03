@@ -3780,10 +3780,36 @@
         "genres": [
           "Atmospheric Doom Metal"
         ]
+      },
+      {
+        "name": "Annexes",
+        "year": "2026",
+        "genres": [
+          "Melodic Doom Metal",
+          "Post-Rock"
+        ]
       }
     ],
     "tags": [
-      "Atmospheric Doom Metal"
+      "Atmospheric Doom Metal",
+      "Melodic Doom Metal",
+      "Post-Rock"
+    ]
+  },
+  {
+    "normalizedName": "pestilentscars",
+    "displayName": "Pestilent Scars",
+    "albums": [
+      {
+        "name": "Crown",
+        "year": "2026",
+        "genres": [
+          "Melodic Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Melodic Death Metal"
     ]
   },
   {

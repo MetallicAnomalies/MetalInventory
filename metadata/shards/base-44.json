@@ -3522,6 +3522,24 @@
     ]
   },
   {
+    "normalizedName": "propagandamachine",
+    "displayName": "Propaganda Machine",
+    "albums": [
+      {
+        "name": "Panopticonspiracy",
+        "year": "2026",
+        "genres": [
+          "Thrash Metal",
+          "Groove Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Thrash Metal",
+      "Groove Metal"
+    ]
+  },
+  {
     "normalizedName": "pyaemia",
     "displayName": "Pyaemia",
     "origin": "NL",
@@ -4410,6 +4428,24 @@
       "Gothic Metal",
       "Pop Rock",
       "Rock"
+    ]
+  },
+  {
+    "normalizedName": "witchknuckle",
+    "displayName": "Witch Knuckle",
+    "albums": [
+      {
+        "name": "Fall/Winter Demos",
+        "year": "2026",
+        "genres": [
+          "Sludge Metal",
+          "Doom Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Sludge Metal",
+      "Doom Metal"
     ]
   },
   {

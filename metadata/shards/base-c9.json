@@ -2252,6 +2252,14 @@
           "Black Metal",
           "Crust Punk"
         ]
+      },
+      {
+        "name": "How Far We Have Fallen Into the Endless Carnage",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Crust Punk"
+        ]
       }
     ],
     "tags": [
@@ -4417,6 +4425,22 @@
       "Metalcore"
     ],
     "origin": "JP"
+  },
+  {
+    "normalizedName": "satanazipa",
+    "displayName": "Satanazipa",
+    "albums": [
+      {
+        "name": "El Sello",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
   },
   {
     "normalizedName": "sauros",

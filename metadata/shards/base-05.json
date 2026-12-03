@@ -821,6 +821,24 @@
     ]
   },
   {
+    "normalizedName": "doskras",
+    "displayName": "Doskras",
+    "albums": [
+      {
+        "name": "La transición",
+        "year": "2026",
+        "genres": [
+          "Melodic Heavy Metal",
+          "Groove Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Melodic Heavy Metal",
+      "Groove Metal"
+    ]
+  },
+  {
     "normalizedName": "dzdeathrays",
     "displayName": "DZ Deathrays",
     "origin": "AU",
@@ -2482,6 +2500,22 @@
     "tags": [
       "Metalcore",
       "Nu Metal"
+    ]
+  },
+  {
+    "normalizedName": "lynfera",
+    "displayName": "Lynfera",
+    "albums": [
+      {
+        "name": "Frammenti di armonia perduta",
+        "year": "2026",
+        "genres": [
+          "Atmospheric Post-Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Atmospheric Post-Black Metal"
     ]
   },
   {
@@ -4304,6 +4338,24 @@
     "tags": [
       "Heavy Metal",
       "Thrash Metal"
+    ]
+  },
+  {
+    "normalizedName": "templeofthebeast",
+    "displayName": "Temple of the Beast",
+    "albums": [
+      {
+        "name": "The Red Stairs; Oblations to Moloch",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal",
+      "Death Metal"
     ]
   },
   {

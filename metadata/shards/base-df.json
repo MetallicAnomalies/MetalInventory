@@ -1882,6 +1882,24 @@
     ]
   },
   {
+    "normalizedName": "ederny",
+    "displayName": "Ederny",
+    "albums": [
+      {
+        "name": "Tu silencio",
+        "year": "2026",
+        "genres": [
+          "Heavy Metal",
+          "Power Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Heavy Metal",
+      "Power Metal"
+    ]
+  },
+  {
     "normalizedName": "egofall",
     "displayName": "Ego Fall",
     "origin": "GB",
@@ -1965,6 +1983,28 @@
     ],
     "tags": [
       "Melodic Power Metal"
+    ]
+  },
+  {
+    "normalizedName": "espoir",
+    "displayName": "Espoir",
+    "albums": [
+      {
+        "name": "Lune croissante",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Dungeon Synth",
+          "Doom",
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal",
+      "Dungeon Synth",
+      "Doom",
+      "Death Metal"
     ]
   },
   {

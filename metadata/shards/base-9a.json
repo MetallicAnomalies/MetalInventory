@@ -2114,6 +2114,29 @@
     ]
   },
   {
+    "normalizedName": "laaputanegraa",
+    "displayName": "Laaputanegraa",
+    "albums": [
+      {
+        "name": "Fucking Nightmare",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      },
+      {
+        "name": "Laaputanegraa",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "livkristine",
     "displayName": "Liv Kristine",
     "origin": "NO",
@@ -2988,7 +3011,10 @@
       {
         "name": "…And The Moon Became As Blood",
         "year": "2027",
-        "genres": []
+        "genres": [
+          "Thrash Metal",
+          "Crossover"
+        ]
       }
     ],
     "tags": [
@@ -4967,6 +4993,22 @@
       }
     ],
     "tags": []
+  },
+  {
+    "normalizedName": "zelvig",
+    "displayName": "Zelvig",
+    "albums": [
+      {
+        "name": "Lord of Setsuna",
+        "year": "2026",
+        "genres": [
+          "Raw Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Raw Black Metal"
+    ]
   },
   {
     "normalizedName": "zvijer",

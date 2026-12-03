@@ -3263,6 +3263,24 @@
     ]
   },
   {
+    "normalizedName": "puute",
+    "displayName": "Puute",
+    "albums": [
+      {
+        "name": "2026",
+        "year": "2026",
+        "genres": [
+          "Raw Black Metal",
+          "Funeral Doom Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Raw Black Metal",
+      "Funeral Doom Metal"
+    ]
+  },
+  {
     "normalizedName": "ragnarzolberg",
     "displayName": "Ragnar Zolberg",
     "origin": "IS",
@@ -4972,6 +4990,22 @@
     ],
     "tags": [
       "Melodic Black Metal"
+    ]
+  },
+  {
+    "normalizedName": "yammi",
+    "displayName": "Yammi",
+    "albums": [
+      {
+        "name": "Entre as Ruínas / Among the Ruins",
+        "year": "2026",
+        "genres": [
+          "Raw Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Raw Black Metal"
     ]
   },
   {

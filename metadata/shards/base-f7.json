@@ -702,6 +702,22 @@
     ]
   },
   {
+    "normalizedName": "bloodmanifestation",
+    "displayName": "Blood Manifestation",
+    "albums": [
+      {
+        "name": "Desperate Necromancy",
+        "year": "2026",
+        "genres": [
+          "Raw Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Raw Black Metal"
+    ]
+  },
+  {
     "normalizedName": "bloodredangel",
     "displayName": "Blood Red Angel",
     "albums": [
@@ -1156,13 +1172,17 @@
       {
         "name": "The Shadows We Buried",
         "year": "2027",
-        "genres": []
+        "genres": [
+          "Melodic Groove Metal",
+          "Power Metal"
+        ]
       }
     ],
     "tags": [
       "Melodic Death Metal",
       "Melodic Groove Power Metal",
-      "Power Metal"
+      "Power Metal",
+      "Melodic Groove Metal"
     ]
   },
   {

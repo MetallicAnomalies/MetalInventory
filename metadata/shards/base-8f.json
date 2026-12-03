@@ -268,12 +268,20 @@
           "Sludge Metal",
           "Stoner Metal"
         ]
+      },
+      {
+        "name": "Le toille, l'empereur, le diable",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
       }
     ],
     "tags": [
       "Psychedelic Doom Metal",
       "Sludge Metal",
-      "Stoner Metal"
+      "Stoner Metal",
+      "Black Metal"
     ]
   },
   {
@@ -1883,6 +1891,14 @@
         "genres": [
           "Stoner Metal",
           "Sludge Metal"
+        ]
+      },
+      {
+        "name": "Fuller",
+        "year": "2027",
+        "genres": [
+          "Sludge Metal",
+          "Stoner Metal"
         ]
       }
     ],
@@ -5275,6 +5291,22 @@
     "tags": [
       "Shoegaze",
       "Gothic Rock"
+    ]
+  },
+  {
+    "normalizedName": "метаноия",
+    "displayName": "Метанойя",
+    "albums": [
+      {
+        "name": "Парусия",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
     ]
   },
   {

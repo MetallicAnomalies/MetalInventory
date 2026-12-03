@@ -129,12 +129,22 @@
           "Progressive Heavy Metal",
           "Hard Rock"
         ]
+      },
+      {
+        "name": "The Answer",
+        "year": "2026",
+        "genres": [
+          "Melodic Progressive Metal",
+          "Rock"
+        ]
       }
     ],
     "tags": [
       "Progressive Heavy Metal",
       "Hard Rock",
-      "Progressive Metal"
+      "Progressive Metal",
+      "Melodic Progressive Metal",
+      "Rock"
     ]
   },
   {

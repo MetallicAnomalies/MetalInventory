@@ -3383,7 +3383,9 @@
       {
         "name": "Endgame",
         "year": "2027",
-        "genres": []
+        "genres": [
+          "Death Metal"
+        ]
       },
       {
         "name": "At the Point of no Return",
@@ -4955,6 +4957,13 @@
       },
       {
         "name": "Kobold im Schnee",
+        "year": "2026",
+        "genres": [
+          "Raw Black Metal"
+        ]
+      },
+      {
+        "name": "Schwert im Boden",
         "year": "2026",
         "genres": [
           "Raw Black Metal"

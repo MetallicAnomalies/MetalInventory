@@ -2605,6 +2605,15 @@
         "name": "The Moon Is Witness",
         "year": "2027",
         "genres": []
+      },
+      {
+        "name": "Mirage",
+        "year": "2026",
+        "genres": [
+          "Progressive Groove Metal",
+          "Progressive Metal",
+          "Rock"
+        ]
       }
     ],
     "tags": [
@@ -2615,7 +2624,8 @@
       "Progressive Rock",
       "Avant-garde Metal",
       "Alternative Metal",
-      "Rock"
+      "Rock",
+      "Progressive Groove Metal"
     ]
   },
   {
@@ -4622,6 +4632,29 @@
     ],
     "tags": [
       "Heavy Metal"
+    ]
+  },
+  {
+    "normalizedName": "trollcraft",
+    "displayName": "Trollcraft",
+    "albums": [
+      {
+        "name": "Trollcraft",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      },
+      {
+        "name": "Revenge of the Wald",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
     ]
   },
   {

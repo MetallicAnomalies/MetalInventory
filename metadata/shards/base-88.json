@@ -62,6 +62,13 @@
         "genres": [
           "Stoner Metal"
         ]
+      },
+      {
+        "name": "Live at Avant-Garde",
+        "year": "2026",
+        "genres": [
+          "Stoner Metal"
+        ]
       }
     ],
     "tags": [
@@ -2600,6 +2607,22 @@
     ]
   },
   {
+    "normalizedName": "jut",
+    "displayName": "Jut",
+    "albums": [
+      {
+        "name": "Curse of the Great Steppe",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "kneltrote",
     "displayName": "Knelt Rote",
     "albums": [
@@ -4552,6 +4575,14 @@
       {
         "name": "Burning Cross",
         "year": "2024",
+        "genres": [
+          "Death Metal",
+          "Thrash Metal"
+        ]
+      },
+      {
+        "name": "Kingdom of the Dark",
+        "year": "2027",
         "genres": [
           "Death Metal",
           "Thrash Metal"

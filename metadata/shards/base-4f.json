@@ -244,6 +244,13 @@
           "Metalcore",
           "Crossover Thrash"
         ]
+      },
+      {
+        "name": "Black Metal",
+        "year": "2026",
+        "genres": [
+          "Metalcore"
+        ]
       }
     ],
     "tags": [
@@ -562,10 +569,16 @@
       {
         "name": "Into The Aura Lair",
         "year": "2026",
-        "genres": []
+        "genres": [
+          "Stoner Metal",
+          "Rock"
+        ]
       }
     ],
-    "tags": []
+    "tags": [
+      "Stoner Metal",
+      "Rock"
+    ]
   },
   {
     "normalizedName": "aztec",
@@ -1918,6 +1931,24 @@
     ],
     "tags": [
       "Power Metal"
+    ]
+  },
+  {
+    "normalizedName": "heavydemons",
+    "displayName": "Heavy Demons",
+    "albums": [
+      {
+        "name": "Codex Gigas",
+        "year": "2026",
+        "genres": [
+          "Death Metal",
+          "Thrash Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Death Metal",
+      "Thrash Metal"
     ]
   },
   {

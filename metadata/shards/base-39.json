@@ -134,6 +134,22 @@
     ]
   },
   {
+    "normalizedName": "anatomicaldeformity",
+    "displayName": "Anatomical Deformity",
+    "albums": [
+      {
+        "name": "Korpse Fauna",
+        "year": "2026",
+        "genres": [
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Death Metal"
+    ]
+  },
+  {
     "normalizedName": "angstskrig",
     "displayName": "Angstskríg",
     "albums": [
@@ -1359,6 +1375,24 @@
     ],
     "tags": [
       "Grindcore"
+    ]
+  },
+  {
+    "normalizedName": "dreadspire",
+    "displayName": "Dreadspire",
+    "albums": [
+      {
+        "name": "Dreadspire",
+        "year": "2026",
+        "genres": [
+          "Death Metal",
+          "Thrash Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Death Metal",
+      "Thrash Metal"
     ]
   },
   {

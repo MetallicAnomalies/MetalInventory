@@ -1309,10 +1309,18 @@
         "genres": [
           "Technical Death Metal"
         ]
+      },
+      {
+        "name": "Upon Bleeding Altars",
+        "year": "2026",
+        "genres": [
+          "Brutal Death Metal"
+        ]
       }
     ],
     "tags": [
-      "Technical Death Metal"
+      "Technical Death Metal",
+      "Brutal Death Metal"
     ]
   },
   {
@@ -1947,6 +1955,22 @@
     "tags": [
       "Psychedelic Rock",
       "Hard Rock"
+    ]
+  },
+  {
+    "normalizedName": "heiligen",
+    "displayName": "Hëiligen",
+    "albums": [
+      {
+        "name": "We Rise Again",
+        "year": "2026",
+        "genres": [
+          "Heavy Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Heavy Metal"
     ]
   },
   {

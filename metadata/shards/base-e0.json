@@ -1183,6 +1183,22 @@
     ]
   },
   {
+    "normalizedName": "fearlessv",
+    "displayName": "Fearless V",
+    "albums": [
+      {
+        "name": "Riding the Winds of Your Time",
+        "year": "2026",
+        "genres": [
+          "Heavy Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Heavy Metal"
+    ]
+  },
+  {
     "normalizedName": "finaldarkness",
     "displayName": "Final Darkness",
     "albums": [
@@ -2949,12 +2965,24 @@
         "name": "Rheia (Redux)",
         "year": "2026",
         "genres": []
+      },
+      {
+        "name": "Persephone",
+        "year": "2026",
+        "genres": [
+          "Hardcore Punk",
+          "Post-Black Metal",
+          "Post-Hardcore"
+        ]
       }
     ],
     "tags": [
       "Black Metal",
       "Post-Metal",
-      "Hardcore"
+      "Hardcore",
+      "Hardcore Punk",
+      "Post-Black Metal",
+      "Post-Hardcore"
     ]
   },
   {

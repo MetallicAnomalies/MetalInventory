@@ -1070,6 +1070,13 @@
         "genres": [
           "Death Metal"
         ]
+      },
+      {
+        "name": "The Heretic One",
+        "year": "2026",
+        "genres": [
+          "Death Metal"
+        ]
       }
     ],
     "tags": [
@@ -2019,6 +2026,22 @@
     ],
     "tags": [
       "Groove Metal"
+    ]
+  },
+  {
+    "normalizedName": "hrukjan",
+    "displayName": "Hrukjan",
+    "albums": [
+      {
+        "name": "Lord of the Earth",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
     ]
   },
   {

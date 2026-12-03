@@ -1800,11 +1800,20 @@
           "Atmospheric Post-Black Metal",
           "Post-Black Metal"
         ]
+      },
+      {
+        "name": "The Silent Lands",
+        "year": "2026",
+        "genres": [
+          "Atmospheric Metal",
+          "Post-Black Metal"
+        ]
       }
     ],
     "tags": [
       "Atmospheric Post-Black Metal",
-      "Post-Black Metal"
+      "Post-Black Metal",
+      "Atmospheric Metal"
     ]
   },
   {
@@ -2200,6 +2209,22 @@
     "tags": [
       "Death Metal",
       "Thrash Metal"
+    ]
+  },
+  {
+    "normalizedName": "inpurulence",
+    "displayName": "In Purulence",
+    "albums": [
+      {
+        "name": "Sens abjects",
+        "year": "2027",
+        "genres": [
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Death Metal"
     ]
   },
   {
@@ -3699,6 +3724,15 @@
         "year": "2026",
         "genres": [
           "Death Thrash Metal",
+          "Thrash Metal",
+          "Progressive Death Metal"
+        ]
+      },
+      {
+        "name": "Live at Eibergen, July 1988",
+        "year": "2026",
+        "genres": [
+          "Death Metal",
           "Thrash Metal",
           "Progressive Death Metal"
         ]

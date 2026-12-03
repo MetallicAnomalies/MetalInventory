@@ -1874,11 +1874,19 @@
           "Black Metal",
           "Power Metal"
         ]
+      },
+      {
+        "name": "El lado oscuro de la rosa",
+        "year": "2027",
+        "genres": [
+          "Blackened Thrash Metal"
+        ]
       }
     ],
     "tags": [
       "Black Metal",
-      "Power Metal"
+      "Power Metal",
+      "Blackened Thrash Metal"
     ]
   },
   {
@@ -3693,6 +3701,13 @@
         "genres": [
           "Black Metal"
         ]
+      },
+      {
+        "name": "Intoxicated by Emptiness",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
       }
     ],
     "tags": [
@@ -4486,6 +4501,24 @@
     ]
   },
   {
+    "normalizedName": "sculforge",
+    "displayName": "Sculforge",
+    "albums": [
+      {
+        "name": "Winter Wasteland",
+        "year": "2026",
+        "genres": [
+          "Speed Metal",
+          "Power Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Speed Metal",
+      "Power Metal"
+    ]
+  },
+  {
     "normalizedName": "separatus",
     "displayName": "Separatus",
     "albums": [
@@ -4611,6 +4644,24 @@
     ],
     "tags": [
       "Death Metal"
+    ]
+  },
+  {
+    "normalizedName": "spinalfluid",
+    "displayName": "Spinal Fluid",
+    "albums": [
+      {
+        "name": "SpinalFluid",
+        "year": "2026",
+        "genres": [
+          "Slam Deathcore",
+          "Brutal Deathcore"
+        ]
+      }
+    ],
+    "tags": [
+      "Slam Deathcore",
+      "Brutal Deathcore"
     ]
   },
   {

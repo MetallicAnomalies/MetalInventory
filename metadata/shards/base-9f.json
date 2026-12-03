@@ -2351,6 +2351,13 @@
         "genres": [
           "Pagan Black Metal"
         ]
+      },
+      {
+        "name": "Lichtwinterwege",
+        "year": "2027",
+        "genres": [
+          "Pagan Black Metal"
+        ]
       }
     ],
     "tags": [
@@ -3810,6 +3817,24 @@
       "Death Metal",
       "Deathcore",
       "Melodic Death Metal"
+    ]
+  },
+  {
+    "normalizedName": "mindcross",
+    "displayName": "Mindcross",
+    "albums": [
+      {
+        "name": "The Light Behind",
+        "year": "2026",
+        "genres": [
+          "Thrash Influences",
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Thrash Influences",
+      "Death Metal"
     ]
   },
   {

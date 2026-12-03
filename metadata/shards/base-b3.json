@@ -1955,10 +1955,14 @@
       {
         "name": "The Unholy March",
         "year": "2026",
-        "genres": []
+        "genres": [
+          "Epic Power Metal"
+        ]
       }
     ],
-    "tags": []
+    "tags": [
+      "Epic Power Metal"
+    ]
   },
   {
     "normalizedName": "frozenwreath",
@@ -2428,6 +2432,14 @@
       {
         "name": "Heads Or Tails",
         "year": "2012",
+        "genres": [
+          "Death Metal",
+          "Grindcore"
+        ]
+      },
+      {
+        "name": "Disbalance",
+        "year": "2026",
         "genres": [
           "Death Metal",
           "Grindcore"

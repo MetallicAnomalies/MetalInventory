@@ -2079,6 +2079,13 @@
         "genres": [
           "Thrash Metal"
         ]
+      },
+      {
+        "name": "Anatomía de la insurrección",
+        "year": "2026",
+        "genres": [
+          "Thrash Metal"
+        ]
       }
     ],
     "tags": [
@@ -3582,6 +3589,22 @@
     "tags": [
       "Symphonic Metal",
       "Power Metal"
+    ]
+  },
+  {
+    "normalizedName": "mortalremains",
+    "displayName": "Mortal Remains",
+    "albums": [
+      {
+        "name": "Resurrected Suffering",
+        "year": "2026",
+        "genres": [
+          "Brutal Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Brutal Death Metal"
     ]
   },
   {
@@ -5536,6 +5559,13 @@
     "albums": [
       {
         "name": "Vodavoda",
+        "year": "2026",
+        "genres": [
+          "Avant-garde Metal"
+        ]
+      },
+      {
+        "name": "Zagrom",
         "year": "2026",
         "genres": [
           "Avant-garde Metal"

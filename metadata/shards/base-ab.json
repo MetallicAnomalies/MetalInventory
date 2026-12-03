@@ -268,6 +268,24 @@
     ]
   },
   {
+    "normalizedName": "alfinalsolohabracenizas",
+    "displayName": "Al Final Sólo Habrá Cenizas",
+    "albums": [
+      {
+        "name": "Irreversible",
+        "year": "2027",
+        "genres": [
+          "Sludge Metal",
+          "Hardcore"
+        ]
+      }
+    ],
+    "tags": [
+      "Sludge Metal",
+      "Hardcore"
+    ]
+  },
+  {
     "normalizedName": "allume",
     "displayName": "Allume",
     "albums": [
@@ -3320,6 +3338,15 @@
           "Progressive Metal",
           "Rock"
         ]
+      },
+      {
+        "name": "Supernaut",
+        "year": "2026",
+        "genres": [
+          "Progressive Metal",
+          "Sludge Metal",
+          "Rock"
+        ]
       }
     ],
     "tags": [
@@ -6066,6 +6093,24 @@
     ]
   },
   {
+    "normalizedName": "molasses",
+    "displayName": "Mölasses",
+    "albums": [
+      {
+        "name": "Sleaze",
+        "year": "2026",
+        "genres": [
+          "Stoner Metal",
+          "Doom Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Stoner Metal",
+      "Doom Metal"
+    ]
+  },
+  {
     "normalizedName": "morser",
     "displayName": "Mörser",
     "albums": [
@@ -7361,6 +7406,24 @@
     "tags": [
       "Folk, World, & Country",
       "Folk"
+    ]
+  },
+  {
+    "normalizedName": "tæl",
+    "displayName": "Tæl",
+    "albums": [
+      {
+        "name": "Tæl / Suicideforce",
+        "year": "2026",
+        "genres": [
+          "Grindcore",
+          "Powerviolence"
+        ]
+      }
+    ],
+    "tags": [
+      "Grindcore",
+      "Powerviolence"
     ]
   },
   {

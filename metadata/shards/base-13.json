@@ -790,6 +790,24 @@
     ]
   },
   {
+    "normalizedName": "colapso",
+    "displayName": "Colapso",
+    "albums": [
+      {
+        "name": "Colapso / Secreción",
+        "year": "2026",
+        "genres": [
+          "Death Metal",
+          "Grindcore"
+        ]
+      }
+    ],
+    "tags": [
+      "Death Metal",
+      "Grindcore"
+    ]
+  },
+  {
     "normalizedName": "crashtestdummies",
     "displayName": "Crash Test Dummies",
     "origin": "CA",
@@ -1615,6 +1633,22 @@
       "Viking Folk Metal",
       "Symphonic Folk Metal",
       "Melodic Death Metal"
+    ]
+  },
+  {
+    "normalizedName": "hateworldhero",
+    "displayName": "Hate World Hero",
+    "albums": [
+      {
+        "name": "Apocalyptic Rain",
+        "year": "2026",
+        "genres": [
+          "Metalcore"
+        ]
+      }
+    ],
+    "tags": [
+      "Metalcore"
     ]
   },
   {

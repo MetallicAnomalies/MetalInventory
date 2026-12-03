@@ -2035,6 +2035,22 @@
     ]
   },
   {
+    "normalizedName": "inanis",
+    "displayName": "Inanis",
+    "albums": [
+      {
+        "name": "Ein Pfad jenseits der Höllenpforte",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "insanity",
     "displayName": "In Sanity",
     "aliases": [
@@ -2314,6 +2330,24 @@
     ],
     "tags": [
       "Brutal Death Metal"
+    ]
+  },
+  {
+    "normalizedName": "mahtaruqetima",
+    "displayName": "Mahtar Úqétima",
+    "albums": [
+      {
+        "name": "Durin's Song",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Ambient"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal",
+      "Ambient"
     ]
   },
   {

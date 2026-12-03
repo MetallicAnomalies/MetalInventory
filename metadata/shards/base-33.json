@@ -3707,6 +3707,22 @@
     ]
   },
   {
+    "normalizedName": "necrodecay",
+    "displayName": "Necrodecay",
+    "albums": [
+      {
+        "name": "Killing Grounds",
+        "year": "2026",
+        "genres": [
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Death Metal"
+    ]
+  },
+  {
     "normalizedName": "neongraves",
     "displayName": "Neon Graves",
     "origin": "US",
@@ -4661,6 +4677,26 @@
     ],
     "tags": [
       "Hard Rock"
+    ]
+  },
+  {
+    "normalizedName": "retrogrado",
+    "displayName": "Retrogrado",
+    "albums": [
+      {
+        "name": "Liturgy of Guts and Worms...",
+        "year": "2026",
+        "genres": [
+          "Death Metal",
+          "Doom Metal",
+          "Grindcore"
+        ]
+      }
+    ],
+    "tags": [
+      "Death Metal",
+      "Doom Metal",
+      "Grindcore"
     ]
   },
   {

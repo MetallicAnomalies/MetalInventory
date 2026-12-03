@@ -2187,6 +2187,22 @@
     ]
   },
   {
+    "normalizedName": "krakor",
+    "displayName": "Krákor",
+    "albums": [
+      {
+        "name": "Ledomor",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "lankestermerrin",
     "displayName": "Lankester Merrin",
     "albums": [
@@ -2278,6 +2294,24 @@
     "tags": [
       "Black Death Metal",
       "Death Metal"
+    ]
+  },
+  {
+    "normalizedName": "malgeist",
+    "displayName": "Malgeist",
+    "albums": [
+      {
+        "name": "Malgeist / UgUrGkuliktavikt",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Doom Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal",
+      "Doom Metal"
     ]
   },
   {

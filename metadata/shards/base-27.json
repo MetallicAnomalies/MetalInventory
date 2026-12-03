@@ -2763,7 +2763,9 @@
       {
         "name": "Crimson Prophecy",
         "year": "2027",
-        "genres": []
+        "genres": [
+          "Power Metal"
+        ]
       }
     ],
     "tags": [
@@ -3699,6 +3701,22 @@
     ],
     "tags": [
       "Black Metal"
+    ]
+  },
+  {
+    "normalizedName": "norcvlt",
+    "displayName": "Norcvlt",
+    "albums": [
+      {
+        "name": "Di'na Tàchì",
+        "year": "2026",
+        "genres": [
+          "Atmospheric Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Atmospheric Black Metal"
     ]
   },
   {

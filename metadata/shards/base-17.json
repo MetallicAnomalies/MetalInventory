@@ -1801,6 +1801,22 @@
     "tags": []
   },
   {
+    "normalizedName": "grisforum",
+    "displayName": "Grisforum",
+    "albums": [
+      {
+        "name": "The Chronophage",
+        "year": "2027",
+        "genres": [
+          "Brutal Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Brutal Death Metal"
+    ]
+  },
+  {
     "normalizedName": "guttedsouls",
     "displayName": "Gutted Souls",
     "albums": [
@@ -3506,6 +3522,13 @@
       {
         "name": "Noble Art Of Desolation",
         "year": "2025",
+        "genres": [
+          "Black Metal"
+        ]
+      },
+      {
+        "name": "Silent Feeble Cries",
+        "year": "2027",
         "genres": [
           "Black Metal"
         ]

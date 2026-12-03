@@ -1591,6 +1591,26 @@
     ]
   },
   {
+    "normalizedName": "emperorslair",
+    "displayName": "Emperors Lair",
+    "albums": [
+      {
+        "name": "Thread by Thread",
+        "year": "2026",
+        "genres": [
+          "Stoner Metal",
+          "Doom Metal",
+          "Psychedelic Rock"
+        ]
+      }
+    ],
+    "tags": [
+      "Stoner Metal",
+      "Doom Metal",
+      "Psychedelic Rock"
+    ]
+  },
+  {
     "normalizedName": "enshrined",
     "displayName": "Enshrined",
     "albums": [
@@ -2796,6 +2816,14 @@
       {
         "name": "Hexensabbat",
         "year": "2024",
+        "genres": [
+          "Black Metal",
+          "Thrash Metal"
+        ]
+      },
+      {
+        "name": "Under Wheels of Sacrilege",
+        "year": "2027",
         "genres": [
           "Black Metal",
           "Thrash Metal"
@@ -4095,6 +4123,24 @@
     ],
     "tags": [
       "Brutal Death Metal"
+    ]
+  },
+  {
+    "normalizedName": "septickarnage",
+    "displayName": "Septic Karnage",
+    "albums": [
+      {
+        "name": "LIKE 7 YEARS OF PURE ANIMEGRIND!!!",
+        "year": "2026",
+        "genres": [
+          "Brutal Death Metal",
+          "Grindcore"
+        ]
+      }
+    ],
+    "tags": [
+      "Brutal Death Metal",
+      "Grindcore"
     ]
   },
   {

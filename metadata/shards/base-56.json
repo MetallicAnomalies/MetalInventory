@@ -3411,6 +3411,13 @@
         "genres": [
           "Death Metal"
         ]
+      },
+      {
+        "name": "Horrendous Temporariness",
+        "year": "2026",
+        "genres": [
+          "Death Metal"
+        ]
       }
     ],
     "tags": [
@@ -4786,6 +4793,15 @@
           "Doom",
           "Stoner Metal"
         ]
+      },
+      {
+        "name": "In a World Full of Ruins",
+        "year": "2027",
+        "genres": [
+          "Drone Doom Metal",
+          "Doom",
+          "Stoner Metal"
+        ]
       }
     ],
     "tags": [
@@ -5667,6 +5683,22 @@
     "tags": [
       "Atmospheric Gothic Metal",
       "Doom Metal"
+    ]
+  },
+  {
+    "normalizedName": "velkorath",
+    "displayName": "Velkorath",
+    "albums": [
+      {
+        "name": "This Is Fucking Black Metal Frøya, XI MMXXVI",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
     ]
   },
   {

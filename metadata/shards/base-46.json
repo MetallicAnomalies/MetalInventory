@@ -556,6 +556,14 @@
           "Melodic Death Metal",
           "Thrash Metal"
         ]
+      },
+      {
+        "name": "At the Gates / Sacrifice",
+        "year": "2026",
+        "genres": [
+          "Melodic Death Metal",
+          "Thrash Metal"
+        ]
       }
     ],
     "tags": [
@@ -1800,6 +1808,26 @@
     ],
     "tags": [
       "Black Metal"
+    ]
+  },
+  {
+    "normalizedName": "hellspawnwarmonger",
+    "displayName": "Hellspawn Warmonger",
+    "albums": [
+      {
+        "name": "The Black Luciferian",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Death Metal",
+          "War Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal",
+      "Death Metal",
+      "War Metal"
     ]
   },
   {
@@ -4324,6 +4352,22 @@
     ],
     "tags": [
       "Technical Brutal Death Metal"
+    ]
+  },
+  {
+    "normalizedName": "sulfurea",
+    "displayName": "Sulfurea",
+    "albums": [
+      {
+        "name": "Gloria Persei",
+        "year": "2026",
+        "genres": [
+          "Raw Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Raw Black Metal"
     ]
   },
   {

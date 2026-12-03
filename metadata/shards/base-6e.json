@@ -83,6 +83,13 @@
         "genres": [
           "Black Metal"
         ]
+      },
+      {
+        "name": "Dracula",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
       }
     ],
     "tags": [
@@ -2282,6 +2289,22 @@
     ]
   },
   {
+    "normalizedName": "heksearven",
+    "displayName": "Heksearven",
+    "albums": [
+      {
+        "name": "Tales of Autumn",
+        "year": "2026",
+        "genres": [
+          "Folk Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Folk Metal"
+    ]
+  },
+  {
     "normalizedName": "hellfekted",
     "displayName": "Hellfekted",
     "origin": "GB",
@@ -3142,6 +3165,22 @@
     "tags": []
   },
   {
+    "normalizedName": "obsidion",
+    "displayName": "Obsidion",
+    "albums": [
+      {
+        "name": "Emotional Alchemy",
+        "year": "2026",
+        "genres": [
+          "Symphonic Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Symphonic Metal"
+    ]
+  },
+  {
     "normalizedName": "oldwhore",
     "displayName": "Old Whore",
     "albums": [
@@ -3503,6 +3542,24 @@
     ],
     "tags": [
       "Symphonic Power Metal"
+    ]
+  },
+  {
+    "normalizedName": "spiritist",
+    "displayName": "Spiritist",
+    "albums": [
+      {
+        "name": "Ginata D'Eden",
+        "year": "2026",
+        "genres": [
+          "Progressive Metal",
+          "Melodic Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Progressive Metal",
+      "Melodic Death Metal"
     ]
   },
   {

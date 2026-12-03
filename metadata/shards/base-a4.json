@@ -1707,6 +1707,13 @@
         "genres": [
           "Thrash Metal"
         ]
+      },
+      {
+        "name": "El grito",
+        "year": "2026",
+        "genres": [
+          "Thrash Metal"
+        ]
       }
     ],
     "tags": [
@@ -4293,6 +4300,22 @@
     ],
     "tags": [
       "Heavy Metal"
+    ]
+  },
+  {
+    "normalizedName": "taexalorum",
+    "displayName": "Taexalorum",
+    "albums": [
+      {
+        "name": "Verturian Hegemony",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
     ]
   },
   {

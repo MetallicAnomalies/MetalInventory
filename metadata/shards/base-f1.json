@@ -779,6 +779,24 @@
     ]
   },
   {
+    "normalizedName": "darkyearsfromnow",
+    "displayName": "Dark Years from Now",
+    "albums": [
+      {
+        "name": "Celebration of Dark",
+        "year": "2026",
+        "genres": [
+          "Experimental Metal",
+          "Progressive Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Experimental Metal",
+      "Progressive Death Metal"
+    ]
+  },
+  {
     "normalizedName": "deadtothisworld",
     "displayName": "Dead To This World",
     "albums": [
@@ -2119,6 +2137,26 @@
     "tags": [
       "Doom Post-Metal",
       "Post-Metal"
+    ]
+  },
+  {
+    "normalizedName": "mes",
+    "displayName": "MÉS",
+    "albums": [
+      {
+        "name": "Dying Star",
+        "year": "2026",
+        "genres": [
+          "Heavy Metal",
+          "Thrash Metal",
+          "Groove Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Heavy Metal",
+      "Thrash Metal",
+      "Groove Metal"
     ]
   },
   {

@@ -651,12 +651,22 @@
           "Doom Metal",
           "Shoegaze"
         ]
+      },
+      {
+        "name": "Isolera IV",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Doom Metal",
+          "Shoegaze"
+        ]
       }
     ],
     "tags": [
       "Black Shoegaze",
       "Doom Metal",
-      "Shoegaze"
+      "Shoegaze",
+      "Black Metal"
     ]
   },
   {
@@ -3257,6 +3267,14 @@
       },
       {
         "name": "Demonology",
+        "year": "2026",
+        "genres": [
+          "Heavy Metal",
+          "Groove Metal"
+        ]
+      },
+      {
+        "name": "Teleportation",
         "year": "2026",
         "genres": [
           "Heavy Metal",

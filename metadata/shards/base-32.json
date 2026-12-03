@@ -4044,6 +4044,22 @@
     ]
   },
   {
+    "normalizedName": "obscuraocculta",
+    "displayName": "Obscura Occulta",
+    "albums": [
+      {
+        "name": "666 Stab Wounds",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "obscureofacacia",
     "displayName": "Obscure of Acacia",
     "origin": "RU",
@@ -4096,6 +4112,13 @@
       {
         "name": "Eclipsing Worlds Of Scorn",
         "year": "2025",
+        "genres": [
+          "Atmospheric Black Metal"
+        ]
+      },
+      {
+        "name": "Axis of Wonder and Wrath",
+        "year": "2026",
         "genres": [
           "Atmospheric Black Metal"
         ]

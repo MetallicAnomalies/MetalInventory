@@ -1226,6 +1226,13 @@
         "genres": [
           "Power Metal"
         ]
+      },
+      {
+        "name": "Follow the Rule",
+        "year": "2026",
+        "genres": [
+          "Power Metal"
+        ]
       }
     ],
     "tags": [
@@ -2556,6 +2563,22 @@
     "tags": []
   },
   {
+    "normalizedName": "jotunheimar",
+    "displayName": "Jötunheimar",
+    "albums": [
+      {
+        "name": "Pesta, Ashen Midwife of the End",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "kramp",
     "displayName": "Kramp",
     "albums": [
@@ -3875,6 +3898,24 @@
     ],
     "tags": [
       "Symphonic Gothic"
+    ]
+  },
+  {
+    "normalizedName": "sarcosis",
+    "displayName": "Sarcosis",
+    "albums": [
+      {
+        "name": "Sarcosis",
+        "year": "2026",
+        "genres": [
+          "Groove Metal",
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Groove Metal",
+      "Death Metal"
     ]
   },
   {

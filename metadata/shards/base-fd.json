@@ -2420,6 +2420,26 @@
     ]
   },
   {
+    "normalizedName": "gravewizzard",
+    "displayName": "Grave Wizzard",
+    "albums": [
+      {
+        "name": "Casting Spells",
+        "year": "2026",
+        "genres": [
+          "Stoner Metal",
+          "Sludge Metal",
+          "Doom Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Stoner Metal",
+      "Sludge Metal",
+      "Doom Metal"
+    ]
+  },
+  {
     "normalizedName": "gravvard",
     "displayName": "Gravvård",
     "albums": [
@@ -2738,6 +2758,26 @@
     ],
     "tags": [
       "Exotica"
+    ]
+  },
+  {
+    "normalizedName": "keselesaldozat",
+    "displayName": "Késelés Áldozat",
+    "albums": [
+      {
+        "name": "Rothado_hulla.jpeg",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Goregrind Grindcore",
+          "Grindcore"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal",
+      "Goregrind Grindcore",
+      "Grindcore"
     ]
   },
   {
@@ -4502,12 +4542,22 @@
         "name": "Anthems For The Grand Collapse",
         "year": "2026",
         "genres": [
-          "Doom Death Metal"
+          "Death Doom Metal"
+        ]
+      },
+      {
+        "name": "Post Collapse Transmissions",
+        "year": "2026",
+        "genres": [
+          "Doom",
+          "Death Metal"
         ]
       }
     ],
     "tags": [
-      "Death Doom Metal"
+      "Death Doom Metal",
+      "Doom",
+      "Death Metal"
     ]
   },
   {

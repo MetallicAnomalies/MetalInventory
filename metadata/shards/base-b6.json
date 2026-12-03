@@ -1946,6 +1946,22 @@
     ]
   },
   {
+    "normalizedName": "infrablack",
+    "displayName": "Infrablack",
+    "albums": [
+      {
+        "name": "Spiritual Visions",
+        "year": "2026",
+        "genres": [
+          "Melodic Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Melodic Death Metal"
+    ]
+  },
+  {
     "normalizedName": "ingraved",
     "displayName": "In-graved",
     "aliases": [
@@ -3269,6 +3285,24 @@
       "Heavy Metal",
       "Death Metal",
       "Thrash Metal"
+    ]
+  },
+  {
+    "normalizedName": "serpenttyrant",
+    "displayName": "Serpent Tyrant",
+    "albums": [
+      {
+        "name": "血暮千年 (The Twilight Of Vemillion Ages)",
+        "year": "2026",
+        "genres": [
+          "Melodic Death Metal",
+          "Folk Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Melodic Death Metal",
+      "Folk Metal"
     ]
   },
   {

@@ -463,6 +463,13 @@
         "genres": [
           "Death Metal"
         ]
+      },
+      {
+        "name": "Enslavement",
+        "year": "2027",
+        "genres": [
+          "Death Metal"
+        ]
       }
     ],
     "tags": [
@@ -2450,6 +2457,22 @@
     ]
   },
   {
+    "normalizedName": "lucidez",
+    "displayName": "Lucidez",
+    "albums": [
+      {
+        "name": "Maldição Abraâmica",
+        "year": "2026",
+        "genres": [
+          "Raw Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Raw Black Metal"
+    ]
+  },
+  {
     "normalizedName": "lucifericon",
     "displayName": "Lucifericon",
     "albums": [
@@ -4362,6 +4385,22 @@
       "Pop Rock",
       "Psychedelic Rock",
       "Rock"
+    ]
+  },
+  {
+    "normalizedName": "ucalegon",
+    "displayName": "Ucalegon",
+    "albums": [
+      {
+        "name": "Orphan",
+        "year": "2026",
+        "genres": [
+          "Progressive Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Progressive Death Metal"
     ]
   },
   {

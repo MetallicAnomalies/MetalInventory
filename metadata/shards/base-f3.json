@@ -1199,6 +1199,22 @@
     ]
   },
   {
+    "normalizedName": "conquete",
+    "displayName": "Conquête",
+    "albums": [
+      {
+        "name": "Conquête",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "coral",
     "displayName": "Coral",
     "origin": "GB",
@@ -1339,6 +1355,14 @@
       {
         "name": "Leyendas",
         "year": "2027",
+        "genres": [
+          "Heavy Metal",
+          "Power Metal"
+        ]
+      },
+      {
+        "name": "Muerte",
+        "year": "2026",
         "genres": [
           "Heavy Metal",
           "Power Metal"
@@ -1967,6 +1991,14 @@
       {
         "name": "Hands of Hunger",
         "year": "2026",
+        "genres": [
+          "Progressive Death Metal",
+          "Post-Punk"
+        ]
+      },
+      {
+        "name": "Firewatching",
+        "year": "2027",
         "genres": [
           "Progressive Death Metal",
           "Post-Punk"

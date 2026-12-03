@@ -3126,6 +3126,22 @@
     ]
   },
   {
+    "normalizedName": "suppuration",
+    "displayName": "Suppuration",
+    "albums": [
+      {
+        "name": "Bloodthirsty and Putrid Rituals",
+        "year": "2026",
+        "genres": [
+          "Brutal Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Brutal Death Metal"
+    ]
+  },
+  {
     "normalizedName": "symbol",
     "displayName": "Symbol",
     "albums": [
@@ -3748,6 +3764,24 @@
     "tags": [
       "Psychedelic Doom Metal",
       "Stoner Metal"
+    ]
+  },
+  {
+    "normalizedName": "zlotvor",
+    "displayName": "Zlotvor",
+    "albums": [
+      {
+        "name": "III",
+        "year": "2026",
+        "genres": [
+          "Death Metal",
+          "Thrash Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Death Metal",
+      "Thrash Metal"
     ]
   },
   {

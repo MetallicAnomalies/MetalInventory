@@ -236,6 +236,33 @@
           "Post-Black Metal",
           "Shoegaze"
         ]
+      },
+      {
+        "name": "Autumn Moonlight",
+        "year": "2026",
+        "genres": [
+          "Atmospheric Metal",
+          "Post-Black Metal",
+          "Shoegaze"
+        ]
+      },
+      {
+        "name": "Flowers in the Summer Garden",
+        "year": "2026",
+        "genres": [
+          "Atmospheric Metal",
+          "Post-Black Metal",
+          "Shoegaze"
+        ]
+      },
+      {
+        "name": "Love Letters",
+        "year": "2026",
+        "genres": [
+          "Atmospheric Metal",
+          "Post-Black Metal",
+          "Shoegaze"
+        ]
       }
     ],
     "tags": [
@@ -1485,6 +1512,24 @@
     ]
   },
   {
+    "normalizedName": "deusotiosus",
+    "displayName": "Deus Otiosus",
+    "albums": [
+      {
+        "name": "Wake the Dead",
+        "year": "2027",
+        "genres": [
+          "Death Metal",
+          "Thrash Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Death Metal",
+      "Thrash Metal"
+    ]
+  },
+  {
     "normalizedName": "devilgoat",
     "displayName": "Devilgoat",
     "albums": [
@@ -1498,6 +1543,14 @@
       },
       {
         "name": "May the Terror Save, Enslave, Destroy and Create",
+        "year": "2026",
+        "genres": [
+          "Raw Black Metal",
+          "Punk"
+        ]
+      },
+      {
+        "name": "Prepare for New Life!",
         "year": "2026",
         "genres": [
           "Raw Black Metal",

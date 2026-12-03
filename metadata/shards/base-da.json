@@ -690,6 +690,24 @@
     ]
   },
   {
+    "normalizedName": "apotemnophilia",
+    "displayName": "Apotemnophilia",
+    "albums": [
+      {
+        "name": "Demo 2026",
+        "year": "2026",
+        "genres": [
+          "Death Metal",
+          "Hardcore"
+        ]
+      }
+    ],
+    "tags": [
+      "Death Metal",
+      "Hardcore"
+    ]
+  },
+  {
     "normalizedName": "archaicoath",
     "displayName": "ARCHAIC OATH",
     "albums": [
@@ -5921,6 +5939,13 @@
     "albums": [
       {
         "name": "국가에 의한 고문",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      },
+      {
+        "name": "형체조차 알아볼 수 없게 지워진 (Erased Beyond Recognition)",
         "year": "2026",
         "genres": [
           "Black Metal"

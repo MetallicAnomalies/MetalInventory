@@ -1078,6 +1078,24 @@
     ]
   },
   {
+    "normalizedName": "endlesswound",
+    "displayName": "Endless Wound",
+    "albums": [
+      {
+        "name": "Void of the Damned",
+        "year": "2026",
+        "genres": [
+          "Death Metal",
+          "Hardcore"
+        ]
+      }
+    ],
+    "tags": [
+      "Death Metal",
+      "Hardcore"
+    ]
+  },
+  {
     "normalizedName": "entartung",
     "displayName": "Entartung",
     "origin": "BE",
@@ -1488,6 +1506,24 @@
     "tags": [
       "Black Metal",
       "Melodic Black Metal"
+    ]
+  },
+  {
+    "normalizedName": "gravecloud",
+    "displayName": "Gravecloud",
+    "albums": [
+      {
+        "name": "Lords of Winter",
+        "year": "2026",
+        "genres": [
+          "Symphonic Metal",
+          "Melodic Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Symphonic Metal",
+      "Melodic Death Metal"
     ]
   },
   {
@@ -2277,10 +2313,20 @@
         "genres": [
           "Sludge Metal"
         ]
+      },
+      {
+        "name": "From the Bones of the Earth",
+        "year": "2027",
+        "genres": [
+          "Groove Metal",
+          "Metalcore"
+        ]
       }
     ],
     "tags": [
-      "Sludge Metal"
+      "Sludge Metal",
+      "Groove Metal",
+      "Metalcore"
     ]
   },
   {

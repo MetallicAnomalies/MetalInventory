@@ -4471,6 +4471,14 @@
           "Slam Metal",
           "Brutal Death Metal"
         ]
+      },
+      {
+        "name": "Xenomorph Necrosis",
+        "year": "2026",
+        "genres": [
+          "Slam Metal",
+          "Brutal Death Metal"
+        ]
       }
     ],
     "tags": [
@@ -4578,6 +4586,22 @@
       "New Wave",
       "Electronic",
       "Ambient"
+    ]
+  },
+  {
+    "normalizedName": "zarpa",
+    "displayName": "Zarpa",
+    "albums": [
+      {
+        "name": "Z48",
+        "year": "2026",
+        "genres": [
+          "Heavy Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Heavy Metal"
     ]
   }
 ]

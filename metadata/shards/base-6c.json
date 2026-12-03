@@ -473,12 +473,22 @@
           "Doom Metal",
           "Drone"
         ]
+      },
+      {
+        "name": "Presence and Negation",
+        "year": "2026",
+        "genres": [
+          "Death Metal",
+          "Doom Metal",
+          "Drone"
+        ]
       }
     ],
     "tags": [
       "Death Drone",
       "Doom Metal",
-      "Drone"
+      "Drone",
+      "Death Metal"
     ]
   },
   {
@@ -1478,6 +1488,24 @@
     ],
     "tags": [
       "Black Metal"
+    ]
+  },
+  {
+    "normalizedName": "distantmirror",
+    "displayName": "Distant Mirror",
+    "albums": [
+      {
+        "name": "The Muscles of Indifference",
+        "year": "2026",
+        "genres": [
+          "Post-Black Metal",
+          "Shoegaze"
+        ]
+      }
+    ],
+    "tags": [
+      "Post-Black Metal",
+      "Shoegaze"
     ]
   },
   {

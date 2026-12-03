@@ -1675,6 +1675,24 @@
     ]
   },
   {
+    "normalizedName": "expiacion",
+    "displayName": "Expiacion",
+    "albums": [
+      {
+        "name": "Proclamacion absoluta de la embestida aniquilatoria",
+        "year": "2026",
+        "genres": [
+          "Death Metal",
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Death Metal",
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "exxasens",
     "displayName": "Exxasens",
     "origin": "ES",
@@ -1876,6 +1894,14 @@
       },
       {
         "name": "On a Plane to Oz",
+        "year": "2026",
+        "genres": [
+          "Avant-garde Various",
+          "Progressive Death Metal, Various"
+        ]
+      },
+      {
+        "name": "Christmas Blood",
         "year": "2026",
         "genres": [
           "Avant-garde Various",
@@ -4965,6 +4991,26 @@
     "tags": [
       "Israeli",
       "Children's"
+    ]
+  },
+  {
+    "normalizedName": "yossarian",
+    "displayName": "Yossarian",
+    "albums": [
+      {
+        "name": "Jen mrtví navždy tančí",
+        "year": "2027",
+        "genres": [
+          "Thrash Metal",
+          "Black Metal",
+          "Punk"
+        ]
+      }
+    ],
+    "tags": [
+      "Thrash Metal",
+      "Black Metal",
+      "Punk"
     ]
   },
   {

@@ -2164,6 +2164,22 @@
     ]
   },
   {
+    "normalizedName": "goutedcorpse",
+    "displayName": "Gouted Corpse",
+    "albums": [
+      {
+        "name": "Grave Failure",
+        "year": "2026",
+        "genres": [
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Death Metal"
+    ]
+  },
+  {
     "normalizedName": "gravehuffer",
     "displayName": "Gravehuffer",
     "albums": [
@@ -3578,6 +3594,24 @@
     ]
   },
   {
+    "normalizedName": "nailedtothegun",
+    "displayName": "Nailed to the Gun",
+    "albums": [
+      {
+        "name": "No Exit",
+        "year": "2026",
+        "genres": [
+          "Groove Metal",
+          "Thrash Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Groove Metal",
+      "Thrash Metal"
+    ]
+  },
+  {
     "normalizedName": "nebesa",
     "displayName": "Nebesa",
     "albums": [
@@ -4569,6 +4603,26 @@
     "tags": [
       "Heavy Metal",
       "Power Metal"
+    ]
+  },
+  {
+    "normalizedName": "suicidalblackmass",
+    "displayName": "Suicidal Black Mass",
+    "albums": [
+      {
+        "name": "Suicidal Black Mass",
+        "year": "2026",
+        "genres": [
+          "Doom",
+          "Black Metal",
+          "Sludge Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Doom",
+      "Black Metal",
+      "Sludge Metal"
     ]
   },
   {

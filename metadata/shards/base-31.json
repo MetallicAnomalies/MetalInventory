@@ -1521,6 +1521,20 @@
         "genres": [
           "Goregrind"
         ]
+      },
+      {
+        "name": "Black Pus Dominates",
+        "year": "2026",
+        "genres": [
+          "Goregrind"
+        ]
+      },
+      {
+        "name": "Once The Blood Started Flowing",
+        "year": "2026",
+        "genres": [
+          "Goregrind"
+        ]
       }
     ],
     "tags": [
@@ -3789,13 +3803,23 @@
           "Stoner Metal",
           "Rock"
         ]
+      },
+      {
+        "name": "Pseudo Silk Kimono",
+        "year": "2026",
+        "genres": [
+          "Doom",
+          "Stoner Metal",
+          "Rock"
+        ]
       }
     ],
     "tags": [
       "Doom Metal",
       "Stoner Metal",
       "Doom Rock",
-      "Rock"
+      "Rock",
+      "Doom"
     ]
   },
   {

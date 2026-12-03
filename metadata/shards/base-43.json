@@ -2683,6 +2683,24 @@
     ]
   },
   {
+    "normalizedName": "mausolent",
+    "displayName": "Mausolent",
+    "albums": [
+      {
+        "name": "Morbid Incarnation",
+        "year": "2026",
+        "genres": [
+          "Death Metal",
+          "Thrash Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Death Metal",
+      "Thrash Metal"
+    ]
+  },
+  {
     "normalizedName": "md45",
     "displayName": "Md.45",
     "albums": [
@@ -4020,6 +4038,22 @@
     "tags": [
       "Gothic Metal",
       "Atmospheric Rock"
+    ]
+  },
+  {
+    "normalizedName": "tottemsachem",
+    "displayName": "Tottem Sachem",
+    "albums": [
+      {
+        "name": "Upon Misantropy, Mysticism Depends",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
     ]
   },
   {

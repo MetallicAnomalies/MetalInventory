@@ -1901,6 +1901,24 @@
     ]
   },
   {
+    "normalizedName": "edolus",
+    "displayName": "Edolus",
+    "albums": [
+      {
+        "name": "Last Christmas",
+        "year": "2026",
+        "genres": [
+          "Melodic Death Metal",
+          "Power Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Melodic Death Metal",
+      "Power Metal"
+    ]
+  },
+  {
     "normalizedName": "emilbulls",
     "displayName": "Emil Bulls",
     "origin": "DE",
@@ -3410,6 +3428,24 @@
     ],
     "tags": [
       "Symphonic Black Metal"
+    ]
+  },
+  {
+    "normalizedName": "niili",
+    "displayName": "Niili",
+    "albums": [
+      {
+        "name": "Elizabeth's Obsession with Blood",
+        "year": "2026",
+        "genres": [
+          "Sludge Various",
+          "Doom Metal, Various"
+        ]
+      }
+    ],
+    "tags": [
+      "Sludge Various",
+      "Doom Metal, Various"
     ]
   },
   {

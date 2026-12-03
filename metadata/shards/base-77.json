@@ -771,6 +771,22 @@
     ]
   },
   {
+    "normalizedName": "cemeterytrip",
+    "displayName": "Cemetery Trip",
+    "albums": [
+      {
+        "name": "Dream in My Heart / Wasteland",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "cercleduchene",
     "displayName": "Cercle Du Chêne",
     "albums": [
@@ -2455,6 +2471,22 @@
     "tags": [
       "Progressive Black Metal",
       "Avant-garde Metal"
+    ]
+  },
+  {
+    "normalizedName": "insomniacontinuum",
+    "displayName": "Insomnia Continuum",
+    "albums": [
+      {
+        "name": "Девица и смерть",
+        "year": "2026",
+        "genres": [
+          "Melodic Heavy Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Melodic Heavy Metal"
     ]
   },
   {

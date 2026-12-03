@@ -1974,6 +1974,13 @@
         "genres": [
           "Post-Black Metal"
         ]
+      },
+      {
+        "name": "The Whispering Veil",
+        "year": "2026",
+        "genres": [
+          "Post-Black Metal"
+        ]
       }
     ],
     "tags": [
@@ -2590,6 +2597,22 @@
     ]
   },
   {
+    "normalizedName": "khaoessence",
+    "displayName": "Khaoessence",
+    "albums": [
+      {
+        "name": "Vengeanse from the Abyss",
+        "year": "2026",
+        "genres": [
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Death Metal"
+    ]
+  },
+  {
     "normalizedName": "kingofasgard",
     "displayName": "King of Asgard",
     "origin": "SE",
@@ -2894,6 +2917,22 @@
     "tags": [
       "Pop",
       "Rock"
+    ]
+  },
+  {
+    "normalizedName": "medievalcitywalls",
+    "displayName": "Medieval City Walls",
+    "albums": [
+      {
+        "name": "Slice",
+        "year": "2026",
+        "genres": [
+          "Progressive Stoner Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Progressive Stoner Metal"
     ]
   },
   {

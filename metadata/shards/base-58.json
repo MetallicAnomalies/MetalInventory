@@ -1730,6 +1730,13 @@
         "genres": [
           "Depressive Black Metal"
         ]
+      },
+      {
+        "name": "Demo-2026",
+        "year": "2026",
+        "genres": [
+          "Depressive Black Metal"
+        ]
       }
     ],
     "tags": [
@@ -2191,6 +2198,24 @@
     ],
     "tags": [
       "Gothic Metal"
+    ]
+  },
+  {
+    "normalizedName": "gunk",
+    "displayName": "Gunk",
+    "albums": [
+      {
+        "name": "Get Bombed",
+        "year": "2026",
+        "genres": [
+          "Stoner Metal",
+          "Sludge Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Stoner Metal",
+      "Sludge Metal"
     ]
   },
   {
@@ -3635,6 +3660,22 @@
     "tags": [
       "Atmospheric Death Metal",
       "Atmospheric Black Metal"
+    ]
+  },
+  {
+    "normalizedName": "pining",
+    "displayName": "Pining",
+    "albums": [
+      {
+        "name": "Embrace Eternity",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
     ]
   },
   {

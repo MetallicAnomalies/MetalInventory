@@ -3530,6 +3530,13 @@
         "genres": [
           "Death Metal"
         ]
+      },
+      {
+        "name": "Pantheon",
+        "year": "2026",
+        "genres": [
+          "Death Metal"
+        ]
       }
     ],
     "tags": [
@@ -4549,6 +4556,22 @@
     ]
   },
   {
+    "normalizedName": "septumpiercing",
+    "displayName": "Septum Piercing",
+    "albums": [
+      {
+        "name": "Rock n' Roll: Evil and Darkness",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "shadowkiller",
     "displayName": "Shadowkiller",
     "albums": [
@@ -5030,6 +5053,14 @@
       {
         "name": "We Must Leave You",
         "year": "2023",
+        "genres": [
+          "Sludge Metal",
+          "Noise Rock"
+        ]
+      },
+      {
+        "name": "All the World Makes Graves",
+        "year": "2027",
         "genres": [
           "Sludge Metal",
           "Noise Rock"

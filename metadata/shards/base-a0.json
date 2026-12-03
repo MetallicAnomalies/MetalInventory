@@ -476,7 +476,10 @@
       {
         "name": "Chaos Motion",
         "year": "2027",
-        "genres": []
+        "genres": [
+          "Avant-garde Metal",
+          "Technical Death Metal"
+        ]
       }
     ],
     "tags": [
@@ -1274,10 +1277,19 @@
         "genres": [
           "Atmospheric Black Metal"
         ]
+      },
+      {
+        "name": "Drýsilhamur",
+        "year": "2026",
+        "genres": [
+          "Epic Metal",
+          "Atmospheric Black Metal"
+        ]
       }
     ],
     "tags": [
-      "Atmospheric Black Metal"
+      "Atmospheric Black Metal",
+      "Epic Metal"
     ]
   },
   {
@@ -1992,6 +2004,22 @@
     ],
     "tags": [
       "Black Metal"
+    ]
+  },
+  {
+    "normalizedName": "imperatherium",
+    "displayName": "Imperatherium",
+    "albums": [
+      {
+        "name": "Reign in Hypocrisy",
+        "year": "2026",
+        "genres": [
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Death Metal"
     ]
   },
   {

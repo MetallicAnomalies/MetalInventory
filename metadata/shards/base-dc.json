@@ -1673,6 +1673,22 @@
     ]
   },
   {
+    "normalizedName": "embalmed",
+    "displayName": "Embalmed",
+    "albums": [
+      {
+        "name": "The Excruciating Pain of Torture",
+        "year": "2026",
+        "genres": [
+          "Brutal Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Brutal Death Metal"
+    ]
+  },
+  {
     "normalizedName": "erytrosy",
     "displayName": "Erytrosy",
     "albums": [
@@ -3919,10 +3935,19 @@
         "genres": [
           "Thrash Metal"
         ]
+      },
+      {
+        "name": "XX Years of Misophonic Torture",
+        "year": "2026",
+        "genres": [
+          "Thrash Metal",
+          "Crossover"
+        ]
       }
     ],
     "tags": [
-      "Thrash Metal"
+      "Thrash Metal",
+      "Crossover"
     ]
   },
   {

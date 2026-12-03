@@ -360,6 +360,22 @@
     ]
   },
   {
+    "normalizedName": "bolgen",
+    "displayName": "Bolgen",
+    "albums": [
+      {
+        "name": "Within the Folds of Shadows",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "brandedskin",
     "displayName": "Branded Skin",
     "albums": [
@@ -4342,6 +4358,26 @@
     "tags": [
       "Atmospheric Death Metal",
       "Progressive Metal"
+    ]
+  },
+  {
+    "normalizedName": "taartaros",
+    "displayName": "Taartaros",
+    "albums": [
+      {
+        "name": "Cursed in eternity",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Death Metal",
+          "Doom Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal",
+      "Death Metal",
+      "Doom Metal"
     ]
   },
   {
