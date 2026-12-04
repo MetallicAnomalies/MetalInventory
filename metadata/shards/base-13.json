@@ -1,5 +1,23 @@
 [
   {
+    "normalizedName": "13digits",
+    "displayName": "13-Digits",
+    "albums": [
+      {
+        "name": "Modern Slavery",
+        "year": "2026",
+        "genres": [
+          "Progressive Metal",
+          "Rock"
+        ]
+      }
+    ],
+    "tags": [
+      "Progressive Metal",
+      "Rock"
+    ]
+  },
+  {
     "normalizedName": "abstracter",
     "displayName": "Abstracter",
     "albums": [
@@ -554,6 +572,26 @@
     ],
     "tags": [
       "Blackened Industrial"
+    ]
+  },
+  {
+    "normalizedName": "boartaint",
+    "displayName": "Boar Taint",
+    "albums": [
+      {
+        "name": "Suburban Feline Wasteland Blues",
+        "year": "2026",
+        "genres": [
+          "Goregrind",
+          "Grindcore",
+          "Pop Punk"
+        ]
+      }
+    ],
+    "tags": [
+      "Goregrind",
+      "Grindcore",
+      "Pop Punk"
     ]
   },
   {

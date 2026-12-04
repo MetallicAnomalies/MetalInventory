@@ -4107,6 +4107,22 @@
     ]
   },
   {
+    "normalizedName": "sangreal",
+    "displayName": "Sangreal",
+    "albums": [
+      {
+        "name": "The Fisher King",
+        "year": "2027",
+        "genres": [
+          "Epic Heavy Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Epic Heavy Metal"
+    ]
+  },
+  {
     "normalizedName": "sash",
     "displayName": "Sash!",
     "origin": "DE",
@@ -5051,6 +5067,24 @@
     ],
     "tags": [
       "Melodic Black Metal"
+    ]
+  },
+  {
+    "normalizedName": "trashcompactor",
+    "displayName": "Trash Compactor",
+    "albums": [
+      {
+        "name": "Oceans of Sand",
+        "year": "2026",
+        "genres": [
+          "Thrash Metal",
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Thrash Metal",
+      "Death Metal"
     ]
   },
   {

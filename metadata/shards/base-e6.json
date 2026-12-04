@@ -3280,6 +3280,14 @@
           "Heavy Metal",
           "Groove Metal"
         ]
+      },
+      {
+        "name": "Sorcerer",
+        "year": "2026",
+        "genres": [
+          "Heavy Metal",
+          "Groove Metal"
+        ]
       }
     ],
     "tags": [
@@ -4386,6 +4394,13 @@
       {
         "name": "Rescue",
         "year": "2022",
+        "genres": [
+          "Progressive Power Metal"
+        ]
+      },
+      {
+        "name": "When Forever Comes",
+        "year": "2026",
         "genres": [
           "Progressive Power Metal"
         ]

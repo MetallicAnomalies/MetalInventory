@@ -457,10 +457,20 @@
         "genres": [
           "Ambient Black Metal"
         ]
+      },
+      {
+        "name": "მზე შენია, ბარბალ დოლაშ!",
+        "year": "2026",
+        "genres": [
+          "Atmospheric Black Metal",
+          "Ambient"
+        ]
       }
     ],
     "tags": [
-      "Ambient Black Metal"
+      "Ambient Black Metal",
+      "Atmospheric Black Metal",
+      "Ambient"
     ]
   },
   {
@@ -3934,10 +3944,22 @@
         "genres": [
           "Post-Black Metal"
         ]
+      },
+      {
+        "name": "Lujo de violencia",
+        "year": "2026",
+        "genres": [
+          "Atmospheric Post-Black Metal",
+          "Avant-garde Metal",
+          "Progressive Post-Black Metal"
+        ]
       }
     ],
     "tags": [
-      "Post-Black Metal"
+      "Post-Black Metal",
+      "Atmospheric Post-Black Metal",
+      "Avant-garde Metal",
+      "Progressive Post-Black Metal"
     ]
   },
   {

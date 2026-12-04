@@ -653,6 +653,24 @@
     ]
   },
   {
+    "normalizedName": "brodkant",
+    "displayName": "Brodkant",
+    "albums": [
+      {
+        "name": "Rejeitando a Metafísica Autoritária",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Crust Punk"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal",
+      "Crust Punk"
+    ]
+  },
+  {
     "normalizedName": "caedeous",
     "displayName": "Caedeous",
     "albums": [
@@ -1631,6 +1649,22 @@
     ]
   },
   {
+    "normalizedName": "finisgloriadei",
+    "displayName": "Finis Gloria Dei",
+    "albums": [
+      {
+        "name": "Dans les évangiles du Diable",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "fleshgrind",
     "displayName": "Fleshgrind",
     "albums": [
@@ -2255,9 +2289,20 @@
         "name": "My Wounds Existed Before Me EP",
         "year": "2026",
         "genres": []
+      },
+      {
+        "name": "My Wounds Existed Before Me",
+        "year": "2026",
+        "genres": [
+          "Avant-garde Death Metal",
+          "Thrash Metal"
+        ]
       }
     ],
-    "tags": []
+    "tags": [
+      "Avant-garde Death Metal",
+      "Thrash Metal"
+    ]
   },
   {
     "normalizedName": "jaredjamesnichols",

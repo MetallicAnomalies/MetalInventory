@@ -2862,6 +2862,22 @@
     ]
   },
   {
+    "normalizedName": "muttererde",
+    "displayName": "Mutter Erde",
+    "albums": [
+      {
+        "name": "The Trees Call Out My Name...",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "necromonger",
     "displayName": "Necromonger",
     "albums": [
@@ -3105,6 +3121,22 @@
     "tags": [
       "Progressive Deathcore",
       "16-bit"
+    ]
+  },
+  {
+    "normalizedName": "persevera",
+    "displayName": "Persevera",
+    "albums": [
+      {
+        "name": "War Is Hell",
+        "year": "2026",
+        "genres": [
+          "Heavy Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Heavy Metal"
     ]
   },
   {
@@ -3609,6 +3641,22 @@
     ],
     "tags": [
       "Death Metal"
+    ]
+  },
+  {
+    "normalizedName": "sanguinerelic",
+    "displayName": "Sanguine Relic",
+    "albums": [
+      {
+        "name": "Of the Many Dead & Phantoms",
+        "year": "2026",
+        "genres": [
+          "Raw Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Raw Black Metal"
     ]
   },
   {

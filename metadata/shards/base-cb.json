@@ -2796,10 +2796,19 @@
         "genres": [
           "Funeral Doom Metal"
         ]
+      },
+      {
+        "name": "Kevään jälkeen tuhka",
+        "year": "2026",
+        "genres": [
+          "Atmospheric Metal",
+          "Funeral Doom Metal"
+        ]
       }
     ],
     "tags": [
-      "Funeral Doom Metal"
+      "Funeral Doom Metal",
+      "Atmospheric Metal"
     ]
   },
   {
@@ -5113,6 +5122,22 @@
     ],
     "tags": [
       "Metalcore"
+    ]
+  },
+  {
+    "normalizedName": "winselmutter",
+    "displayName": "Winselmutter",
+    "albums": [
+      {
+        "name": "Schattentod in der Leibeswelt & Ketzergeyst",
+        "year": "2026",
+        "genres": [
+          "Raw Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Raw Black Metal"
     ]
   },
   {

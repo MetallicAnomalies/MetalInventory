@@ -2340,6 +2340,24 @@
     ]
   },
   {
+    "normalizedName": "fuzzritual",
+    "displayName": "Fuzz Ritual",
+    "albums": [
+      {
+        "name": "Jim",
+        "year": "2026",
+        "genres": [
+          "Doom",
+          "Stoner Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Doom",
+      "Stoner Metal"
+    ]
+  },
+  {
     "normalizedName": "grindinc",
     "displayName": "Grind Inc.",
     "albums": [
@@ -2615,12 +2633,24 @@
           "Death Metal",
           "Black Metal"
         ]
+      },
+      {
+        "name": "Solstice of the Hollowed Woods",
+        "year": "2026",
+        "genres": [
+          "Death Metal",
+          "Black Metal",
+          "Raw Metal",
+          "Atmospheric Black Metal"
+        ]
       }
     ],
     "tags": [
       "Death Black Metal",
       "Black Metal",
-      "Death Metal"
+      "Death Metal",
+      "Raw Metal",
+      "Atmospheric Black Metal"
     ]
   },
   {

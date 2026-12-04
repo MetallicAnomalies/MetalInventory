@@ -1393,6 +1393,13 @@
         "genres": [
           "Death Metal"
         ]
+      },
+      {
+        "name": "Decomposed Grave",
+        "year": "2026",
+        "genres": [
+          "Death Metal"
+        ]
       }
     ],
     "tags": [
@@ -4936,11 +4943,20 @@
           "Heavy Metal",
           "US Power Metal"
         ]
+      },
+      {
+        "name": "Templars",
+        "year": "2026",
+        "genres": [
+          "NWOBHM Metal",
+          "Heavy Metal"
+        ]
       }
     ],
     "tags": [
       "Heavy Metal",
-      "US Power Metal"
+      "US Power Metal",
+      "NWOBHM Metal"
     ]
   },
   {

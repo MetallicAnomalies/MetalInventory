@@ -473,6 +473,26 @@
     "tags": []
   },
   {
+    "normalizedName": "bilebreather",
+    "displayName": "Bile Breather",
+    "albums": [
+      {
+        "name": "Displayed as a Warning",
+        "year": "2026",
+        "genres": [
+          "Slam Metal",
+          "Brutal Death Metal",
+          "Deathcore"
+        ]
+      }
+    ],
+    "tags": [
+      "Slam Metal",
+      "Brutal Death Metal",
+      "Deathcore"
+    ]
+  },
+  {
     "normalizedName": "blessuregraves",
     "displayName": "Blessure Graves",
     "albums": [
@@ -3842,6 +3862,24 @@
     "tags": [
       "Stoner Metal",
       "Doom Metal"
+    ]
+  },
+  {
+    "normalizedName": "stagnantcesspool",
+    "displayName": "Stagnant Cesspool",
+    "albums": [
+      {
+        "name": "Eye for an Eye",
+        "year": "2026",
+        "genres": [
+          "Brutal Death Metal",
+          "Grindcore"
+        ]
+      }
+    ],
+    "tags": [
+      "Brutal Death Metal",
+      "Grindcore"
     ]
   },
   {

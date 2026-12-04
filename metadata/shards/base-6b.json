@@ -2668,11 +2668,19 @@
           "Death Metal",
           "Progressive Metal"
         ]
+      },
+      {
+        "name": "Crown of Malevolence",
+        "year": "2026",
+        "genres": [
+          "Extreme Progressive Metal"
+        ]
       }
     ],
     "tags": [
       "Death Metal",
-      "Progressive Metal"
+      "Progressive Metal",
+      "Extreme Progressive Metal"
     ]
   },
   {

@@ -1990,6 +1990,24 @@
     ]
   },
   {
+    "normalizedName": "gravitywell",
+    "displayName": "Gravity Well",
+    "albums": [
+      {
+        "name": "The Veil",
+        "year": "2026",
+        "genres": [
+          "Stoner Metal",
+          "Doom Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Stoner Metal",
+      "Doom Metal"
+    ]
+  },
+  {
     "normalizedName": "gromm",
     "displayName": "Gromm",
     "albums": [
@@ -3580,11 +3598,20 @@
           "Black Death Metal",
           "Death Metal"
         ]
+      },
+      {
+        "name": "Plague Generation",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Death Metal"
+        ]
       }
     ],
     "tags": [
       "Black Death Metal",
-      "Death Metal"
+      "Death Metal",
+      "Black Metal"
     ]
   },
   {

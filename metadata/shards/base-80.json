@@ -1181,10 +1181,18 @@
         "genres": [
           "Doom Metal"
         ]
+      },
+      {
+        "name": "Demo '25",
+        "year": "2026",
+        "genres": [
+          "Thrash Metal"
+        ]
       }
     ],
     "tags": [
-      "Doom Metal"
+      "Doom Metal",
+      "Thrash Metal"
     ]
   },
   {
@@ -4716,6 +4724,13 @@
       {
         "name": "Where Injustice Turns Into Law",
         "year": "2019",
+        "genres": [
+          "Thrash Metal"
+        ]
+      },
+      {
+        "name": "Silent Ocean's Cry",
+        "year": "2026",
         "genres": [
           "Thrash Metal"
         ]

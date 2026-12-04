@@ -638,12 +638,24 @@
           "Sludge Metal",
           "Hardcore"
         ]
+      },
+      {
+        "name": "Ethical Scarring",
+        "year": "2026",
+        "genres": [
+          "Sludge Doom Metal",
+          "Doom",
+          "Post-Metal, Metalcore"
+        ]
       }
     ],
     "tags": [
       "Post-Metal",
       "Sludge Metal",
-      "Hardcore"
+      "Hardcore",
+      "Sludge Doom Metal",
+      "Doom",
+      "Post-Metal, Metalcore"
     ]
   },
   {

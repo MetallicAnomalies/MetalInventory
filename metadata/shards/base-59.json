@@ -3302,6 +3302,26 @@
     ]
   },
   {
+    "normalizedName": "nam",
+    "displayName": "'Nam",
+    "albums": [
+      {
+        "name": "'Nam",
+        "year": "2026",
+        "genres": [
+          "Thrash Metal",
+          "Crossover Punk",
+          "Hardcore Punk"
+        ]
+      }
+    ],
+    "tags": [
+      "Thrash Metal",
+      "Crossover Punk",
+      "Hardcore Punk"
+    ]
+  },
+  {
     "normalizedName": "natan",
     "displayName": "Natan",
     "albums": [
@@ -3477,6 +3497,22 @@
     ],
     "tags": [
       "Ambient Black Metal"
+    ]
+  },
+  {
+    "normalizedName": "nettleseed",
+    "displayName": "Nettle Seed",
+    "albums": [
+      {
+        "name": "Sips of Hemlock unto Heaven",
+        "year": "2026",
+        "genres": [
+          "Atmospheric Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Atmospheric Black Metal"
     ]
   },
   {

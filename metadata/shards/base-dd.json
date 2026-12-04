@@ -494,6 +494,24 @@
     ]
   },
   {
+    "normalizedName": "bareknucklebrawl",
+    "displayName": "Bare Knuckle Brawl",
+    "albums": [
+      {
+        "name": "An Introduction to Death",
+        "year": "2026",
+        "genres": [
+          "Thrash Metal",
+          "Crossover"
+        ]
+      }
+    ],
+    "tags": [
+      "Thrash Metal",
+      "Crossover"
+    ]
+  },
+  {
     "normalizedName": "beartooth",
     "displayName": "Beartooth",
     "origin": "US",
@@ -1787,6 +1805,22 @@
       "Alternative",
       "Alternative Rock",
       "Rock"
+    ]
+  },
+  {
+    "normalizedName": "forvm",
+    "displayName": "Forvm",
+    "albums": [
+      {
+        "name": "Forum",
+        "year": "2026",
+        "genres": [
+          "Progressive Thrash Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Progressive Thrash Metal"
     ]
   },
   {

@@ -638,6 +638,26 @@
     ]
   },
   {
+    "normalizedName": "blasphemousdegradation",
+    "displayName": "Blasphemous Degradation",
+    "albums": [
+      {
+        "name": "Sulphuric Alchemy (MMXXVI)",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Death Metal",
+          "War Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal",
+      "Death Metal",
+      "War Metal"
+    ]
+  },
+  {
     "normalizedName": "blissfulstream",
     "displayName": "Blissful Stream",
     "albums": [
@@ -1435,6 +1455,24 @@
     ],
     "tags": [
       "Death Metal"
+    ]
+  },
+  {
+    "normalizedName": "fell",
+    "displayName": "Fell",
+    "albums": [
+      {
+        "name": "A New Breed of Old Hate",
+        "year": "2026",
+        "genres": [
+          "Groove Metal",
+          "Thrash Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Groove Metal",
+      "Thrash Metal"
     ]
   },
   {

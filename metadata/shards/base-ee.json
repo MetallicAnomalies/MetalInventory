@@ -2038,6 +2038,13 @@
         "genres": [
           "Metalcore"
         ]
+      },
+      {
+        "name": "No Way Back",
+        "year": "2026",
+        "genres": [
+          "Metalcore"
+        ]
       }
     ],
     "tags": [
@@ -2459,6 +2466,22 @@
     ],
     "tags": [
       "Black Metal"
+    ]
+  },
+  {
+    "normalizedName": "malignantprovidence",
+    "displayName": "Malignant Providence",
+    "albums": [
+      {
+        "name": "Beyond the Mortal Gaze",
+        "year": "2026",
+        "genres": [
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Death Metal"
     ]
   },
   {

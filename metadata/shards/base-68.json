@@ -3431,11 +3431,21 @@
           "Thrash Metal",
           "Melodic Death Metal"
         ]
+      },
+      {
+        "name": "Heavy on My Mind",
+        "year": "2026",
+        "genres": [
+          "Groove Metal",
+          "Metalcore"
+        ]
       }
     ],
     "tags": [
       "Thrash Metal",
-      "Melodic Death Metal"
+      "Melodic Death Metal",
+      "Groove Metal",
+      "Metalcore"
     ]
   },
   {

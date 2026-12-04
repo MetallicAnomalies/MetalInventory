@@ -92,6 +92,13 @@
         "genres": [
           "Depressive Black Metal"
         ]
+      },
+      {
+        "name": "Fly",
+        "year": "2026",
+        "genres": [
+          "Depressive Black Metal"
+        ]
       }
     ],
     "tags": [
@@ -179,6 +186,24 @@
     ],
     "tags": [
       "Black Metal"
+    ]
+  },
+  {
+    "normalizedName": "animusbarathrum",
+    "displayName": "Animus Barathrum",
+    "albums": [
+      {
+        "name": "Glory & Despair",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal",
+      "Death Metal"
     ]
   },
   {

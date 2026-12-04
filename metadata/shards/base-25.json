@@ -392,10 +392,16 @@
       {
         "name": "Subaltern Obsequy",
         "year": "2026",
-        "genres": []
+        "genres": [
+          "Technical Metal",
+          "Symphonic Black Metal"
+        ]
       }
     ],
-    "tags": []
+    "tags": [
+      "Technical Metal",
+      "Symphonic Black Metal"
+    ]
   },
   {
     "normalizedName": "atrox",
@@ -1979,6 +1985,22 @@
       }
     ],
     "tags": []
+  },
+  {
+    "normalizedName": "henere",
+    "displayName": "Henere",
+    "albums": [
+      {
+        "name": "Winterwar",
+        "year": "2027",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
   },
   {
     "normalizedName": "heresiarch",

@@ -947,6 +947,13 @@
         "genres": [
           "Thrash Metal"
         ]
+      },
+      {
+        "name": "I Am the Why",
+        "year": "2026",
+        "genres": [
+          "Thrash Metal"
+        ]
       }
     ],
     "tags": [
@@ -3362,6 +3369,22 @@
     ]
   },
   {
+    "normalizedName": "quartzmother",
+    "displayName": "Quartzmother",
+    "albums": [
+      {
+        "name": "Hesperus / Phosphorus",
+        "year": "2026",
+        "genres": [
+          "Post-Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Post-Black Metal"
+    ]
+  },
+  {
     "normalizedName": "relicpoint",
     "displayName": "Relic Point",
     "albums": [
@@ -4058,6 +4081,24 @@
     "tags": [
       "Progressive Metal",
       "Metalcore"
+    ]
+  },
+  {
+    "normalizedName": "toxicignition",
+    "displayName": "Toxic Ignition",
+    "albums": [
+      {
+        "name": "Toxic Ignition / Kopelchin",
+        "year": "2026",
+        "genres": [
+          "Grindcore",
+          "Goregrind"
+        ]
+      }
+    ],
+    "tags": [
+      "Grindcore",
+      "Goregrind"
     ]
   },
   {

@@ -3538,6 +3538,13 @@
         "genres": [
           "Symphonic Black Metal"
         ]
+      },
+      {
+        "name": "Nightmare Enthroned",
+        "year": "2026",
+        "genres": [
+          "Symphonic Black Metal"
+        ]
       }
     ],
     "tags": [
@@ -5041,6 +5048,22 @@
     "tags": [
       "Jazz",
       "Rock"
+    ]
+  },
+  {
+    "normalizedName": "звездныихрам",
+    "displayName": "Звёздный Храм",
+    "albums": [
+      {
+        "name": "Смерть Светил",
+        "year": "2026",
+        "genres": [
+          "Atmospheric Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Atmospheric Black Metal"
     ]
   }
 ]
