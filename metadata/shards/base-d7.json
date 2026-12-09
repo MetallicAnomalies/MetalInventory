@@ -2948,10 +2948,18 @@
         "genres": [
           "Melodic Black Metal"
         ]
+      },
+      {
+        "name": "Hades",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
       }
     ],
     "tags": [
-      "Melodic Black Metal"
+      "Melodic Black Metal",
+      "Black Metal"
     ]
   },
   {
@@ -3155,6 +3163,24 @@
     "tags": [
       "Heavy Metal",
       "Hard Rock"
+    ]
+  },
+  {
+    "normalizedName": "pagan",
+    "displayName": "Pagãn",
+    "albums": [
+      {
+        "name": "The Harvest",
+        "year": "2026",
+        "genres": [
+          "Progressive Metal",
+          "Melodic Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Progressive Metal",
+      "Melodic Death Metal"
     ]
   },
   {
@@ -3886,6 +3912,40 @@
     ],
     "tags": [
       "Black Metal"
+    ]
+  },
+  {
+    "normalizedName": "skvѣrnа",
+    "displayName": "Skvѣrnа",
+    "albums": [
+      {
+        "name": "Хлад войны",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
+    "normalizedName": "snakebyte",
+    "displayName": "Snakebyte",
+    "albums": [
+      {
+        "name": "Progenitor",
+        "year": "2026",
+        "genres": [
+          "Thrash Metal",
+          "Heavy Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Thrash Metal",
+      "Heavy Metal"
     ]
   },
   {

@@ -1083,6 +1083,22 @@
     ]
   },
   {
+    "normalizedName": "farmawujaeugeniusza",
+    "displayName": "Farma Wuja Eugeniusza",
+    "albums": [
+      {
+        "name": "Dziki",
+        "year": "2026",
+        "genres": [
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Death Metal"
+    ]
+  },
+  {
     "normalizedName": "fitforaking",
     "displayName": "Fit For A King",
     "origin": "US",
@@ -1785,6 +1801,29 @@
     ],
     "tags": [
       "Children's"
+    ]
+  },
+  {
+    "normalizedName": "krovsatani",
+    "displayName": "Krov Satani",
+    "albums": [
+      {
+        "name": "For Pagan Blood... Christ Shall Fall",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      },
+      {
+        "name": "Les Snov",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
     ]
   },
   {
@@ -3378,6 +3417,13 @@
       },
       {
         "name": "Ha etz ha aassur (bonus track)",
+        "year": "2026",
+        "genres": [
+          "Raw Black Metal"
+        ]
+      },
+      {
+        "name": "False Prophet and Unending Suffering of the Human Nature",
         "year": "2026",
         "genres": [
           "Raw Black Metal"

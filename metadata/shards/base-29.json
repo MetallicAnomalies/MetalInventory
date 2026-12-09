@@ -4157,6 +4157,13 @@
         "genres": [
           "Death Metal"
         ]
+      },
+      {
+        "name": "Pitch Black Souls",
+        "year": "2026",
+        "genres": [
+          "Death Metal"
+        ]
       }
     ],
     "tags": [
@@ -5229,6 +5236,26 @@
     ]
   },
   {
+    "normalizedName": "violentcrush",
+    "displayName": "ViölentCrush",
+    "albums": [
+      {
+        "name": "Let's Kill Varg (Tonight!)",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Speed Metal",
+          "Punk"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal",
+      "Speed Metal",
+      "Punk"
+    ]
+  },
+  {
     "normalizedName": "vojd",
     "displayName": "Vojd",
     "albums": [
@@ -5315,6 +5342,14 @@
       },
       {
         "name": "Warp Riders",
+        "year": "2026",
+        "genres": [
+          "Stoner Metal",
+          "Doom Metal"
+        ]
+      },
+      {
+        "name": "Methadone Teeth & Cheap Whiskey",
         "year": "2026",
         "genres": [
           "Stoner Metal",

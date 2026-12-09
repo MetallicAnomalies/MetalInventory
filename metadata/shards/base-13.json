@@ -586,6 +586,15 @@
           "Grindcore",
           "Pop Punk"
         ]
+      },
+      {
+        "name": "Hookers Without Borders",
+        "year": "2026",
+        "genres": [
+          "Goregrind",
+          "Grindcore",
+          "Pop Punk"
+        ]
       }
     ],
     "tags": [
@@ -3175,10 +3184,18 @@
         "genres": [
           "Thrash Metal"
         ]
+      },
+      {
+        "name": "Rancor Live Demo '26",
+        "year": "2026",
+        "genres": [
+          "Death Metal"
+        ]
       }
     ],
     "tags": [
-      "Thrash Metal"
+      "Thrash Metal",
+      "Death Metal"
     ]
   },
   {

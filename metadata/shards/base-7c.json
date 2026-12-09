@@ -3655,6 +3655,14 @@
           "Black Metal",
           "Dark Ambient"
         ]
+      },
+      {
+        "name": "Iskra",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Dark Ambient"
+        ]
       }
     ],
     "tags": [
@@ -4576,6 +4584,30 @@
           "Cd",
           "Southern Lord"
         ]
+      },
+      {
+        "name": "2026.03.31 Universal Theatre, Los Angeles, CA USA",
+        "year": "2026",
+        "genres": [
+          "Drone Metal",
+          "Doom Metal"
+        ]
+      },
+      {
+        "name": "2026.10.04 The Vogue, Indianapolis IN USA",
+        "year": "2026",
+        "genres": [
+          "Drone Metal",
+          "Doom Metal"
+        ]
+      },
+      {
+        "name": "2026.10.03 The Caverns, Pelham TN USA",
+        "year": "2026",
+        "genres": [
+          "Drone Metal",
+          "Doom Metal"
+        ]
       }
     ],
     "tags": [
@@ -4586,7 +4618,8 @@
       "Demo",
       "Get",
       "Cd",
-      "Southern Lord"
+      "Southern Lord",
+      "Doom Metal"
     ],
     "origin": "US"
   },

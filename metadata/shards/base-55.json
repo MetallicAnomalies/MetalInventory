@@ -2323,6 +2323,26 @@
     ]
   },
   {
+    "normalizedName": "johnczernecki",
+    "displayName": "John Czernecki",
+    "albums": [
+      {
+        "name": "The Celtic Cross",
+        "year": "2026",
+        "genres": [
+          "Doom",
+          "Stoner Metal",
+          "Rock"
+        ]
+      }
+    ],
+    "tags": [
+      "Doom",
+      "Stoner Metal",
+      "Rock"
+    ]
+  },
+  {
     "normalizedName": "knorkator",
     "displayName": "Knorkator",
     "origin": "DE",
@@ -2681,6 +2701,22 @@
     "tags": [
       "Hardcore",
       "Metalcore"
+    ]
+  },
+  {
+    "normalizedName": "maesmorrendo",
+    "displayName": "Mães Morrendo",
+    "albums": [
+      {
+        "name": "Demos da Morte",
+        "year": "2026",
+        "genres": [
+          "Doom Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Doom Metal"
     ]
   },
   {
@@ -4000,6 +4036,13 @@
         "genres": [
           "Death Metal"
         ]
+      },
+      {
+        "name": "I Am Above the Sun",
+        "year": "2026",
+        "genres": [
+          "Death Metal"
+        ]
       }
     ],
     "tags": [
@@ -5166,6 +5209,13 @@
     "albums": [
       {
         "name": "Ghash / Źmiarćvieły",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      },
+      {
+        "name": "Psalmy Biazbožnaści",
         "year": "2026",
         "genres": [
           "Black Metal"

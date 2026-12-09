@@ -3409,6 +3409,26 @@
     ]
   },
   {
+    "normalizedName": "lastcalldisaster",
+    "displayName": "Last Call Disaster",
+    "albums": [
+      {
+        "name": "Hollow Frame",
+        "year": "2026",
+        "genres": [
+          "Melodic Groove Metal",
+          "Metalcore",
+          "Hard Rock"
+        ]
+      }
+    ],
+    "tags": [
+      "Melodic Groove Metal",
+      "Metalcore",
+      "Hard Rock"
+    ]
+  },
+  {
     "normalizedName": "leukemia",
     "displayName": "Leukemia",
     "albums": [
@@ -3919,6 +3939,22 @@
       }
     ],
     "tags": []
+  },
+  {
+    "normalizedName": "mystiicalorder",
+    "displayName": "Mystiical Order",
+    "albums": [
+      {
+        "name": "Beyond the Eternal",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
   },
   {
     "normalizedName": "nailwithin",

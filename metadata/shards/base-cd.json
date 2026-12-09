@@ -3806,10 +3806,20 @@
         "genres": [
           "Black Metal, Dark Ambient"
         ]
+      },
+      {
+        "name": "War Against the Christian Kingdom (Demo)",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Dark Ambient"
+        ]
       }
     ],
     "tags": [
-      "Black Metal, Dark Ambient"
+      "Black Metal, Dark Ambient",
+      "Black Metal",
+      "Dark Ambient"
     ]
   },
   {
@@ -4179,6 +4189,26 @@
     "tags": [
       "Stoner Metal",
       "Sludge Metal"
+    ]
+  },
+  {
+    "normalizedName": "tusken",
+    "displayName": "Tusken",
+    "albums": [
+      {
+        "name": "Sans un cri",
+        "year": "2026",
+        "genres": [
+          "Sludge Metal",
+          "Groove Metal",
+          "Post-Hardcore"
+        ]
+      }
+    ],
+    "tags": [
+      "Sludge Metal",
+      "Groove Metal",
+      "Post-Hardcore"
     ]
   },
   {

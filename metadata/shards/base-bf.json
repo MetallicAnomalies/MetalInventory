@@ -1635,6 +1635,24 @@
     ]
   },
   {
+    "normalizedName": "fayencedream",
+    "displayName": "Fayence Dream",
+    "albums": [
+      {
+        "name": "Fear and Contentment",
+        "year": "2026",
+        "genres": [
+          "Various, Shred Metal",
+          "Technical Melodic Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Various, Shred Metal",
+      "Technical Melodic Death Metal"
+    ]
+  },
+  {
     "normalizedName": "finalstage",
     "displayName": "Final Stage",
     "albums": [
@@ -3391,10 +3409,20 @@
         "genres": [
           "Crossover Thrash"
         ]
+      },
+      {
+        "name": "Chthonic Blade",
+        "year": "2026",
+        "genres": [
+          "Atmospheric Drone Metal",
+          "Doom Metal"
+        ]
       }
     ],
     "tags": [
-      "Crossover Thrash"
+      "Crossover Thrash",
+      "Atmospheric Drone Metal",
+      "Doom Metal"
     ]
   },
   {

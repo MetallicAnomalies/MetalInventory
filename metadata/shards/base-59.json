@@ -1040,6 +1040,26 @@
     ]
   },
   {
+    "normalizedName": "cote",
+    "displayName": "C.O.T.E.",
+    "albums": [
+      {
+        "name": "C.O.T.E. (Children of the Earth)",
+        "year": "2026",
+        "genres": [
+          "Doom",
+          "Heavy Metal",
+          "Hard Rock"
+        ]
+      }
+    ],
+    "tags": [
+      "Doom",
+      "Heavy Metal",
+      "Hard Rock"
+    ]
+  },
+  {
     "normalizedName": "crimsonroots",
     "displayName": "Crimson Roots",
     "origin": "GB",
@@ -4530,6 +4550,24 @@
     "tags": [
       "Groove Heavy Metal",
       "Heavy Metal"
+    ]
+  },
+  {
+    "normalizedName": "stonebarrow",
+    "displayName": "Stone Barrow",
+    "albums": [
+      {
+        "name": "Biting Hounds & Fighting Men.",
+        "year": "2026",
+        "genres": [
+          "Heavy Influences",
+          "Speed Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Heavy Influences",
+      "Speed Metal"
     ]
   },
   {

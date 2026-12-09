@@ -476,6 +476,13 @@
         "genres": [
           "Death Metal"
         ]
+      },
+      {
+        "name": "The Demo(n)s",
+        "year": "2026",
+        "genres": [
+          "Death Metal"
+        ]
       }
     ],
     "tags": [
@@ -3121,6 +3128,22 @@
     ]
   },
   {
+    "normalizedName": "noroi",
+    "displayName": "Noroi",
+    "albums": [
+      {
+        "name": "Antipodean Horror, 28.11.26",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "ntrance",
     "displayName": "N-Trance",
     "origin": "GB",
@@ -4747,6 +4770,64 @@
     ],
     "tags": [
       "Thrash Metal"
+    ]
+  },
+  {
+    "normalizedName": "trollrufer",
+    "displayName": "Trollrufer",
+    "albums": [
+      {
+        "name": "Mein Weg",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      },
+      {
+        "name": "Frost",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      },
+      {
+        "name": "Denn ich bin Kosmos",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      },
+      {
+        "name": "Hels Umarmung",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      },
+      {
+        "name": "Waldgang",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      },
+      {
+        "name": "Menschen",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      },
+      {
+        "name": "Fimbulwinter",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
     ]
   },
   {

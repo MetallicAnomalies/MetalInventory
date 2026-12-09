@@ -2833,6 +2833,22 @@
     ]
   },
   {
+    "normalizedName": "hoveringlifeless",
+    "displayName": "Hovering Lifeless",
+    "albums": [
+      {
+        "name": "Event Horizon",
+        "year": "2026",
+        "genres": [
+          "Atmospheric Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Atmospheric Black Metal"
+    ]
+  },
+  {
     "normalizedName": "humanitydefiled",
     "displayName": "Humanity Defiled",
     "albums": [
@@ -4562,6 +4578,26 @@
     ],
     "tags": [
       "Melodic Thrash Metal"
+    ]
+  },
+  {
+    "normalizedName": "scare",
+    "displayName": "Scare",
+    "albums": [
+      {
+        "name": "Thanks for Nothing, Goodnight",
+        "year": "2027",
+        "genres": [
+          "Sludge Metal",
+          "Hardcore",
+          "Crust Punk"
+        ]
+      }
+    ],
+    "tags": [
+      "Sludge Metal",
+      "Hardcore",
+      "Crust Punk"
     ]
   },
   {

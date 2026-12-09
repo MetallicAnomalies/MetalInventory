@@ -1071,6 +1071,24 @@
     ]
   },
   {
+    "normalizedName": "beyondthedark",
+    "displayName": "Beyond the Dark",
+    "albums": [
+      {
+        "name": "Circe's Last Will",
+        "year": "2027",
+        "genres": [
+          "Melodic Death Metal",
+          "Metalcore"
+        ]
+      }
+    ],
+    "tags": [
+      "Melodic Death Metal",
+      "Metalcore"
+    ]
+  },
+  {
     "normalizedName": "blackbonedangel",
     "displayName": "Black Boned Angel",
     "albums": [
@@ -4475,6 +4493,22 @@
     "tags": [
       "Black Metal",
       "Dark Ambient"
+    ]
+  },
+  {
+    "normalizedName": "theorderofthechaosstar",
+    "displayName": "The Order of the Chaos Star",
+    "albums": [
+      {
+        "name": "The Order of the Chaos Star",
+        "year": "2026",
+        "genres": [
+          "Melodic Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Melodic Black Metal"
     ]
   },
   {

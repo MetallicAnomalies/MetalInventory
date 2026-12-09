@@ -800,6 +800,13 @@
         "genres": [
           "Progressive Metal"
         ]
+      },
+      {
+        "name": "Memories of the past",
+        "year": "2026",
+        "genres": [
+          "Progressive Metal"
+        ]
       }
     ],
     "tags": [
@@ -2103,6 +2110,13 @@
         "genres": [
           "Black Metal"
         ]
+      },
+      {
+        "name": "Izvoare de Singe",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
       }
     ],
     "tags": [
@@ -3130,6 +3144,22 @@
       "Depressive Black Metal",
       "Ambient",
       "Black Metal"
+    ]
+  },
+  {
+    "normalizedName": "recklessreapers",
+    "displayName": "Reckless Reapers",
+    "albums": [
+      {
+        "name": "Forces of the Night",
+        "year": "2026",
+        "genres": [
+          "Heavy Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Heavy Metal"
     ]
   },
   {

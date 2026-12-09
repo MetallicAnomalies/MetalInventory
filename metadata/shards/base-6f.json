@@ -413,6 +413,13 @@
         "genres": [
           "Black Metal"
         ]
+      },
+      {
+        "name": "Regnum Tenebrae",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
       }
     ],
     "tags": [
@@ -2277,6 +2284,22 @@
     ]
   },
   {
+    "normalizedName": "hexenorden",
+    "displayName": "HexenOrden",
+    "albums": [
+      {
+        "name": "Bound to the Orden",
+        "year": "2026",
+        "genres": [
+          "Symphonic Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Symphonic Black Metal"
+    ]
+  },
+  {
     "normalizedName": "hkspk",
     "displayName": "HKSPK",
     "albums": [
@@ -2696,6 +2719,22 @@
     ],
     "tags": [
       "Heavy Metal"
+    ]
+  },
+  {
+    "normalizedName": "kunigaikstis",
+    "displayName": "Kunigaikštis",
+    "albums": [
+      {
+        "name": "Funeral ov Rex",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
     ]
   },
   {

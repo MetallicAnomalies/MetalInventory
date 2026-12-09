@@ -955,12 +955,22 @@
           "Brutal Death Metal",
           "Deathcore"
         ]
+      },
+      {
+        "name": "B.B.C",
+        "year": "2026",
+        "genres": [
+          "Slam Metal",
+          "Brutal Death Metal",
+          "Deathcore"
+        ]
       }
     ],
     "tags": [
       "Slam Deathcore",
       "Brutal Death Metal",
-      "Deathcore"
+      "Deathcore",
+      "Slam Metal"
     ]
   },
   {
@@ -2780,6 +2790,13 @@
         "genres": [
           "Melodic Black Metal"
         ]
+      },
+      {
+        "name": "Venenum Mortis",
+        "year": "2026",
+        "genres": [
+          "Melodic Black Metal"
+        ]
       }
     ],
     "tags": [
@@ -3981,11 +3998,20 @@
         "genres": [
           "Symphonic Metal"
         ]
+      },
+      {
+        "name": "Someone Killed the Pope",
+        "year": "2027",
+        "genres": [
+          "Symphonic Metal",
+          "Rock"
+        ]
       }
     ],
     "tags": [
       "Symphonic Metal",
-      "Power Metal"
+      "Power Metal",
+      "Rock"
     ]
   },
   {

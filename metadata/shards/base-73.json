@@ -628,11 +628,19 @@
           "Heavy Metal",
           "Doom Metal"
         ]
+      },
+      {
+        "name": "As the Blood Fills",
+        "year": "2026",
+        "genres": [
+          "Melodic Death Metal"
+        ]
       }
     ],
     "tags": [
       "Heavy Metal",
-      "Doom Metal"
+      "Doom Metal",
+      "Melodic Death Metal"
     ]
   },
   {
@@ -3625,6 +3633,14 @@
     "albums": [
       {
         "name": "Touch Grass",
+        "year": "2026",
+        "genres": [
+          "Stoner Metal",
+          "Rock"
+        ]
+      },
+      {
+        "name": "Santa's Back! (After an Affair with an Alleged Chinese Spy)",
         "year": "2026",
         "genres": [
           "Stoner Metal",

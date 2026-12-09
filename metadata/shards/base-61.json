@@ -566,6 +566,28 @@
     ]
   },
   {
+    "normalizedName": "brokemypencil",
+    "displayName": "BrokeMyPencil",
+    "albums": [
+      {
+        "name": "Doomy Sludgy Metal Songs (Which i Really Didn't Bother Releasing Because They Weren't Good)",
+        "year": "2026",
+        "genres": []
+      },
+      {
+        "name": "I Am Marco, You Are Polo",
+        "year": "2026",
+        "genres": []
+      },
+      {
+        "name": "Furry Ass Noise Wall",
+        "year": "2026",
+        "genres": []
+      }
+    ],
+    "tags": []
+  },
+  {
     "normalizedName": "chroniclesban",
     "displayName": "Chronicles (Ban)",
     "albums": [
@@ -2871,6 +2893,22 @@
     ]
   },
   {
+    "normalizedName": "ottitisaghuda",
+    "displayName": "Ottitis Aghüda",
+    "albums": [
+      {
+        "name": "Perturbação",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "partypietpablo",
     "displayName": "Party Piet Pablo",
     "origin": "NL",
@@ -2951,6 +2989,24 @@
     ],
     "tags": [
       "Pop"
+    ]
+  },
+  {
+    "normalizedName": "poisonangel",
+    "displayName": "Poison Angel",
+    "albums": [
+      {
+        "name": "Quadrivium Inferno",
+        "year": "2026",
+        "genres": [
+          "Thrash Metal",
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Thrash Metal",
+      "Black Metal"
     ]
   },
   {

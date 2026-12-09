@@ -4007,6 +4007,24 @@
     ]
   },
   {
+    "normalizedName": "mysticcrystal",
+    "displayName": "Mystic Crystal",
+    "albums": [
+      {
+        "name": "Mystic Crystal",
+        "year": "2026",
+        "genres": [
+          "Heavy Metal",
+          "Hard Rock"
+        ]
+      }
+    ],
+    "tags": [
+      "Heavy Metal",
+      "Hard Rock"
+    ]
+  },
+  {
     "normalizedName": "mystrez",
     "displayName": "Mystrez",
     "albums": [
@@ -5633,6 +5651,22 @@
     ],
     "tags": [
       "Black Metal"
+    ]
+  },
+  {
+    "normalizedName": "underthemortuary",
+    "displayName": "Under the Mortuary",
+    "albums": [
+      {
+        "name": "Demo 2026",
+        "year": "2026",
+        "genres": [
+          "Brutal Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Brutal Death Metal"
     ]
   },
   {

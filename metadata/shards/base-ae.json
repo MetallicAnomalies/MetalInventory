@@ -1005,6 +1005,22 @@
     ]
   },
   {
+    "normalizedName": "drauliht",
+    "displayName": "Drauliht",
+    "albums": [
+      {
+        "name": "Maschinenpersonal",
+        "year": "2026",
+        "genres": [
+          "Melodic Blackened Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Melodic Blackened Death Metal"
+    ]
+  },
+  {
     "normalizedName": "echidna",
     "displayName": "Echidna",
     "origin": "PT",
@@ -1824,6 +1840,26 @@
       "Industrial Doom Metal",
       "Sludge Metal",
       "Noise"
+    ]
+  },
+  {
+    "normalizedName": "graveyardperversions",
+    "displayName": "Graveyard Perversions",
+    "albums": [
+      {
+        "name": "Born of a Filthy Womb",
+        "year": "2026",
+        "genres": [
+          "Death Metal",
+          "Groove Metal",
+          "Grindcore"
+        ]
+      }
+    ],
+    "tags": [
+      "Death Metal",
+      "Groove Metal",
+      "Grindcore"
     ]
   },
   {

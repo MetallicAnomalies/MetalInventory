@@ -391,6 +391,24 @@
     ]
   },
   {
+    "normalizedName": "blessedbe",
+    "displayName": "Blessed Be",
+    "albums": [
+      {
+        "name": "Dark Ages",
+        "year": "2026",
+        "genres": [
+          "Death Metal",
+          "Hardcore"
+        ]
+      }
+    ],
+    "tags": [
+      "Death Metal",
+      "Hardcore"
+    ]
+  },
+  {
     "normalizedName": "brandnew",
     "displayName": "Brand New",
     "origin": "US",
@@ -3800,6 +3818,22 @@
     ]
   },
   {
+    "normalizedName": "nunnery",
+    "displayName": "Nunnery",
+    "albums": [
+      {
+        "name": "Unto Others",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "obsceneeulogy",
     "displayName": "Obscene Eulogy",
     "albums": [
@@ -3849,6 +3883,35 @@
     "tags": [
       "Crossover Thrash",
       "Hardcore"
+    ]
+  },
+  {
+    "normalizedName": "octotanker",
+    "displayName": "Octotanker",
+    "albums": [
+      {
+        "name": "Servants",
+        "year": "2027",
+        "genres": [
+          "Stoner Metal",
+          "Doom Metal",
+          "Grunge"
+        ]
+      },
+      {
+        "name": "Galactic Pastures",
+        "year": "2026",
+        "genres": [
+          "Stoner Metal",
+          "Doom Metal",
+          "Grunge"
+        ]
+      }
+    ],
+    "tags": [
+      "Stoner Metal",
+      "Doom Metal",
+      "Grunge"
     ]
   },
   {

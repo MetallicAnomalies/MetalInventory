@@ -1073,6 +1073,22 @@
     ]
   },
   {
+    "normalizedName": "engris",
+    "displayName": "En:Gris",
+    "albums": [
+      {
+        "name": "Interregno: the Process of Leaving",
+        "year": "2026",
+        "genres": [
+          "Post-Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Post-Black Metal"
+    ]
+  },
+  {
     "normalizedName": "eternaldecision",
     "displayName": "Eternal Decision",
     "albums": [
@@ -3522,6 +3538,22 @@
     ],
     "tags": [
       "Metalcore"
+    ]
+  },
+  {
+    "normalizedName": "theawaken",
+    "displayName": "The Awaken",
+    "albums": [
+      {
+        "name": "La historia es nuestra",
+        "year": "2026",
+        "genres": [
+          "Progressive Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Progressive Metal"
     ]
   },
   {

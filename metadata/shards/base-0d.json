@@ -97,6 +97,22 @@
     ]
   },
   {
+    "normalizedName": "amorosi",
+    "displayName": "Amorosi",
+    "albums": [
+      {
+        "name": "Amorosi",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "anagnorisis",
     "displayName": "Anagnorisis",
     "albums": [
@@ -3265,6 +3281,14 @@
     "albums": [
       {
         "name": "Changing Times b/w Double Life",
+        "year": "2026",
+        "genres": [
+          "Heavy Metal",
+          "Doom Metal"
+        ]
+      },
+      {
+        "name": "Borrowed Eyes",
         "year": "2026",
         "genres": [
           "Heavy Metal",

@@ -27,11 +27,21 @@
           "Death Doom Metal",
           "Symphonic Death Metal"
         ]
+      },
+      {
+        "name": "Trollsyn",
+        "year": "2027",
+        "genres": [
+          "Symphonic Doom Metal",
+          "Death Metal"
+        ]
       }
     ],
     "tags": [
       "Death Doom Metal",
-      "Symphonic Death Metal"
+      "Symphonic Death Metal",
+      "Symphonic Doom Metal",
+      "Death Metal"
     ]
   },
   {
@@ -4764,6 +4774,22 @@
     ]
   },
   {
+    "normalizedName": "soulareon",
+    "displayName": "Soulareon",
+    "albums": [
+      {
+        "name": "Beyond the seal",
+        "year": "2026",
+        "genres": [
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Death Metal"
+    ]
+  },
+  {
     "normalizedName": "stellae",
     "displayName": "Stellae",
     "albums": [
@@ -5829,6 +5855,22 @@
     ],
     "tags": [
       "Progressive Metal"
+    ]
+  },
+  {
+    "normalizedName": "vyse",
+    "displayName": "Vyse",
+    "albums": [
+      {
+        "name": "The Scythe of Vyse",
+        "year": "2026",
+        "genres": [
+          "Heavy Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Heavy Metal"
     ]
   },
   {

@@ -2442,6 +2442,24 @@
     "origin": "US"
   },
   {
+    "normalizedName": "gvozdenanychta",
+    "displayName": "Gvozdena Nychta",
+    "albums": [
+      {
+        "name": "Obscure Convoy",
+        "year": "2027",
+        "genres": [
+          "Raw Black Metal",
+          "Punk"
+        ]
+      }
+    ],
+    "tags": [
+      "Raw Black Metal",
+      "Punk"
+    ]
+  },
+  {
     "normalizedName": "habanotnechama",
     "displayName": "HaBanot Nechama",
     "origin": "IL",

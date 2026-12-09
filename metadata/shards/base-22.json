@@ -1,5 +1,21 @@
 [
   {
+    "normalizedName": "55gore",
+    "displayName": "55Gore",
+    "albums": [
+      {
+        "name": "Decadent Accumulation of Decade Long Debauchery Composed in Sanguine Hue Permeating from Verses That Reek of Shit and Piss",
+        "year": "2026",
+        "genres": [
+          "Goregrind"
+        ]
+      }
+    ],
+    "tags": [
+      "Goregrind"
+    ]
+  },
+  {
     "normalizedName": "abscendent",
     "displayName": "Abscendent",
     "origin": "IT",
@@ -3490,6 +3506,13 @@
         "genres": [
           "Atmospheric Black Metal"
         ]
+      },
+      {
+        "name": "Resuscitate",
+        "year": "2026",
+        "genres": [
+          "Atmospheric Black Metal"
+        ]
       }
     ],
     "tags": [
@@ -3656,6 +3679,24 @@
     "tags": [
       "Heavy Metal",
       "Hard Rock"
+    ]
+  },
+  {
+    "normalizedName": "ringbearer",
+    "displayName": "Ringbearer",
+    "albums": [
+      {
+        "name": "A Squalid Consummation",
+        "year": "2026",
+        "genres": [
+          "Atmospheric Metal",
+          "Raw Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Atmospheric Metal",
+      "Raw Black Metal"
     ]
   },
   {

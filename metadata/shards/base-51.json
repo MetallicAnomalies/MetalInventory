@@ -1728,6 +1728,22 @@
     ]
   },
   {
+    "normalizedName": "funeraldemon",
+    "displayName": "Funeral Demon",
+    "albums": [
+      {
+        "name": "...and the Void Drains the Darkness",
+        "year": "2026",
+        "genres": [
+          "Depressive Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Depressive Black Metal"
+    ]
+  },
+  {
     "normalizedName": "genocidepact",
     "displayName": "Genocide Pact",
     "origin": "US",
@@ -3639,10 +3655,19 @@
         "genres": [
           "Progressive Metal"
         ]
+      },
+      {
+        "name": "Liminal",
+        "year": "2027",
+        "genres": [
+          "Progressive Metal",
+          "Power Metal"
+        ]
       }
     ],
     "tags": [
-      "Progressive Metal"
+      "Progressive Metal",
+      "Power Metal"
     ]
   },
   {

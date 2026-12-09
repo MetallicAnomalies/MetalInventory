@@ -621,6 +621,22 @@
     ]
   },
   {
+    "normalizedName": "cineraltyranny",
+    "displayName": "Cineral Tyranny",
+    "albums": [
+      {
+        "name": "Nuclear Massacre",
+        "year": "2026",
+        "genres": [
+          "Thrash Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Thrash Metal"
+    ]
+  },
+  {
     "normalizedName": "clearskynailstorm",
     "displayName": "Clear Sky Nailstorm",
     "origin": "DE",
@@ -809,6 +825,24 @@
       "Trancecore",
       "Electronic",
       "Dubstep"
+    ]
+  },
+  {
+    "normalizedName": "cullcutter",
+    "displayName": "Cull Cutter",
+    "albums": [
+      {
+        "name": "Hermit",
+        "year": "2026",
+        "genres": [
+          "Death Hip-Hop",
+          "Sludge Metal, Hip-Hop"
+        ]
+      }
+    ],
+    "tags": [
+      "Death Hip-Hop",
+      "Sludge Metal, Hip-Hop"
     ]
   },
   {
@@ -1822,6 +1856,24 @@
     ]
   },
   {
+    "normalizedName": "fleshformed",
+    "displayName": "Fleshformed",
+    "albums": [
+      {
+        "name": "Demo MMXXVI",
+        "year": "2026",
+        "genres": [
+          "Slam Metal",
+          "Brutal Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Slam Metal",
+      "Brutal Death Metal"
+    ]
+  },
+  {
     "normalizedName": "foam",
     "displayName": "Foam",
     "albums": [
@@ -1927,6 +1979,24 @@
     ],
     "tags": [
       "Progressive Rock"
+    ]
+  },
+  {
+    "normalizedName": "gashfaith",
+    "displayName": "Gash Faith",
+    "albums": [
+      {
+        "name": "Fear Made Flesh",
+        "year": "2026",
+        "genres": [
+          "Industrial",
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Industrial",
+      "Death Metal"
     ]
   },
   {
@@ -2493,6 +2563,28 @@
     ]
   },
   {
+    "normalizedName": "hebikatana",
+    "displayName": "Hebi Katana",
+    "albums": [
+      {
+        "name": "Live in Canada",
+        "year": "2026",
+        "genres": [
+          "Stoner Doom Metal",
+          "Doom",
+          "Heavy Metal",
+          "Rock"
+        ]
+      }
+    ],
+    "tags": [
+      "Stoner Doom Metal",
+      "Doom",
+      "Heavy Metal",
+      "Rock"
+    ]
+  },
+  {
     "normalizedName": "highparasite",
     "displayName": "High Parasite",
     "origin": "GB",
@@ -2623,6 +2715,22 @@
     ],
     "tags": [
       "Progressive Black Metal"
+    ]
+  },
+  {
+    "normalizedName": "infernalcourse",
+    "displayName": "Infernal Course",
+    "albums": [
+      {
+        "name": "Pandemic Politics",
+        "year": "2026",
+        "genres": [
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Death Metal"
     ]
   },
   {

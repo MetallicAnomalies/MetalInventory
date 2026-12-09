@@ -522,6 +522,24 @@
     ]
   },
   {
+    "normalizedName": "badresilience",
+    "displayName": "Bad Resilience",
+    "albums": [
+      {
+        "name": "Humanicide",
+        "year": "2026",
+        "genres": [
+          "Grindcore",
+          "Noisecore"
+        ]
+      }
+    ],
+    "tags": [
+      "Grindcore",
+      "Noisecore"
+    ]
+  },
+  {
     "normalizedName": "benjaminfrancisleftwich",
     "displayName": "Benjamin Francis Leftwich",
     "origin": "GB",
@@ -2181,11 +2199,19 @@
           "Thrash Metal",
           "Melodic Death Metal"
         ]
+      },
+      {
+        "name": "Burning Consequence",
+        "year": "2026",
+        "genres": [
+          "Melodic Thrash Metal"
+        ]
       }
     ],
     "tags": [
       "Thrash Metal",
-      "Melodic Death Metal"
+      "Melodic Death Metal",
+      "Melodic Thrash Metal"
     ]
   },
   {

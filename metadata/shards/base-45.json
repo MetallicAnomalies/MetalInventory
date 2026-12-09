@@ -3362,6 +3362,24 @@
     ]
   },
   {
+    "normalizedName": "pathlessland",
+    "displayName": "Pathless Land",
+    "albums": [
+      {
+        "name": "Legends Reborn",
+        "year": "2026",
+        "genres": [
+          "Progressive Heavy Metal",
+          "Power Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Progressive Heavy Metal",
+      "Power Metal"
+    ]
+  },
+  {
     "normalizedName": "pharmakon",
     "displayName": "Pharmakon",
     "albums": [
@@ -4767,6 +4785,22 @@
     ],
     "tags": [
       "Gothic Metal"
+    ]
+  },
+  {
+    "normalizedName": "tyhja",
+    "displayName": "Tyhjä",
+    "albums": [
+      {
+        "name": "Miekka",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
     ]
   },
   {

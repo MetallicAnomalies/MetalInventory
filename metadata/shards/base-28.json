@@ -5916,10 +5916,20 @@
         "genres": [
           "Power Metal"
         ]
+      },
+      {
+        "name": "Widow",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Death Metal"
+        ]
       }
     ],
     "tags": [
-      "Power Metal"
+      "Power Metal",
+      "Black Metal",
+      "Death Metal"
     ]
   },
   {

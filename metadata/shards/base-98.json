@@ -3405,6 +3405,29 @@
     ]
   },
   {
+    "normalizedName": "morkhall",
+    "displayName": "Mörkhall",
+    "albums": [
+      {
+        "name": "Convulsing Above the Ground",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      },
+      {
+        "name": "Pus in Mortal Wounds",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "nametaken",
     "displayName": "Name Taken",
     "origin": "US",
@@ -3444,11 +3467,20 @@
           "Raw Black Death Metal",
           "Death Metal"
         ]
+      },
+      {
+        "name": "Live @ The Link Center Tupelo, MS 11/7/26(Mosh for Meals III)",
+        "year": "2026",
+        "genres": [
+          "Raw Black Metal",
+          "Death Metal"
+        ]
       }
     ],
     "tags": [
       "Raw Black Death Metal",
-      "Death Metal"
+      "Death Metal",
+      "Raw Black Metal"
     ]
   },
   {

@@ -1899,11 +1899,21 @@
           "Heavy Metal",
           "Power Metal"
         ]
+      },
+      {
+        "name": "Saurusvoimaa",
+        "year": "2027",
+        "genres": [
+          "Heavy Rock",
+          "Power Metal, Hard Rock"
+        ]
       }
     ],
     "tags": [
       "Heavy Metal",
-      "Power Metal"
+      "Power Metal",
+      "Heavy Rock",
+      "Power Metal, Hard Rock"
     ]
   },
   {
@@ -2950,6 +2960,22 @@
       }
     ],
     "tags": []
+  },
+  {
+    "normalizedName": "namelessorder",
+    "displayName": "Nameless Order",
+    "albums": [
+      {
+        "name": "Bloodthirst (live)",
+        "year": "2026",
+        "genres": [
+          "Thrash Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Thrash Metal"
+    ]
   },
   {
     "normalizedName": "necromantia",

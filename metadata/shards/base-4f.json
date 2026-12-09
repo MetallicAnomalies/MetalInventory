@@ -440,6 +440,13 @@
         "genres": [
           "Black Metal"
         ]
+      },
+      {
+        "name": "Cold July",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
       }
     ],
     "tags": [
@@ -815,6 +822,24 @@
     "tags": [
       "Goregrind",
       "Brutal Death Metal"
+    ]
+  },
+  {
+    "normalizedName": "convulsant",
+    "displayName": "Convulsant",
+    "albums": [
+      {
+        "name": "Convulsant",
+        "year": "2026",
+        "genres": [
+          "Death Metal",
+          "Grindcore"
+        ]
+      }
+    ],
+    "tags": [
+      "Death Metal",
+      "Grindcore"
     ]
   },
   {
@@ -3292,6 +3317,22 @@
     ],
     "tags": [
       "Black Metal"
+    ]
+  },
+  {
+    "normalizedName": "obscureform",
+    "displayName": "Obscure Form",
+    "albums": [
+      {
+        "name": "Gateway to an Otherworldly Dimension",
+        "year": "2026",
+        "genres": [
+          "Progressive Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Progressive Death Metal"
     ]
   },
   {

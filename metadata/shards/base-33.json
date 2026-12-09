@@ -4408,7 +4408,9 @@
       {
         "name": "Home – Live At The Sydney Opera House",
         "year": "2026",
-        "genres": []
+        "genres": [
+          "Metalcore"
+        ]
       }
     ],
     "tags": [
@@ -4864,10 +4866,14 @@
       {
         "name": "Blackshine",
         "year": "2026",
-        "genres": []
+        "genres": [
+          "Progressive Metal"
+        ]
       }
     ],
-    "tags": []
+    "tags": [
+      "Progressive Metal"
+    ]
   },
   {
     "normalizedName": "seraphic",

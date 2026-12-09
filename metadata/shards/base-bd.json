@@ -2952,11 +2952,21 @@
           "Heavy Metal",
           "Power Metal"
         ]
+      },
+      {
+        "name": "Lucipherine",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Doom Metal"
+        ]
       }
     ],
     "tags": [
       "Heavy Metal",
-      "Power Metal"
+      "Power Metal",
+      "Black Metal",
+      "Doom Metal"
     ]
   },
   {
@@ -3994,6 +4004,24 @@
     ]
   },
   {
+    "normalizedName": "satanicmagick",
+    "displayName": "Satanic Magick",
+    "albums": [
+      {
+        "name": "Midnight Covenant",
+        "year": "2027",
+        "genres": [
+          "Speed Metal",
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Speed Metal",
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "semisonic",
     "displayName": "Semisonic",
     "origin": "US",
@@ -4347,6 +4375,35 @@
     ],
     "tags": [
       "Death Doom Metal"
+    ]
+  },
+  {
+    "normalizedName": "untu",
+    "displayName": "Untu",
+    "albums": [
+      {
+        "name": "Yet, I Smile",
+        "year": "2026",
+        "genres": [
+          "Experimental Folk Metal",
+          "Black Metal",
+          "Death Metal"
+        ]
+      },
+      {
+        "name": "Only to Fall",
+        "year": "2026",
+        "genres": [
+          "Experimental Folk Metal",
+          "Black Metal",
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Experimental Folk Metal",
+      "Black Metal",
+      "Death Metal"
     ]
   },
   {

@@ -2528,6 +2528,22 @@
     ]
   },
   {
+    "normalizedName": "marchafunebre",
+    "displayName": "Marchafunebre",
+    "albums": [
+      {
+        "name": "Elegy for the Forgotten",
+        "year": "2026",
+        "genres": [
+          "Doom Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Doom Metal"
+    ]
+  },
+  {
     "normalizedName": "matermonstifera",
     "displayName": "Mater Monstifera",
     "albums": [
@@ -4774,6 +4790,24 @@
     "tags": [
       "Heavy Metal",
       "Thrash Metal"
+    ]
+  },
+  {
+    "normalizedName": "zanpanzar",
+    "displayName": "Zanpanzar",
+    "albums": [
+      {
+        "name": "Draculean Mysteries",
+        "year": "2026",
+        "genres": [
+          "Experimental Gothic Metal",
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Experimental Gothic Metal",
+      "Black Metal"
     ]
   },
   {

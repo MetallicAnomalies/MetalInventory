@@ -3136,6 +3136,40 @@
     "tags": []
   },
   {
+    "normalizedName": "jund",
+    "displayName": "Jund",
+    "albums": [
+      {
+        "name": "Fae - Cursed King",
+        "year": "2026",
+        "genres": [
+          "Groove Metal",
+          "Alternative Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Groove Metal",
+      "Alternative Metal"
+    ]
+  },
+  {
+    "normalizedName": "katavannie",
+    "displayName": "Katavańnie",
+    "albums": [
+      {
+        "name": "Adračeńnie",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "khatryna",
     "displayName": "Khatryna",
     "origin": "BR",
@@ -3536,6 +3570,22 @@
       "US Power Metal",
       "Heavy Metal",
       "Progressive Metal"
+    ]
+  },
+  {
+    "normalizedName": "mercymous",
+    "displayName": "Mercymous",
+    "albums": [
+      {
+        "name": "Jesus’s Blood",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
     ]
   },
   {

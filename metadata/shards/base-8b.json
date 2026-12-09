@@ -2649,6 +2649,26 @@
     ]
   },
   {
+    "normalizedName": "moshordie",
+    "displayName": "Mosh or Die",
+    "albums": [
+      {
+        "name": "1985",
+        "year": "2026",
+        "genres": [
+          "Thrash Metal",
+          "Crossover Hardcore",
+          "Hardcore"
+        ]
+      }
+    ],
+    "tags": [
+      "Thrash Metal",
+      "Crossover Hardcore",
+      "Hardcore"
+    ]
+  },
+  {
     "normalizedName": "nasum",
     "displayName": "Nasum",
     "origin": "SE",
@@ -3132,6 +3152,13 @@
         "genres": [
           "Black Metal"
         ]
+      },
+      {
+        "name": "Mätäkuu",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
       }
     ],
     "tags": [
@@ -3144,6 +3171,13 @@
     "albums": [
       {
         "name": "Welcome Back to Hell",
+        "year": "2026",
+        "genres": [
+          "Thrash Metal"
+        ]
+      },
+      {
+        "name": "The Knights of the Black Mark",
         "year": "2026",
         "genres": [
           "Thrash Metal"

@@ -1189,6 +1189,24 @@
     ]
   },
   {
+    "normalizedName": "deathinsight",
+    "displayName": "Death in Sight",
+    "albums": [
+      {
+        "name": "Mulberry Labyrinth",
+        "year": "2026",
+        "genres": [
+          "Doom",
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Doom",
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "delatierra",
     "displayName": "De la Tierra",
     "origin": "AR",
@@ -1601,12 +1619,22 @@
           "Brutal Death Metal",
           "Hardcore"
         ]
+      },
+      {
+        "name": "Faith Cancer (demo)",
+        "year": "2026",
+        "genres": [
+          "Slam Metal",
+          "Brutal Death Metal",
+          "Hardcore"
+        ]
       }
     ],
     "tags": [
       "Slam Hardcore",
       "Brutal Death Metal",
-      "Hardcore"
+      "Hardcore",
+      "Slam Metal"
     ]
   },
   {
@@ -3838,6 +3866,24 @@
       }
     ],
     "tags": []
+  },
+  {
+    "normalizedName": "stellargods",
+    "displayName": "Stellar Gods",
+    "albums": [
+      {
+        "name": "The Wanderer",
+        "year": "2026",
+        "genres": [
+          "Melodic Death Metal",
+          "Doom Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Melodic Death Metal",
+      "Doom Metal"
+    ]
   },
   {
     "normalizedName": "stripmind",

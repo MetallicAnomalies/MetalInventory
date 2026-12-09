@@ -1,5 +1,23 @@
 [
   {
+    "normalizedName": "abyssurge",
+    "displayName": "Abyssurge",
+    "albums": [
+      {
+        "name": "Untitled",
+        "year": "2026",
+        "genres": [
+          "Drone Metal",
+          "Funeral Doom Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Drone Metal",
+      "Funeral Doom Metal"
+    ]
+  },
+  {
     "normalizedName": "ade",
     "displayName": "Ade",
     "origin": "IT",
@@ -2365,11 +2383,20 @@
           "Sludge Doom Metal",
           "Doom Metal"
         ]
+      },
+      {
+        "name": "All Shall Die",
+        "year": "2026",
+        "genres": [
+          "Sludge Metal",
+          "Doom Metal"
+        ]
       }
     ],
     "tags": [
       "Sludge Doom Metal",
-      "Doom Metal"
+      "Doom Metal",
+      "Sludge Metal"
     ]
   },
   {
@@ -4769,10 +4796,19 @@
         "genres": [
           "Progressive Metal"
         ]
+      },
+      {
+        "name": "Don't Go",
+        "year": "2027",
+        "genres": [
+          "Progressive Metal",
+          "Rock, Acoustic"
+        ]
       }
     ],
     "tags": [
-      "Progressive Metal"
+      "Progressive Metal",
+      "Rock, Acoustic"
     ]
   },
   {

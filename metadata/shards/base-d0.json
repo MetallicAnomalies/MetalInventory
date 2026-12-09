@@ -1678,6 +1678,24 @@
     ]
   },
   {
+    "normalizedName": "imposingwill",
+    "displayName": "Imposing Will",
+    "albums": [
+      {
+        "name": "Shepherd Forth",
+        "year": "2026",
+        "genres": [
+          "Brutal Death Metal",
+          "Hardcore"
+        ]
+      }
+    ],
+    "tags": [
+      "Brutal Death Metal",
+      "Hardcore"
+    ]
+  },
+  {
     "normalizedName": "insidiae",
     "displayName": "Insidiae",
     "albums": [
@@ -3424,6 +3442,24 @@
       "Death Metal",
       "Christian Reggae",
       "Brutal Death Metal"
+    ]
+  },
+  {
+    "normalizedName": "putridserenity",
+    "displayName": "Putrid Serenity",
+    "albums": [
+      {
+        "name": "Putrid Serenity",
+        "year": "2026",
+        "genres": [
+          "Death Metal",
+          "Goregrind"
+        ]
+      }
+    ],
+    "tags": [
+      "Death Metal",
+      "Goregrind"
     ]
   },
   {

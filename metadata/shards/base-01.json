@@ -145,6 +145,13 @@
         "genres": [
           "Depressive Black Metal"
         ]
+      },
+      {
+        "name": "Duryoresow Peghow",
+        "year": "2026",
+        "genres": [
+          "Depressive Black Metal"
+        ]
       }
     ],
     "tags": [
@@ -2601,6 +2608,13 @@
         "genres": [
           "Raw Black Metal"
         ]
+      },
+      {
+        "name": "Astral Flame",
+        "year": "2026",
+        "genres": [
+          "Raw Black Metal"
+        ]
       }
     ],
     "tags": [
@@ -3013,6 +3027,24 @@
     ],
     "tags": [
       "Black Metal"
+    ]
+  },
+  {
+    "normalizedName": "massacred",
+    "displayName": "Massacred",
+    "albums": [
+      {
+        "name": "Morbid Killer",
+        "year": "2026",
+        "genres": [
+          "Brutal Death Metal",
+          "Grindcore"
+        ]
+      }
+    ],
+    "tags": [
+      "Brutal Death Metal",
+      "Grindcore"
     ]
   },
   {

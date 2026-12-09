@@ -1470,6 +1470,22 @@
     ]
   },
   {
+    "normalizedName": "dawnofresistance",
+    "displayName": "Dawn of Resistance",
+    "albums": [
+      {
+        "name": "Dawn of Resistance",
+        "year": "2026",
+        "genres": [
+          "Raw Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Raw Black Metal"
+    ]
+  },
+  {
     "normalizedName": "dawnwalker",
     "displayName": "Dawnwalker",
     "albums": [
@@ -3418,6 +3434,24 @@
     ],
     "tags": [
       "Symphonic Death Metal"
+    ]
+  },
+  {
+    "normalizedName": "newbudapest",
+    "displayName": "New Budapest",
+    "albums": [
+      {
+        "name": "Infernal Gospel",
+        "year": "2026",
+        "genres": [
+          "Stoner Metal",
+          "Rock"
+        ]
+      }
+    ],
+    "tags": [
+      "Stoner Metal",
+      "Rock"
     ]
   },
   {

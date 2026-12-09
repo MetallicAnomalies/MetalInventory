@@ -1456,13 +1456,23 @@
           "Heavy Metal",
           "Deathcore"
         ]
+      },
+      {
+        "name": "Pilgrimage (Demos)",
+        "year": "2026",
+        "genres": [
+          "Symphonic Metalcore",
+          "Progressive Metalcore"
+        ]
       }
     ],
     "tags": [
       "Heavy Metal",
       "Deathcore",
       "Christian Rock",
-      "Melodic Death Metal"
+      "Melodic Death Metal",
+      "Symphonic Metalcore",
+      "Progressive Metalcore"
     ]
   },
   {

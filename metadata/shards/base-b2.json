@@ -683,6 +683,24 @@
     ]
   },
   {
+    "normalizedName": "bestialsiege",
+    "displayName": "Bestial Siege",
+    "albums": [
+      {
+        "name": "Golgotha Blasphemy",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal",
+      "Death Metal"
+    ]
+  },
+  {
     "normalizedName": "beyondvisions",
     "displayName": "Beyond Visions",
     "albums": [
@@ -1158,6 +1176,24 @@
     ],
     "tags": [
       "Rock"
+    ]
+  },
+  {
+    "normalizedName": "darkdeliverance",
+    "displayName": "Dark Deliverance",
+    "albums": [
+      {
+        "name": "Psycho Effect",
+        "year": "2026",
+        "genres": [
+          "Groove Metal",
+          "Thrash Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Groove Metal",
+      "Thrash Metal"
     ]
   },
   {

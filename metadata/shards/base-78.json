@@ -751,6 +751,26 @@
     ]
   },
   {
+    "normalizedName": "bleedingheart",
+    "displayName": "Bleeding Heart",
+    "albums": [
+      {
+        "name": "Dead Beliefs",
+        "year": "2026",
+        "genres": [
+          "Thrash Metal",
+          "Crossover Hardcore",
+          "Hardcore"
+        ]
+      }
+    ],
+    "tags": [
+      "Thrash Metal",
+      "Crossover Hardcore",
+      "Hardcore"
+    ]
+  },
+  {
     "normalizedName": "broadmoor",
     "displayName": "Broadmoor",
     "albums": [
@@ -4689,6 +4709,24 @@
     ],
     "tags": [
       "Death Metal"
+    ]
+  },
+  {
+    "normalizedName": "vandaal",
+    "displayName": "Vandaal",
+    "albums": [
+      {
+        "name": "Breathe",
+        "year": "2026",
+        "genres": [
+          "Stoner Metal",
+          "Rock, Metalcore"
+        ]
+      }
+    ],
+    "tags": [
+      "Stoner Metal",
+      "Rock, Metalcore"
     ]
   },
   {

@@ -1543,6 +1543,24 @@
     ]
   },
   {
+    "normalizedName": "existhor",
+    "displayName": "Existhor",
+    "albums": [
+      {
+        "name": "Ars Moriendi",
+        "year": "2026",
+        "genres": [
+          "Death Metal",
+          "Thrash Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Death Metal",
+      "Thrash Metal"
+    ]
+  },
+  {
     "normalizedName": "fischelsbeast",
     "displayName": "Fischel's Beast",
     "albums": [
@@ -2893,6 +2911,22 @@
     ]
   },
   {
+    "normalizedName": "necrocranium",
+    "displayName": "Necrocranium",
+    "albums": [
+      {
+        "name": "Forever Lost",
+        "year": "2026",
+        "genres": [
+          "Brutal Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Brutal Death Metal"
+    ]
+  },
+  {
     "normalizedName": "negativecoreproject",
     "displayName": "Negative Core Project",
     "albums": [
@@ -3123,6 +3157,24 @@
     ]
   },
   {
+    "normalizedName": "pieta",
+    "displayName": "Pietá",
+    "albums": [
+      {
+        "name": "Who's Watching",
+        "year": "2026",
+        "genres": [
+          "Death Metal",
+          "Grindcore"
+        ]
+      }
+    ],
+    "tags": [
+      "Death Metal",
+      "Grindcore"
+    ]
+  },
+  {
     "normalizedName": "plector",
     "displayName": "Plector",
     "origin": "SE",
@@ -3254,10 +3306,19 @@
         "genres": [
           "Hard Rock"
         ]
+      },
+      {
+        "name": "MMXX",
+        "year": "2026",
+        "genres": [
+          "Heavy Metal",
+          "Hard Rock"
+        ]
       }
     ],
     "tags": [
-      "Hard Rock"
+      "Hard Rock",
+      "Heavy Metal"
     ]
   },
   {

@@ -3010,6 +3010,22 @@
     ]
   },
   {
+    "normalizedName": "namatorn",
+    "displayName": "Namatorn",
+    "albums": [
+      {
+        "name": "Nieczysty",
+        "year": "2026",
+        "genres": [
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Death Metal"
+    ]
+  },
+  {
     "normalizedName": "nazareth",
     "displayName": "Nazareth",
     "origin": "GB",
@@ -3688,10 +3704,22 @@
         "genres": [
           "Black Metal"
         ]
+      },
+      {
+        "name": "Labor and Life",
+        "year": "2026",
+        "genres": [
+          "Sludge Metal",
+          "Stoner Metal",
+          "Doom Metal"
+        ]
       }
     ],
     "tags": [
-      "Black Metal"
+      "Black Metal",
+      "Sludge Metal",
+      "Stoner Metal",
+      "Doom Metal"
     ]
   },
   {
@@ -4677,6 +4705,26 @@
     ],
     "tags": [
       "Stoner Metal"
+    ]
+  },
+  {
+    "normalizedName": "wolfstorm",
+    "displayName": "Wolfstorm",
+    "albums": [
+      {
+        "name": "Fight to Survive",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Thrash Metal",
+          "Speed Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal",
+      "Thrash Metal",
+      "Speed Metal"
     ]
   },
   {

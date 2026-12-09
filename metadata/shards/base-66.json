@@ -1429,6 +1429,22 @@
     ]
   },
   {
+    "normalizedName": "ectogenesis",
+    "displayName": "Ectogenesis",
+    "albums": [
+      {
+        "name": "End of the World",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "electricmob",
     "displayName": "Electric Mob",
     "albums": [
@@ -3924,11 +3940,21 @@
           "Melodic Death Metal",
           "Gothic Metal"
         ]
+      },
+      {
+        "name": "Witchstorm",
+        "year": "2026",
+        "genres": [
+          "Symphonic Black Metal",
+          "Power Metal"
+        ]
       }
     ],
     "tags": [
       "Melodic Death Metal",
-      "Gothic Metal"
+      "Gothic Metal",
+      "Symphonic Black Metal",
+      "Power Metal"
     ]
   },
   {

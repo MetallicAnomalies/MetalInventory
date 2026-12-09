@@ -3824,6 +3824,13 @@
         "genres": [
           "Sludge Metal"
         ]
+      },
+      {
+        "name": "Ruin of Souls",
+        "year": "2026",
+        "genres": [
+          "Sludge Metal"
+        ]
       }
     ],
     "tags": [
@@ -5723,6 +5730,22 @@
     "tags": [
       "Country",
       "Folk, World, & Country"
+    ]
+  },
+  {
+    "normalizedName": "widunder",
+    "displayName": "Widunder",
+    "albums": [
+      {
+        "name": "Hollow",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
     ]
   },
   {

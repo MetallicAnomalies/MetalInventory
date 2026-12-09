@@ -2395,6 +2395,13 @@
         "genres": [
           "Black Metal"
         ]
+      },
+      {
+        "name": "Antipsalms",
+        "year": "2027",
+        "genres": [
+          "Black Metal"
+        ]
       }
     ],
     "tags": [
@@ -5384,6 +5391,22 @@
     "tags": [
       "Black Metal",
       "Thrash Metal"
+    ]
+  },
+  {
+    "normalizedName": "vaemortis",
+    "displayName": "Vae Mortis",
+    "albums": [
+      {
+        "name": "Șolomanță",
+        "year": "2026",
+        "genres": [
+          "Raw Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Raw Black Metal"
     ]
   },
   {

@@ -4791,6 +4791,24 @@
     ]
   },
   {
+    "normalizedName": "llankazo",
+    "displayName": "Llankazo",
+    "albums": [
+      {
+        "name": "Anima Mundi",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal",
+      "Death Metal"
+    ]
+  },
+  {
     "normalizedName": "lostinkiev",
     "displayName": "Lost In Kiev",
     "albums": [
@@ -5773,10 +5791,20 @@
         "genres": [
           "Blackened Death Metal"
         ]
+      },
+      {
+        "name": "Summoning Old Kuma",
+        "year": "2027",
+        "genres": [
+          "Black Metal",
+          "Death Metal"
+        ]
       }
     ],
     "tags": [
-      "Blackened Death Metal"
+      "Blackened Death Metal",
+      "Black Metal",
+      "Death Metal"
     ]
   },
   {

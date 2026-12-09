@@ -334,6 +334,22 @@
     ]
   },
   {
+    "normalizedName": "apatrida",
+    "displayName": "Apátrida",
+    "albums": [
+      {
+        "name": "Dégueulasse!",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "aran",
     "displayName": "Aran",
     "albums": [
@@ -2578,6 +2594,24 @@
       }
     ],
     "tags": [
+      "Grindcore"
+    ]
+  },
+  {
+    "normalizedName": "kittykittymeowmeow",
+    "displayName": "Kitty Kitty Meow Meow",
+    "albums": [
+      {
+        "name": "Promo 2026",
+        "year": "2026",
+        "genres": [
+          "Goregrind Grindcore",
+          "Grindcore"
+        ]
+      }
+    ],
+    "tags": [
+      "Goregrind Grindcore",
       "Grindcore"
     ]
   },

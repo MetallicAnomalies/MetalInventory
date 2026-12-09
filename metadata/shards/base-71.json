@@ -1931,6 +1931,13 @@
         "genres": [
           "Atmospheric Black Metal"
         ]
+      },
+      {
+        "name": "Sanguine Ascension",
+        "year": "2026",
+        "genres": [
+          "Atmospheric Black Metal"
+        ]
       }
     ],
     "tags": [
@@ -2207,6 +2214,24 @@
       }
     ],
     "tags": []
+  },
+  {
+    "normalizedName": "imperialdoom",
+    "displayName": "Imperial Doom",
+    "albums": [
+      {
+        "name": "MMXXVI",
+        "year": "2026",
+        "genres": [
+          "Doom",
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Doom",
+      "Death Metal"
+    ]
   },
   {
     "normalizedName": "imperiumdekadenz",

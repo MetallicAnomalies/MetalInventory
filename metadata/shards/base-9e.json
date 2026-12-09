@@ -1573,6 +1573,24 @@
     ]
   },
   {
+    "normalizedName": "direhollow",
+    "displayName": "Dire Hollow",
+    "albums": [
+      {
+        "name": "Residual Stigmatic Backstabbings",
+        "year": "2027",
+        "genres": [
+          "Black Metal",
+          "Doom Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal",
+      "Doom Metal"
+    ]
+  },
+  {
     "normalizedName": "divineheresy",
     "displayName": "Divine Heresy",
     "origin": "US",
@@ -2472,6 +2490,14 @@
       {
         "name": "Countess Bathory",
         "year": "2026",
+        "genres": [
+          "Speed Metal",
+          "Thrash Metal"
+        ]
+      },
+      {
+        "name": "Call of the Demo(n)s - Early Tapes 1980-1988",
+        "year": "2027",
         "genres": [
           "Speed Metal",
           "Thrash Metal"

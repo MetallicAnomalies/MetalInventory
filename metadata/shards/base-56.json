@@ -1960,6 +1960,26 @@
     ]
   },
   {
+    "normalizedName": "endlessfuneral",
+    "displayName": "Endless Funeral",
+    "albums": [
+      {
+        "name": "'26 Endless Funeral Live",
+        "year": "2026",
+        "genres": [
+          "Sludge Metal",
+          "Doom Metal",
+          "Rock"
+        ]
+      }
+    ],
+    "tags": [
+      "Sludge Metal",
+      "Doom Metal",
+      "Rock"
+    ]
+  },
+  {
     "normalizedName": "enemyac130above",
     "displayName": "ENEMY AC130 ABOVE",
     "origin": "US",
@@ -4167,11 +4187,19 @@
         "genres": [
           "Melodic Death Metal"
         ]
+      },
+      {
+        "name": "Monocontrition",
+        "year": "2026",
+        "genres": [
+          "Progressive Melodic Death Metal"
+        ]
       }
     ],
     "tags": [
       "Melodic Death Metal",
-      "Ambient"
+      "Ambient",
+      "Progressive Melodic Death Metal"
     ]
   },
   {
@@ -4816,6 +4844,15 @@
       },
       {
         "name": "In a World Full of Ruins",
+        "year": "2027",
+        "genres": [
+          "Drone Doom Metal",
+          "Doom",
+          "Stoner Metal"
+        ]
+      },
+      {
+        "name": "Through Shadowed Tides",
         "year": "2027",
         "genres": [
           "Drone Doom Metal",

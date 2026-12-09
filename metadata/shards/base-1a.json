@@ -690,6 +690,26 @@
     ]
   },
   {
+    "normalizedName": "chasingfear",
+    "displayName": "Chasing Fear",
+    "albums": [
+      {
+        "name": "Decay",
+        "year": "2026",
+        "genres": [
+          "Thrash Metal",
+          "Groove Metal",
+          "Metalcore"
+        ]
+      }
+    ],
+    "tags": [
+      "Thrash Metal",
+      "Groove Metal",
+      "Metalcore"
+    ]
+  },
+  {
     "normalizedName": "chiefofsmoke",
     "displayName": "Chief of Smoke",
     "origin": "NL",
@@ -1493,6 +1513,40 @@
     "tags": [
       "Death Metal",
       "Grindcore"
+    ]
+  },
+  {
+    "normalizedName": "fimbul",
+    "displayName": "Fimbul",
+    "albums": [
+      {
+        "name": "II",
+        "year": "2026",
+        "genres": [
+          "Atmospheric Black Metal",
+          "Doom Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Atmospheric Black Metal",
+      "Doom Metal"
+    ]
+  },
+  {
+    "normalizedName": "finaldays",
+    "displayName": "Finaldays",
+    "albums": [
+      {
+        "name": "Romantic Suicide...",
+        "year": "2026",
+        "genres": [
+          "Depressive Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Depressive Black Metal"
     ]
   },
   {

@@ -90,6 +90,13 @@
         "genres": [
           "Black Metal"
         ]
+      },
+      {
+        "name": "Get Out Knives",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
       }
     ],
     "tags": [
@@ -454,10 +461,33 @@
         "genres": [
           "Black Metal"
         ]
+      },
+      {
+        "name": "Războiul ce nu se v-a termina între mine și eu... / The war that will never ends beetwen me and I...",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
       }
     ],
     "tags": [
       "Black Metal"
+    ]
+  },
+  {
+    "normalizedName": "axion",
+    "displayName": "Axion",
+    "albums": [
+      {
+        "name": "Biomechanical Abominations",
+        "year": "2026",
+        "genres": [
+          "Technical Thrash Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Technical Thrash Metal"
     ]
   },
   {
@@ -3210,6 +3240,22 @@
     ],
     "tags": [
       "Metalcore"
+    ]
+  },
+  {
+    "normalizedName": "pandion",
+    "displayName": "Pandion",
+    "albums": [
+      {
+        "name": "In Death We Gaze Skyward",
+        "year": "2027",
+        "genres": [
+          "Melodic Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Melodic Black Metal"
     ]
   },
   {

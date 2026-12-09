@@ -2279,6 +2279,24 @@
     ]
   },
   {
+    "normalizedName": "hexsermon",
+    "displayName": "Hex Sermon",
+    "albums": [
+      {
+        "name": "Woods to Perdition",
+        "year": "2026",
+        "genres": [
+          "Death Metal",
+          "Pagan Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Death Metal",
+      "Pagan Black Metal"
+    ]
+  },
+  {
     "normalizedName": "hostage",
     "displayName": "Hostage",
     "origin": "GB",
@@ -2508,6 +2526,14 @@
       },
       {
         "name": "Between, Forest, Alcohol and Darkness",
+        "year": "2026",
+        "genres": [
+          "Melodic Metal",
+          "Atmospheric Black Metal"
+        ]
+      },
+      {
+        "name": "The Serpent of the Abyss",
         "year": "2026",
         "genres": [
           "Melodic Metal",
@@ -3210,6 +3236,24 @@
       "Death Metal",
       "Thrash Metal",
       "Black Metal"
+    ]
+  },
+  {
+    "normalizedName": "pestwielder",
+    "displayName": "Pestwielder",
+    "albums": [
+      {
+        "name": "Mass Graves for the Unnamed",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal",
+      "Death Metal"
     ]
   },
   {

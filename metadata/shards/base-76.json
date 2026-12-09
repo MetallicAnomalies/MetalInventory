@@ -170,6 +170,24 @@
     ]
   },
   {
+    "normalizedName": "alyssablakapostleofsatan",
+    "displayName": "Alyssa Blak/Apostle of Satan",
+    "albums": [
+      {
+        "name": "Forgotten Times",
+        "year": "2026",
+        "genres": [
+          "Depressive Black Metal",
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Depressive Black Metal",
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "amh",
     "displayName": "amh",
     "albums": [
@@ -568,10 +586,20 @@
         "genres": [
           "Folk Black Metal"
         ]
+      },
+      {
+        "name": "Cursed Night of Hunter's Dream",
+        "year": "2027",
+        "genres": [
+          "Epic Metal",
+          "Melodic Black Metal"
+        ]
       }
     ],
     "tags": [
-      "Folk Black Metal"
+      "Folk Black Metal",
+      "Epic Metal",
+      "Melodic Black Metal"
     ]
   },
   {

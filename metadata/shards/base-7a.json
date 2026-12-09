@@ -535,6 +535,24 @@
     "tags": []
   },
   {
+    "normalizedName": "brainscorcher",
+    "displayName": "Brain Scorcher",
+    "albums": [
+      {
+        "name": "Brain Scorcher",
+        "year": "2026",
+        "genres": [
+          "Thrash Metal",
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Thrash Metal",
+      "Death Metal"
+    ]
+  },
+  {
     "normalizedName": "calhounconquer",
     "displayName": "Calhoun Conquer",
     "albums": [
@@ -2009,6 +2027,20 @@
         "genres": [
           "Black Metal"
         ]
+      },
+      {
+        "name": "Raben",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      },
+      {
+        "name": "Live aus dem Ostenkreuz (Rehearsal '26)",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
       }
     ],
     "tags": [
@@ -2513,6 +2545,22 @@
       },
       {
         "name": "O Pai dos Horrores Cósmicos",
+        "year": "2026",
+        "genres": [
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Death Metal"
+    ]
+  },
+  {
+    "normalizedName": "neuralabyss",
+    "displayName": "Neural Abyss",
+    "albums": [
+      {
+        "name": "Where Sanity Dies",
         "year": "2026",
         "genres": [
           "Death Metal"

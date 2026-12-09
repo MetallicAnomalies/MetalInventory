@@ -2963,11 +2963,23 @@
           "Grindcore",
           "Mathcore"
         ]
+      },
+      {
+        "name": "Doth Appear",
+        "year": "2027",
+        "genres": [
+          "Blackened Grindcore",
+          "Death Metal",
+          "Noise"
+        ]
       }
     ],
     "tags": [
       "Grindcore",
-      "Mathcore"
+      "Mathcore",
+      "Blackened Grindcore",
+      "Death Metal",
+      "Noise"
     ]
   },
   {
@@ -3820,11 +3832,14 @@
       {
         "name": "Psalm",
         "year": "2026",
-        "genres": []
+        "genres": [
+          "Doom Metal"
+        ]
       }
     ],
     "tags": [
-      "Metalcore"
+      "Metalcore",
+      "Doom Metal"
     ]
   },
   {

@@ -84,6 +84,24 @@
     ]
   },
   {
+    "normalizedName": "abortingthemiscreant",
+    "displayName": "Aborting the Miscreant",
+    "albums": [
+      {
+        "name": "Random Acts of Violence",
+        "year": "2026",
+        "genres": [
+          "Slam Metal",
+          "Brutal Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Slam Metal",
+      "Brutal Death Metal"
+    ]
+  },
+  {
     "normalizedName": "arterialwound",
     "displayName": "Arterial Wound",
     "albums": [
@@ -4860,6 +4878,26 @@
     "tags": [
       "Black Metal",
       "Death Metal"
+    ]
+  },
+  {
+    "normalizedName": "wiggavisceration",
+    "displayName": "Wiggavisceration",
+    "albums": [
+      {
+        "name": "Tha Rezurrected Wiggaz",
+        "year": "2026",
+        "genres": [
+          "Slam Metal",
+          "Brutal Death Metal",
+          "Hardcore"
+        ]
+      }
+    ],
+    "tags": [
+      "Slam Metal",
+      "Brutal Death Metal",
+      "Hardcore"
     ]
   },
   {

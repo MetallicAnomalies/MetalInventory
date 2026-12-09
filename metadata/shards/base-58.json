@@ -3513,6 +3513,13 @@
         "genres": [
           "Symphonic Power Metal"
         ]
+      },
+      {
+        "name": "Answer",
+        "year": "2026",
+        "genres": [
+          "Symphonic Power Metal"
+        ]
       }
     ],
     "tags": [
@@ -3800,6 +3807,22 @@
     "tags": [
       "Black Metal",
       "Death Metal"
+    ]
+  },
+  {
+    "normalizedName": "porcoodio",
+    "displayName": "PorcoOdio",
+    "albums": [
+      {
+        "name": "Il peggio 2026",
+        "year": "2026",
+        "genres": [
+          "Grindcore"
+        ]
+      }
+    ],
+    "tags": [
+      "Grindcore"
     ]
   },
   {

@@ -2137,6 +2137,22 @@
     ]
   },
   {
+    "normalizedName": "lordgravehill",
+    "displayName": "Lord Gravehill",
+    "albums": [
+      {
+        "name": "Vigiliae Mortuorum",
+        "year": "2026",
+        "genres": [
+          "Doom Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Doom Metal"
+    ]
+  },
+  {
     "normalizedName": "loreweaver",
     "displayName": "Loreweaver",
     "albums": [
@@ -2446,6 +2462,26 @@
     ],
     "tags": [
       "Doom Metal"
+    ]
+  },
+  {
+    "normalizedName": "naorgorium",
+    "displayName": "Naorgorium",
+    "albums": [
+      {
+        "name": "Creation of the World",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Death Metal",
+          "Noise"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal",
+      "Death Metal",
+      "Noise"
     ]
   },
   {

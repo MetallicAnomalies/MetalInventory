@@ -2890,10 +2890,19 @@
         "genres": [
           "Power Metal"
         ]
+      },
+      {
+        "name": "Promised Land - Live at Budokan 2026",
+        "year": "2027",
+        "genres": [
+          "Heavy Metal",
+          "Power Metal"
+        ]
       }
     ],
     "tags": [
-      "Power Metal"
+      "Power Metal",
+      "Heavy Metal"
     ]
   },
   {
@@ -3439,6 +3448,13 @@
       {
         "name": "Through Shadow And Flame",
         "year": "2021",
+        "genres": [
+          "Doom Metal"
+        ]
+      },
+      {
+        "name": "Tyrn Gorthad",
+        "year": "2026",
         "genres": [
           "Doom Metal"
         ]

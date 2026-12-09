@@ -1898,10 +1898,35 @@
         "genres": [
           "Brutal Death Metal"
         ]
+      },
+      {
+        "name": "Extinction of the Precursors",
+        "year": "2026",
+        "genres": [
+          "Brutal Death Metal"
+        ]
       }
     ],
     "tags": [
       "Brutal Death Metal"
+    ]
+  },
+  {
+    "normalizedName": "horridus",
+    "displayName": "Horridus",
+    "albums": [
+      {
+        "name": "Hideous Reflection",
+        "year": "2026",
+        "genres": [
+          "Death Metal",
+          "Grindcore"
+        ]
+      }
+    ],
+    "tags": [
+      "Death Metal",
+      "Grindcore"
     ]
   },
   {

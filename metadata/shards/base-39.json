@@ -1979,6 +1979,14 @@
           "Black Metal",
           "Dungeon Synth"
         ]
+      },
+      {
+        "name": "Sméagol and Gollum",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Dungeon Synth"
+        ]
       }
     ],
     "tags": [
@@ -2111,10 +2119,20 @@
         "genres": [
           "Progressive Thrash Metal"
         ]
+      },
+      {
+        "name": "Dissolved in Acid",
+        "year": "2026",
+        "genres": [
+          "Progressive Death Metal",
+          "Thrash Metal"
+        ]
       }
     ],
     "tags": [
-      "Progressive Thrash Metal"
+      "Progressive Thrash Metal",
+      "Progressive Death Metal",
+      "Thrash Metal"
     ]
   },
   {

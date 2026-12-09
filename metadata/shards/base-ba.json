@@ -4411,10 +4411,33 @@
         "genres": [
           "Symphonic Metal"
         ]
+      },
+      {
+        "name": "The Tail of Mystical Lights",
+        "year": "2027",
+        "genres": [
+          "Symphonic Metal"
+        ]
       }
     ],
     "tags": [
       "Symphonic Metal"
+    ]
+  },
+  {
+    "normalizedName": "rottenwithin",
+    "displayName": "Rotten Within",
+    "albums": [
+      {
+        "name": "Spiritual Necrosis",
+        "year": "2026",
+        "genres": [
+          "Raw Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Raw Black Metal"
     ]
   },
   {

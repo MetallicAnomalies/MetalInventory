@@ -5338,11 +5338,20 @@
           "Sludge Doom Metal",
           "Doom Metal"
         ]
+      },
+      {
+        "name": "Ashavan",
+        "year": "2026",
+        "genres": [
+          "Sludge Metal",
+          "Doom Metal"
+        ]
       }
     ],
     "tags": [
       "Sludge Doom Metal",
-      "Doom Metal"
+      "Doom Metal",
+      "Sludge Metal"
     ]
   },
   {
@@ -7335,6 +7344,13 @@
     "albums": [
       {
         "name": "Hell Rot Head",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      },
+      {
+        "name": "Secreção Nasal Cadavérica",
         "year": "2026",
         "genres": [
           "Black Metal"

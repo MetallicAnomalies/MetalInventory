@@ -631,6 +631,22 @@
     ]
   },
   {
+    "normalizedName": "bloodechoes",
+    "displayName": "Blood Echoes",
+    "albums": [
+      {
+        "name": "Invocations",
+        "year": "2026",
+        "genres": [
+          "Atmospheric Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Atmospheric Black Metal"
+    ]
+  },
+  {
     "normalizedName": "bloodwork",
     "displayName": "Bloodwork",
     "origin": "DE",
@@ -5800,10 +5816,25 @@
         "genres": [
           "Black Metal"
         ]
+      },
+      {
+        "name": "Lake of Fire",
+        "year": "2026",
+        "genres": [
+          "Black Metal, Various"
+        ]
+      },
+      {
+        "name": "Burning in the Light",
+        "year": "2026",
+        "genres": [
+          "Black Metal, Various"
+        ]
       }
     ],
     "tags": [
-      "Black Metal"
+      "Black Metal",
+      "Black Metal, Various"
     ]
   },
   {

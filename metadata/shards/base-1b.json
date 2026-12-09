@@ -1568,6 +1568,22 @@
     ]
   },
   {
+    "normalizedName": "fallengabriel",
+    "displayName": "Fallen Gabriel",
+    "albums": [
+      {
+        "name": "By the Mirror",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "forgottensilence",
     "displayName": "Forgotten Silence",
     "origin": "CZ",
@@ -4026,6 +4042,26 @@
     ],
     "tags": [
       "Heavy Metal"
+    ]
+  },
+  {
+    "normalizedName": "schattenfang",
+    "displayName": "Schattenfang",
+    "albums": [
+      {
+        "name": "Ex Umbra",
+        "year": "2027",
+        "genres": [
+          "Raw Metal",
+          "Depressive Black Metal",
+          "Atmospheric Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Raw Metal",
+      "Depressive Black Metal",
+      "Atmospheric Black Metal"
     ]
   },
   {

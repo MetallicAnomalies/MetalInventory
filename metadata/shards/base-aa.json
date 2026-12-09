@@ -2193,6 +2193,22 @@
     ]
   },
   {
+    "normalizedName": "goregon",
+    "displayName": "Goregon",
+    "albums": [
+      {
+        "name": "Artificial Immolation",
+        "year": "2026",
+        "genres": [
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Death Metal"
+    ]
+  },
+  {
     "normalizedName": "guttertactic",
     "displayName": "Gutter Tactic",
     "albums": [
@@ -2403,6 +2419,26 @@
     "tags": [
       "Heavy Metal",
       "Power Metal"
+    ]
+  },
+  {
+    "normalizedName": "hedonism",
+    "displayName": "Hedonism",
+    "albums": [
+      {
+        "name": "Rhabdo and the Consequences",
+        "year": "2026",
+        "genres": [
+          "Raw Black Metal",
+          "Brutal Death Metal",
+          "Goregrind"
+        ]
+      }
+    ],
+    "tags": [
+      "Raw Black Metal",
+      "Brutal Death Metal",
+      "Goregrind"
     ]
   },
   {
@@ -3403,6 +3439,22 @@
     ],
     "tags": [
       "Progressive Rock"
+    ]
+  },
+  {
+    "normalizedName": "perpetualrise",
+    "displayName": "Perpetual Rise",
+    "albums": [
+      {
+        "name": "T.R.U.E.",
+        "year": "2026",
+        "genres": [
+          "Power Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Power Metal"
     ]
   },
   {
@@ -4576,6 +4628,14 @@
       {
         "name": "Error After Era",
         "year": "2024",
+        "genres": [
+          "Sludge Metal",
+          "Post-Hardcore"
+        ]
+      },
+      {
+        "name": "Heads Of The Valleys",
+        "year": "2026",
         "genres": [
           "Sludge Metal",
           "Post-Hardcore"

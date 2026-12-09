@@ -3651,6 +3651,24 @@
     ]
   },
   {
+    "normalizedName": "miske",
+    "displayName": "Miške",
+    "albums": [
+      {
+        "name": "Stabmeldys",
+        "year": "2026",
+        "genres": [
+          "Pagan Metal",
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Pagan Metal",
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "moonreverie",
     "displayName": "Moon Reverie",
     "albums": [
@@ -4721,6 +4739,14 @@
           "Depressive Black Metal",
           "Post-Punk"
         ]
+      },
+      {
+        "name": "I Fell Apart with the Blade's First Kiss",
+        "year": "2026",
+        "genres": [
+          "Depressive Black Metal",
+          "Post-Punk"
+        ]
       }
     ],
     "tags": [
@@ -4847,10 +4873,18 @@
         "genres": [
           "Metal"
         ]
+      },
+      {
+        "name": "Transmortal Eviscerated Xerox Acceleration Storm",
+        "year": "2026",
+        "genres": [
+          "Goregrind"
+        ]
       }
     ],
     "tags": [
-      "Metal"
+      "Metal",
+      "Goregrind"
     ]
   },
   {

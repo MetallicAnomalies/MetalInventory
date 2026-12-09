@@ -201,6 +201,26 @@
     ]
   },
   {
+    "normalizedName": "amethystowl",
+    "displayName": "Amethyst Owl",
+    "albums": [
+      {
+        "name": "Hope Loather",
+        "year": "2026",
+        "genres": [
+          "Atmospheric Metal",
+          "Post-Black Metal",
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Atmospheric Metal",
+      "Post-Black Metal",
+      "Death Metal"
+    ]
+  },
+  {
     "normalizedName": "anothermessiah",
     "displayName": "Another Messiah",
     "albums": [
@@ -670,7 +690,9 @@
       {
         "name": "As I Lay Dying",
         "year": "2026",
-        "genres": []
+        "genres": [
+          "Metalcore"
+        ]
       },
       {
         "name": "Polarized / Retribution",
@@ -1448,6 +1470,22 @@
     ]
   },
   {
+    "normalizedName": "drugslut",
+    "displayName": "Drug Slut",
+    "albums": [
+      {
+        "name": "Pornoviolence 666: Whorehouse Private Cabin",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "dvne",
     "displayName": "Dvne",
     "origin": "GB",
@@ -2124,6 +2162,22 @@
       {
         "name": "Scion",
         "year": "2021",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
+    "normalizedName": "gusoh",
+    "displayName": "Gusoh",
+    "albums": [
+      {
+        "name": "The First Live",
+        "year": "2026",
         "genres": [
           "Black Metal"
         ]
@@ -2936,6 +2990,26 @@
     ],
     "tags": [
       "Progressive Metal"
+    ]
+  },
+  {
+    "normalizedName": "merkithaasikha",
+    "displayName": "Merkithaasikha",
+    "albums": [
+      {
+        "name": "Below the Silence",
+        "year": "2026",
+        "genres": [
+          "Ambient Black Drone",
+          "Drone Experimental",
+          "Doom Metal, Experimental"
+        ]
+      }
+    ],
+    "tags": [
+      "Ambient Black Drone",
+      "Drone Experimental",
+      "Doom Metal, Experimental"
     ]
   },
   {

@@ -632,6 +632,24 @@
     ]
   },
   {
+    "normalizedName": "blackcastle",
+    "displayName": "Black Castle",
+    "albums": [
+      {
+        "name": "Doom or Glory",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Thrash Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal",
+      "Thrash Metal"
+    ]
+  },
+  {
     "normalizedName": "blackyetfullofstars",
     "displayName": "Black Yet Full of Stars",
     "origin": "IT",
@@ -913,6 +931,24 @@
       "Grindcore",
       "Groove Doom Metal",
       "Doom Metal"
+    ]
+  },
+  {
+    "normalizedName": "decimateourkind",
+    "displayName": "Decimate Our Kind",
+    "albums": [
+      {
+        "name": "The Hell in the Ordinary",
+        "year": "2026",
+        "genres": [
+          "Experimental Death Metal",
+          "Thrash Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Experimental Death Metal",
+      "Thrash Metal"
     ]
   },
   {

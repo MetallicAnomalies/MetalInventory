@@ -1718,6 +1718,24 @@
     "tags": []
   },
   {
+    "normalizedName": "imburnal",
+    "displayName": "Imburnal",
+    "albums": [
+      {
+        "name": "Imburnal",
+        "year": "2026",
+        "genres": [
+          "Deathcore",
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Deathcore",
+      "Death Metal"
+    ]
+  },
+  {
     "normalizedName": "infinitum",
     "displayName": "Infinitum",
     "albums": [
@@ -4429,6 +4447,13 @@
       },
       {
         "name": "La maledicaria",
+        "year": "2026",
+        "genres": [
+          "Raw Black Metal"
+        ]
+      },
+      {
+        "name": "La Loggia Nera",
         "year": "2026",
         "genres": [
           "Raw Black Metal"

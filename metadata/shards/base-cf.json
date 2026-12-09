@@ -3877,6 +3877,24 @@
     ]
   },
   {
+    "normalizedName": "untersang",
+    "displayName": "Untersang",
+    "albums": [
+      {
+        "name": "Our Wives Under the Sea",
+        "year": "2026",
+        "genres": [
+          "Death Metal",
+          "Doom Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Death Metal",
+      "Doom Metal"
+    ]
+  },
+  {
     "normalizedName": "uredda",
     "displayName": "Uredda",
     "albums": [
@@ -4128,6 +4146,13 @@
     "albums": [
       {
         "name": "Wasteland Wanderer",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      },
+      {
+        "name": "Into the Cursed Dark Moon",
         "year": "2026",
         "genres": [
           "Black Metal"

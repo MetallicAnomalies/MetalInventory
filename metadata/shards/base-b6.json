@@ -1407,6 +1407,26 @@
     ]
   },
   {
+    "normalizedName": "fucked",
+    "displayName": "Fucked",
+    "albums": [
+      {
+        "name": "So Distant",
+        "year": "2026",
+        "genres": [
+          "Grindcore",
+          "Powerviolence Metal",
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Grindcore",
+      "Powerviolence Metal",
+      "Death Metal"
+    ]
+  },
+  {
     "normalizedName": "funeralwhore",
     "displayName": "Funeral Whore",
     "albums": [
@@ -2192,6 +2212,13 @@
         "genres": [
           "Black Metal"
         ]
+      },
+      {
+        "name": "Impera",
+        "year": "2027",
+        "genres": [
+          "Black Metal"
+        ]
       }
     ],
     "tags": [
@@ -2537,13 +2564,24 @@
           "Noise Experimental",
           "Experimental"
         ]
+      },
+      {
+        "name": "Drone of Night",
+        "year": "2026",
+        "genres": [
+          "Raw Black Metal, Drone Noise",
+          "Noise",
+          "Experimental"
+        ]
       }
     ],
     "tags": [
       "Raw Black Metal",
       "Drone Experimental",
       "Noise Experimental",
-      "Experimental"
+      "Experimental",
+      "Raw Black Metal, Drone Noise",
+      "Noise"
     ]
   },
   {
