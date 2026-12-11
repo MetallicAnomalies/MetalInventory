@@ -212,6 +212,15 @@
           "Post-Black Metal",
           "Death Metal"
         ]
+      },
+      {
+        "name": "Stargazer",
+        "year": "2026",
+        "genres": [
+          "Atmospheric Metal",
+          "Post-Black Metal",
+          "Death Metal"
+        ]
       }
     ],
     "tags": [
@@ -1475,6 +1484,13 @@
     "albums": [
       {
         "name": "Pornoviolence 666: Whorehouse Private Cabin",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      },
+      {
+        "name": "Modern Whores Consumed Drugs",
         "year": "2026",
         "genres": [
           "Black Metal"

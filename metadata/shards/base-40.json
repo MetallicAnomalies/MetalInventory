@@ -1983,6 +1983,24 @@
     ]
   },
   {
+    "normalizedName": "geistdesabendlandes",
+    "displayName": "Geist des Abendlandes",
+    "albums": [
+      {
+        "name": "Kaiservolk",
+        "year": "2026",
+        "genres": [
+          "Heavy Metal",
+          "RAC"
+        ]
+      }
+    ],
+    "tags": [
+      "Heavy Metal",
+      "RAC"
+    ]
+  },
+  {
     "normalizedName": "gezeiten",
     "displayName": "Gezeiten",
     "albums": [
@@ -5377,6 +5395,22 @@
     ],
     "tags": [
       "Black Metal"
+    ]
+  },
+  {
+    "normalizedName": "worhs",
+    "displayName": "Worhs",
+    "albums": [
+      {
+        "name": "Heureuse et épanouie",
+        "year": "2026",
+        "genres": [
+          "Black Metal, Experimental"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal, Experimental"
     ]
   },
   {

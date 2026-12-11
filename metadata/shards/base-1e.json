@@ -2477,11 +2477,20 @@
           "Symphonic Melodic Death Power Metal",
           "Power Metal"
         ]
+      },
+      {
+        "name": "The One Who Saved You from Yourself",
+        "year": "2026",
+        "genres": [
+          "Symphonic Melodic Death Metal",
+          "Power Metal"
+        ]
       }
     ],
     "tags": [
       "Symphonic Melodic Death Power Metal",
-      "Power Metal"
+      "Power Metal",
+      "Symphonic Melodic Death Metal"
     ]
   },
   {
@@ -4096,6 +4105,14 @@
         "year": "2026",
         "genres": [
           "Symphonic Melodic Power Metal",
+          "Melodic Power Metal"
+        ]
+      },
+      {
+        "name": "Celebrate!/Continue",
+        "year": "2026",
+        "genres": [
+          "Symphonic Metal",
           "Melodic Power Metal"
         ]
       }

@@ -2478,10 +2478,19 @@
         "genres": [
           "Brutal Death Metal"
         ]
+      },
+      {
+        "name": "Sorry for Goregrinding",
+        "year": "2026",
+        "genres": [
+          "Brutal Death Metal",
+          "Goregrind"
+        ]
       }
     ],
     "tags": [
-      "Brutal Death Metal"
+      "Brutal Death Metal",
+      "Goregrind"
     ]
   },
   {
@@ -3293,6 +3302,22 @@
     "tags": [
       "Death Metal",
       "Hardcore"
+    ]
+  },
+  {
+    "normalizedName": "lusst",
+    "displayName": "Lusst",
+    "albums": [
+      {
+        "name": "Demo",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
     ]
   },
   {

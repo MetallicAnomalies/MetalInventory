@@ -3115,6 +3115,13 @@
         "genres": [
           "Heavy Metal"
         ]
+      },
+      {
+        "name": "Serpientes",
+        "year": "2026",
+        "genres": [
+          "Heavy Metal"
+        ]
       }
     ],
     "tags": [
@@ -5753,6 +5760,15 @@
         "year": "2026",
         "genres": [
           "Death Grindcore",
+          "Thrash Metal",
+          "Grindcore"
+        ]
+      },
+      {
+        "name": "For the Horror of Love",
+        "year": "2026",
+        "genres": [
+          "Death Metal",
           "Thrash Metal",
           "Grindcore"
         ]

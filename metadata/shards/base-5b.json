@@ -2266,6 +2266,14 @@
           "Heavy Power Metal",
           "Power Metal"
         ]
+      },
+      {
+        "name": "Christmas Star",
+        "year": "2026",
+        "genres": [
+          "Heavy Metal",
+          "Power Metal"
+        ]
       }
     ],
     "tags": [
@@ -3314,6 +3322,24 @@
     "tags": [
       "Melodic Doom Metal",
       "Melodic Death Metal"
+    ]
+  },
+  {
+    "normalizedName": "mortemritual",
+    "displayName": "Mortem Ritual",
+    "albums": [
+      {
+        "name": "Perpetual Existence of Evil",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal",
+      "Death Metal"
     ]
   },
   {

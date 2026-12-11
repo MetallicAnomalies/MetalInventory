@@ -1046,6 +1046,14 @@
           "Black Metal",
           "Grindcore"
         ]
+      },
+      {
+        "name": "Eat the Bread of Wickedness",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Grindcore"
+        ]
       }
     ],
     "tags": [
@@ -2423,6 +2431,11 @@
       },
       {
         "name": "Entropy",
+        "year": "2026",
+        "genres": []
+      },
+      {
+        "name": "Live in New York City '26",
         "year": "2026",
         "genres": []
       }

@@ -882,13 +882,24 @@
           "Black Death Metal",
           "Death Metal"
         ]
+      },
+      {
+        "name": "Flames of Bestial Vengeance",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Death Metal",
+          "War Metal"
+        ]
       }
     ],
     "tags": [
       "Death Metal",
       "Heavy Metal",
       "Death 'n' Roll",
-      "Black Death Metal"
+      "Black Death Metal",
+      "Black Metal",
+      "War Metal"
     ]
   },
   {
@@ -2227,10 +2238,19 @@
         "genres": [
           "Power Metal"
         ]
+      },
+      {
+        "name": "Twlight Requiem",
+        "year": "2027",
+        "genres": [
+          "Power Metal",
+          "Heavy Metal"
+        ]
       }
     ],
     "tags": [
-      "Power Metal"
+      "Power Metal",
+      "Heavy Metal"
     ]
   },
   {

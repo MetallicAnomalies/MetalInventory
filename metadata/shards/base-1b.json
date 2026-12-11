@@ -2610,6 +2610,24 @@
     ]
   },
   {
+    "normalizedName": "llantobrujo",
+    "displayName": "Llanto Brujo",
+    "albums": [
+      {
+        "name": "Ritual de la muerte y el vacío",
+        "year": "2026",
+        "genres": [
+          "Stoner Metal",
+          "Groove Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Stoner Metal",
+      "Groove Metal"
+    ]
+  },
+  {
     "normalizedName": "lostregrets",
     "displayName": "Lost Regrets",
     "albums": [
@@ -7552,6 +7570,24 @@
       "Thrash Metal",
       "Death Metal",
       "Progressive Metal"
+    ]
+  },
+  {
+    "normalizedName": "культуракурения",
+    "displayName": "Культура Курения",
+    "albums": [
+      {
+        "name": "Ангел с чёрным нимбом",
+        "year": "2026",
+        "genres": [
+          "Post-Black Metal",
+          "Post-Punk"
+        ]
+      }
+    ],
+    "tags": [
+      "Post-Black Metal",
+      "Post-Punk"
     ]
   }
 ]

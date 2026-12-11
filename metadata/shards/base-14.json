@@ -37,10 +37,19 @@
         "genres": [
           "Epic Heavy Metal"
         ]
+      },
+      {
+        "name": "Valhalla Awaits",
+        "year": "2026",
+        "genres": [
+          "Epic Heavy Metal",
+          "Power Metal"
+        ]
       }
     ],
     "tags": [
-      "Epic Heavy Metal"
+      "Epic Heavy Metal",
+      "Power Metal"
     ]
   },
   {
@@ -5084,6 +5093,32 @@
     ],
     "tags": [
       "Folk Metal"
+    ]
+  },
+  {
+    "normalizedName": "ybra",
+    "displayName": "Ybra",
+    "albums": [
+      {
+        "name": "Weltgetümmel",
+        "year": "2027",
+        "genres": [
+          "Black Metal",
+          "Death Metal"
+        ]
+      },
+      {
+        "name": "Schlachte und Verrotte",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal",
+      "Death Metal"
     ]
   },
   {

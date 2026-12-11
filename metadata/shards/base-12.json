@@ -1598,6 +1598,22 @@
     ]
   },
   {
+    "normalizedName": "gryphia",
+    "displayName": "Gryphia",
+    "albums": [
+      {
+        "name": "Ground Gate",
+        "year": "2026",
+        "genres": [
+          "Folk Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Folk Metal"
+    ]
+  },
+  {
     "normalizedName": "hatematter",
     "displayName": "Hatematter",
     "albums": [
@@ -2846,6 +2862,24 @@
     ],
     "tags": [
       "Raw Atmospheric Black Metal"
+    ]
+  },
+  {
+    "normalizedName": "nurglesgurgle",
+    "displayName": "Nurgle's Gurgle",
+    "albums": [
+      {
+        "name": "A Flock of Rot",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Heavy Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal",
+      "Heavy Metal"
     ]
   },
   {

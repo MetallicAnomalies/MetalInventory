@@ -1387,6 +1387,13 @@
         "genres": [
           "Power Metal"
         ]
+      },
+      {
+        "name": "The 4 Horsemen",
+        "year": "2026",
+        "genres": [
+          "Power Metal"
+        ]
       }
     ],
     "tags": [
@@ -3271,6 +3278,24 @@
     "tags": [
       "Death Metal",
       "Black Metal"
+    ]
+  },
+  {
+    "normalizedName": "teufelsfresser",
+    "displayName": "Teufelsfresser",
+    "albums": [
+      {
+        "name": "Artillery",
+        "year": "2026",
+        "genres": [
+          "Raw Black Metal",
+          "Dungeon Synth"
+        ]
+      }
+    ],
+    "tags": [
+      "Raw Black Metal",
+      "Dungeon Synth"
     ]
   },
   {

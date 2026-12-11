@@ -669,6 +669,29 @@
     ]
   },
   {
+    "normalizedName": "blackphoenix",
+    "displayName": "Black Phoenix",
+    "albums": [
+      {
+        "name": "New Dawn",
+        "year": "2026",
+        "genres": [
+          "Heavy Metal"
+        ]
+      },
+      {
+        "name": "BlackPhoenix",
+        "year": "2026",
+        "genres": [
+          "Heavy Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Heavy Metal"
+    ]
+  },
+  {
     "normalizedName": "blackspaceriders",
     "displayName": "Black Space Riders",
     "origin": "DE",
@@ -833,6 +856,22 @@
     ],
     "tags": [
       "Death Metal"
+    ]
+  },
+  {
+    "normalizedName": "casum",
+    "displayName": "Casum",
+    "albums": [
+      {
+        "name": "Svigt",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
     ]
   },
   {

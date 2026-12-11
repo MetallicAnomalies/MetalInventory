@@ -226,6 +226,24 @@
     "tags": []
   },
   {
+    "normalizedName": "aryanmond",
+    "displayName": "Aryanmond",
+    "albums": [
+      {
+        "name": "Shadows of the Black Holocaust",
+        "year": "2026",
+        "genres": [
+          "Raw Black Metal",
+          "Ambient"
+        ]
+      }
+    ],
+    "tags": [
+      "Raw Black Metal",
+      "Ambient"
+    ]
+  },
+  {
     "normalizedName": "babylonmysteryorchestra",
     "displayName": "Babylon Mystery Orchestra",
     "albums": [
@@ -3894,6 +3912,22 @@
     ],
     "tags": [
       "Heavy Metal"
+    ]
+  },
+  {
+    "normalizedName": "winterot",
+    "displayName": "Winterot",
+    "albums": [
+      {
+        "name": "Ov Bitterness & Anguish",
+        "year": "2026",
+        "genres": [
+          "Deathcore"
+        ]
+      }
+    ],
+    "tags": [
+      "Deathcore"
     ]
   },
   {

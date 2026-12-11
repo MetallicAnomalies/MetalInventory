@@ -2097,10 +2097,18 @@
         "name": "Other Times",
         "year": "2027",
         "genres": []
+      },
+      {
+        "name": "Pessimus Inimicus",
+        "year": "2026",
+        "genres": [
+          "Symphonic Power Metal"
+        ]
       }
     ],
     "tags": [
-      "Power Metal"
+      "Power Metal",
+      "Symphonic Power Metal"
     ]
   },
   {

@@ -2772,12 +2772,23 @@
           "Doom Metal",
           "Rock"
         ]
+      },
+      {
+        "name": "Fuzz and Her Embrace",
+        "year": "2026",
+        "genres": [
+          "Doom",
+          "Stoner Metal",
+          "Rock"
+        ]
       }
     ],
     "tags": [
       "Stoner Rock",
       "Doom Metal",
-      "Rock"
+      "Rock",
+      "Doom",
+      "Stoner Metal"
     ]
   },
   {

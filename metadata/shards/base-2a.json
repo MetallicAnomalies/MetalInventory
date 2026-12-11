@@ -1790,10 +1790,20 @@
         "genres": [
           "Power Metal"
         ]
+      },
+      {
+        "name": "Configuración del Lamento",
+        "year": "2026",
+        "genres": [
+          "Doom",
+          "Sludge Metal"
+        ]
       }
     ],
     "tags": [
-      "Power Metal"
+      "Power Metal",
+      "Doom",
+      "Sludge Metal"
     ]
   },
   {

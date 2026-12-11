@@ -527,6 +527,24 @@
     ]
   },
   {
+    "normalizedName": "blacksolstice",
+    "displayName": "Black Solstice",
+    "albums": [
+      {
+        "name": "VV",
+        "year": "2026",
+        "genres": [
+          "Stoner Metal",
+          "Doom Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Stoner Metal",
+      "Doom Metal"
+    ]
+  },
+  {
     "normalizedName": "blackswan",
     "displayName": "Black Swan",
     "albums": [
@@ -3944,6 +3962,24 @@
     ],
     "tags": [
       "Metalcore"
+    ]
+  },
+  {
+    "normalizedName": "slugophobia",
+    "displayName": "Slugophobia",
+    "albums": [
+      {
+        "name": "Ijje Wijkstra / Slugophobia",
+        "year": "2026",
+        "genres": [
+          "Brutal Death Metal",
+          "Goregrind"
+        ]
+      }
+    ],
+    "tags": [
+      "Brutal Death Metal",
+      "Goregrind"
     ]
   },
   {

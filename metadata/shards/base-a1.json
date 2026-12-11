@@ -171,6 +171,24 @@
     ]
   },
   {
+    "normalizedName": "astralodyssey",
+    "displayName": "Astral Odyssey",
+    "albums": [
+      {
+        "name": "Planetary Collapse Beneath Blackened Skies",
+        "year": "2026",
+        "genres": [
+          "Atmospheric Black Metal",
+          "Ambient"
+        ]
+      }
+    ],
+    "tags": [
+      "Atmospheric Black Metal",
+      "Ambient"
+    ]
+  },
+  {
     "normalizedName": "atrustunclean",
     "displayName": "A Trust Unclean",
     "origin": "GB",
@@ -1227,6 +1245,32 @@
     ]
   },
   {
+    "normalizedName": "dstaryanbrotherhood",
+    "displayName": "D.S.T./Aryan Brotherhood",
+    "albums": [
+      {
+        "name": "Gift für die Ohren 4",
+        "year": "2026",
+        "genres": [
+          "Oi! RAC",
+          "RAC",
+          "Thrash Metal",
+          "RAC Metalcore",
+          "Metalcore",
+          "Heavy Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Oi! RAC",
+      "RAC",
+      "Thrash Metal",
+      "RAC Metalcore",
+      "Metalcore",
+      "Heavy Metal"
+    ]
+  },
+  {
     "normalizedName": "ekdikesis",
     "displayName": "Ekdikēsis",
     "albums": [
@@ -1971,6 +2015,24 @@
     ],
     "tags": [
       "Thrash Metal"
+    ]
+  },
+  {
+    "normalizedName": "hopelesscase",
+    "displayName": "Hopeless Case",
+    "albums": [
+      {
+        "name": "Dreams / La revolució dels àngels",
+        "year": "2026",
+        "genres": [
+          "Sludge Metal",
+          "Groove Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Sludge Metal",
+      "Groove Metal"
     ]
   },
   {

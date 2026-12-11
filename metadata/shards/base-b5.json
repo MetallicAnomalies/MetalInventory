@@ -1967,6 +1967,13 @@
         "genres": [
           "Heavy Metal"
         ]
+      },
+      {
+        "name": "Impale Them All",
+        "year": "2026",
+        "genres": [
+          "Heavy Metal"
+        ]
       }
     ],
     "tags": [
@@ -2722,6 +2729,22 @@
       }
     ],
     "tags": []
+  },
+  {
+    "normalizedName": "noctivagum",
+    "displayName": "Noctivagum",
+    "albums": [
+      {
+        "name": "The Great Dissolution",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
   },
   {
     "normalizedName": "nonfiction",

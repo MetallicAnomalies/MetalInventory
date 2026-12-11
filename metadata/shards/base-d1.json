@@ -458,6 +458,22 @@
     ]
   },
   {
+    "normalizedName": "anyala",
+    "displayName": "Anyala",
+    "albums": [
+      {
+        "name": "Until the End",
+        "year": "2026",
+        "genres": [
+          "Metalcore"
+        ]
+      }
+    ],
+    "tags": [
+      "Metalcore"
+    ]
+  },
+  {
     "normalizedName": "ariya",
     "displayName": "Ariya",
     "albums": [
@@ -779,6 +795,24 @@
     ],
     "tags": [
       "Thrash Metal"
+    ]
+  },
+  {
+    "normalizedName": "blodzallog",
+    "displayName": "Blodzallog",
+    "albums": [
+      {
+        "name": "Death of Light and the Flame of Death",
+        "year": "2027",
+        "genres": [
+          "Black Metal",
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal",
+      "Death Metal"
     ]
   },
   {

@@ -2037,6 +2037,22 @@
     ]
   },
   {
+    "normalizedName": "hyl",
+    "displayName": "Hyl",
+    "albums": [
+      {
+        "name": "A Sacrifice Under the Black Sun of Apocalypse",
+        "year": "2027",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "idanamedi",
     "displayName": "Idan Amedi",
     "origin": "IL",
@@ -4786,6 +4802,24 @@
     "tags": [
       "Doom Metal",
       "Black Metal"
+    ]
+  },
+  {
+    "normalizedName": "youthoftheblackflame",
+    "displayName": "Youth of the Black Flame",
+    "albums": [
+      {
+        "name": "The Fires of Shambala",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Speed Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal",
+      "Speed Metal"
     ]
   },
   {

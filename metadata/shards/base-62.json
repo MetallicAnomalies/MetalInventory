@@ -791,6 +791,22 @@
     "origin": "JP"
   },
   {
+    "normalizedName": "blutnacht",
+    "displayName": "Blutnacht",
+    "albums": [
+      {
+        "name": "Cursed Aristocratic Blood",
+        "year": "2027",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "brightstorm",
     "displayName": "Brightstorm",
     "origin": "BR",
@@ -5228,6 +5244,24 @@
     ],
     "tags": [
       "Melodic Death Metal"
+    ]
+  },
+  {
+    "normalizedName": "wardemon",
+    "displayName": "Wardemon",
+    "albums": [
+      {
+        "name": "Grito austral",
+        "year": "2026",
+        "genres": [
+          "Folk Metal",
+          "Viking Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Folk Metal",
+      "Viking Metal"
     ]
   },
   {

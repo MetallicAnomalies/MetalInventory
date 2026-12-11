@@ -786,6 +786,14 @@
           "Black Metal",
           "Dungeon Synth"
         ]
+      },
+      {
+        "name": "Tales of Medieval Darkness",
+        "year": "2026",
+        "genres": [
+          "Heavy Metal",
+          "Speed Metal"
+        ]
       }
     ],
     "tags": [
@@ -1047,6 +1055,32 @@
     ],
     "tags": [
       "Groove Metal"
+    ]
+  },
+  {
+    "normalizedName": "deianeira",
+    "displayName": "Deianeira",
+    "albums": [
+      {
+        "name": "Eulogy",
+        "year": "2026",
+        "genres": [
+          "Heavy Metal",
+          "Doom Metal"
+        ]
+      },
+      {
+        "name": "Behind the Mask",
+        "year": "2026",
+        "genres": [
+          "Heavy Metal",
+          "Doom Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Heavy Metal",
+      "Doom Metal"
     ]
   },
   {

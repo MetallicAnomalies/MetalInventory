@@ -2183,6 +2183,22 @@
     "tags": []
   },
   {
+    "normalizedName": "insomniak",
+    "displayName": "Insomniak",
+    "albums": [
+      {
+        "name": "Peak of Aggression",
+        "year": "2026",
+        "genres": [
+          "Thrash Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Thrash Metal"
+    ]
+  },
+  {
     "normalizedName": "iskandr",
     "displayName": "Iskandr",
     "albums": [
@@ -5428,6 +5444,22 @@
     ],
     "tags": [
       "Technical Deathcore"
+    ]
+  },
+  {
+    "normalizedName": "хаос",
+    "displayName": "Хаос",
+    "albums": [
+      {
+        "name": "Glory to the Nation",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
     ]
   }
 ]

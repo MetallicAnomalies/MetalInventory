@@ -4538,6 +4538,22 @@
     ]
   },
   {
+    "normalizedName": "unapproachablelight",
+    "displayName": "Unapproachable Light",
+    "albums": [
+      {
+        "name": "Skull With the Gleaming Eyes",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "voidblight",
     "displayName": "Void Blight",
     "albums": [
@@ -4559,6 +4575,14 @@
     "albums": [
       {
         "name": "Filth Rock'n'Roll",
+        "year": "2026",
+        "genres": [
+          "Heavy Metal",
+          "Hard Rock"
+        ]
+      },
+      {
+        "name": "Filth Rock III",
         "year": "2026",
         "genres": [
           "Heavy Metal",

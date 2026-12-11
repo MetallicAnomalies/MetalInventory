@@ -2305,6 +2305,14 @@
           "Black Metal",
           "Death Metal"
         ]
+      },
+      {
+        "name": "Cadaver",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Death Metal"
+        ]
       }
     ],
     "tags": [
@@ -4209,11 +4217,20 @@
           "Black Doom Metal",
           "Doom Metal"
         ]
+      },
+      {
+        "name": "No Gravestone to See",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Doom Metal"
+        ]
       }
     ],
     "tags": [
       "Black Doom Metal",
-      "Doom Metal"
+      "Doom Metal",
+      "Black Metal"
     ]
   },
   {

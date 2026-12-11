@@ -1878,6 +1878,13 @@
           "Thrash Heavy Metal",
           "Heavy Metal"
         ]
+      },
+      {
+        "name": "Pagan Altar",
+        "year": "2026",
+        "genres": [
+          "Death Metal"
+        ]
       }
     ],
     "tags": [
@@ -4521,6 +4528,26 @@
       "Death Metal",
       "Thrash Metal",
       "Doom Metal"
+    ]
+  },
+  {
+    "normalizedName": "themosleyeffect",
+    "displayName": "The Mosley Effect",
+    "albums": [
+      {
+        "name": "Wraith",
+        "year": "2026",
+        "genres": [
+          "Progressive Metal",
+          "Deathcore",
+          "Djent"
+        ]
+      }
+    ],
+    "tags": [
+      "Progressive Metal",
+      "Deathcore",
+      "Djent"
     ]
   },
   {

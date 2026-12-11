@@ -1068,6 +1068,22 @@
     "origin": "LT"
   },
   {
+    "normalizedName": "cyborgaliens",
+    "displayName": "Cyborg Aliens",
+    "albums": [
+      {
+        "name": "Former Warrior",
+        "year": "2026",
+        "genres": [
+          "Grindcore"
+        ]
+      }
+    ],
+    "tags": [
+      "Grindcore"
+    ]
+  },
+  {
     "normalizedName": "deathlesslegacy",
     "displayName": "Deathless Legacy",
     "origin": "IT",
@@ -2774,6 +2790,28 @@
     ],
     "tags": [
       "Black Metal"
+    ]
+  },
+  {
+    "normalizedName": "karcinoma",
+    "displayName": "Karcinoma",
+    "albums": [
+      {
+        "name": "NecroOpera",
+        "year": "2026",
+        "genres": [
+          "Symphonic Black Metal",
+          "Death Metal",
+          "Gothic Metal",
+          "Power Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Symphonic Black Metal",
+      "Death Metal",
+      "Gothic Metal",
+      "Power Metal"
     ]
   },
   {

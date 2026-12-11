@@ -3082,6 +3082,29 @@
     "tags": []
   },
   {
+    "normalizedName": "soldesangre",
+    "displayName": "Sol de Sangre",
+    "albums": [
+      {
+        "name": "Feral",
+        "year": "2026",
+        "genres": [
+          "Death Metal"
+        ]
+      },
+      {
+        "name": "The Hunt Begins",
+        "year": "2026",
+        "genres": [
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Death Metal"
+    ]
+  },
+  {
     "normalizedName": "sonnyred",
     "displayName": "Sonny Red",
     "albums": [
@@ -4009,10 +4032,18 @@
         "genres": [
           "Symphonic Metal"
         ]
+      },
+      {
+        "name": "Coda",
+        "year": "2026",
+        "genres": [
+          "Symphonic Power Metal"
+        ]
       }
     ],
     "tags": [
-      "Symphonic Metal"
+      "Symphonic Metal",
+      "Symphonic Power Metal"
     ]
   },
   {

@@ -4697,12 +4697,22 @@
           "Punk",
           "Black Metal"
         ]
+      },
+      {
+        "name": "Dungeon Trap",
+        "year": "2026",
+        "genres": [
+          "Dungeon Synth Punk",
+          "Punk",
+          "Black Metal"
+        ]
       }
     ],
     "tags": [
       "Dungeon Synth Black Metal",
       "Punk",
-      "Black Metal"
+      "Black Metal",
+      "Dungeon Synth Punk"
     ]
   },
   {

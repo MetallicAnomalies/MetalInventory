@@ -3288,6 +3288,14 @@
           "Heavy Metal",
           "Groove Metal"
         ]
+      },
+      {
+        "name": "Levitation",
+        "year": "2026",
+        "genres": [
+          "Heavy Metal",
+          "Groove Metal"
+        ]
       }
     ],
     "tags": [
@@ -5287,6 +5295,13 @@
       },
       {
         "name": "Scorpio",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      },
+      {
+        "name": "Tempest of Transcendence",
         "year": "2026",
         "genres": [
           "Black Metal"

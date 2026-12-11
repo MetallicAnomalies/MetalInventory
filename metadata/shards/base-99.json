@@ -686,10 +686,18 @@
         "genres": [
           "Death Metal"
         ]
+      },
+      {
+        "name": "Contempt",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
       }
     ],
     "tags": [
-      "Death Metal"
+      "Death Metal",
+      "Black Metal"
     ]
   },
   {
@@ -4228,6 +4236,22 @@
     ],
     "tags": [
       "Power Metal"
+    ]
+  },
+  {
+    "normalizedName": "terrori",
+    "displayName": "Terrori",
+    "albums": [
+      {
+        "name": "Lopun aika",
+        "year": "2026",
+        "genres": [
+          "Thrash Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Thrash Metal"
     ]
   },
   {
