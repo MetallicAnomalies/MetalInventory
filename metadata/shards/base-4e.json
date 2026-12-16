@@ -5104,5 +5104,21 @@
       "Gothic Metal",
       "Melodic Death Metal"
     ]
+  },
+  {
+    "normalizedName": "блев",
+    "displayName": "Блёв",
+    "albums": [
+      {
+        "name": "Скотобойня",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
   }
 ]

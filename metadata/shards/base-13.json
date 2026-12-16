@@ -1313,10 +1313,20 @@
         "genres": [
           "Thrash Metal"
         ]
+      },
+      {
+        "name": "Ready to Rock",
+        "year": "2026",
+        "genres": [
+          "Heavy Metal",
+          "Speed Metal"
+        ]
       }
     ],
     "tags": [
-      "Thrash Metal"
+      "Thrash Metal",
+      "Heavy Metal",
+      "Speed Metal"
     ]
   },
   {
@@ -3857,6 +3867,22 @@
     ],
     "tags": [
       "Rock"
+    ]
+  },
+  {
+    "normalizedName": "themonolithman",
+    "displayName": "The Monolith Man",
+    "albums": [
+      {
+        "name": "Beyond the Dead Bound",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
     ]
   },
   {

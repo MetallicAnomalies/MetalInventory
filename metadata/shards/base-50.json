@@ -2848,6 +2848,22 @@
     ]
   },
   {
+    "normalizedName": "infernalhostility",
+    "displayName": "Infernal Hostility",
+    "albums": [
+      {
+        "name": "Carnage Human Massacre from Anomaly Entity",
+        "year": "2027",
+        "genres": [
+          "Brutal Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Brutal Death Metal"
+    ]
+  },
+  {
     "normalizedName": "innocencelost",
     "displayName": "Innocence Lost",
     "albums": [
@@ -3835,6 +3851,16 @@
       },
       {
         "name": "Abstracted Sorrow",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Funeral Doom Metal",
+          "Industrial",
+          "Gothic Rock"
+        ]
+      },
+      {
+        "name": "11:11",
         "year": "2026",
         "genres": [
           "Black Metal",

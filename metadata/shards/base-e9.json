@@ -2715,6 +2715,13 @@
         "genres": [
           "Black Metal"
         ]
+      },
+      {
+        "name": "La peste a torino",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
       }
     ],
     "tags": [
@@ -4125,6 +4132,24 @@
     ],
     "tags": [
       "Blackened Thrash Metal"
+    ]
+  },
+  {
+    "normalizedName": "sakadoya",
+    "displayName": "Sakadoya",
+    "albums": [
+      {
+        "name": "The Will",
+        "year": "2027",
+        "genres": [
+          "Melodic Death Metal",
+          "Thrash Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Melodic Death Metal",
+      "Thrash Metal"
     ]
   },
   {

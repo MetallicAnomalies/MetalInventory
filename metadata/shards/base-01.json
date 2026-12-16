@@ -319,10 +319,18 @@
         "genres": [
           "Psychedelic Black Metal"
         ]
+      },
+      {
+        "name": "As Death's Amanuesis Scribes",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
       }
     ],
     "tags": [
-      "Psychedelic Black Metal"
+      "Psychedelic Black Metal",
+      "Black Metal"
     ]
   },
   {
@@ -1958,6 +1966,22 @@
     ]
   },
   {
+    "normalizedName": "esotericrevelation",
+    "displayName": "Esoteric Revelation",
+    "albums": [
+      {
+        "name": "God Has Abandoned Us",
+        "year": "2026",
+        "genres": [
+          "Deathcore"
+        ]
+      }
+    ],
+    "tags": [
+      "Deathcore"
+    ]
+  },
+  {
     "normalizedName": "eurynomos",
     "displayName": "Eurynomos",
     "albums": [
@@ -3441,6 +3465,26 @@
       "Acoustic",
       "Pop",
       "Rock"
+    ]
+  },
+  {
+    "normalizedName": "omenscult",
+    "displayName": "Omen's Cult",
+    "albums": [
+      {
+        "name": "Crypts Of Avalon",
+        "year": "2026",
+        "genres": [
+          "Speed Metal",
+          "Thrash Metal",
+          "Punk"
+        ]
+      }
+    ],
+    "tags": [
+      "Speed Metal",
+      "Thrash Metal",
+      "Punk"
     ]
   },
   {

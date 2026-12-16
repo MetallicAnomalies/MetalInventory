@@ -1756,6 +1756,22 @@
     ]
   },
   {
+    "normalizedName": "eluvian",
+    "displayName": "Eluvian",
+    "albums": [
+      {
+        "name": "Horrible Floating Stench",
+        "year": "2026",
+        "genres": [
+          "Melodic Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Melodic Death Metal"
+    ]
+  },
+  {
     "normalizedName": "elviscostello",
     "displayName": "Elvis Costello",
     "origin": "GB",
@@ -4825,6 +4841,26 @@
     ],
     "tags": [
       "Gothic Metal"
+    ]
+  },
+  {
+    "normalizedName": "serotoninleakage",
+    "displayName": "Serotonin Leakage",
+    "albums": [
+      {
+        "name": "Serotonin Leakage / Septic Filth",
+        "year": "2026",
+        "genres": [
+          "Goregrind",
+          "Death Metal",
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Goregrind",
+      "Death Metal",
+      "Black Metal"
     ]
   },
   {

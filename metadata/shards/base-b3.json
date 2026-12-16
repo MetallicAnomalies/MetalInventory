@@ -2945,6 +2945,22 @@
     "tags": []
   },
   {
+    "normalizedName": "luzna",
+    "displayName": "Luzna",
+    "albums": [
+      {
+        "name": "Transformation That Opens the Sky",
+        "year": "2027",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "lykeios",
     "displayName": "Lykeios",
     "albums": [
@@ -4070,6 +4086,42 @@
     ],
     "tags": [
       "Black Metal"
+    ]
+  },
+  {
+    "normalizedName": "soulslaughter",
+    "displayName": "Soul Slaughter",
+    "albums": [
+      {
+        "name": "Abyssal Rebirth",
+        "year": "2026",
+        "genres": [
+          "Melodic Death Metal",
+          "Metalcore"
+        ]
+      }
+    ],
+    "tags": [
+      "Melodic Death Metal",
+      "Metalcore"
+    ]
+  },
+  {
+    "normalizedName": "stoneskin",
+    "displayName": "Stoneskin",
+    "albums": [
+      {
+        "name": "No Chance of Escape",
+        "year": "2026",
+        "genres": [
+          "Death Metal",
+          "Doom Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Death Metal",
+      "Doom Metal"
     ]
   },
   {

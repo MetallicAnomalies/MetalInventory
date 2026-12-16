@@ -1941,10 +1941,18 @@
       {
         "name": "Renew, Reborn, Return",
         "year": "2026",
-        "genres": []
+        "genres": [
+          "Southern Metal",
+          "Thrash Metal",
+          "Groove Metal"
+        ]
       }
     ],
-    "tags": []
+    "tags": [
+      "Southern Metal",
+      "Thrash Metal",
+      "Groove Metal"
+    ]
   },
   {
     "normalizedName": "hellwell",
@@ -2975,6 +2983,13 @@
     "albums": [
       {
         "name": "Madness",
+        "year": "2026",
+        "genres": [
+          "Metalcore"
+        ]
+      },
+      {
+        "name": "Awaken",
         "year": "2026",
         "genres": [
           "Metalcore"

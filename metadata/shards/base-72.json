@@ -541,6 +541,22 @@
     ]
   },
   {
+    "normalizedName": "anctia",
+    "displayName": "Anctia",
+    "albums": [
+      {
+        "name": "Enos Lases Iuvate",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "angrynation",
     "displayName": "Angry Nation",
     "albums": [
@@ -4391,6 +4407,24 @@
     "tags": [
       "Melodic Thrash Metal",
       "Metalcore"
+    ]
+  },
+  {
+    "normalizedName": "sovrag",
+    "displayName": "Sovrag",
+    "albums": [
+      {
+        "name": "The Absence of Light",
+        "year": "2027",
+        "genres": [
+          "Blackened Death Metal",
+          "Thrash Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Blackened Death Metal",
+      "Thrash Metal"
     ]
   },
   {

@@ -394,6 +394,24 @@
     ]
   },
   {
+    "normalizedName": "bogbeast",
+    "displayName": "Bog Beast",
+    "albums": [
+      {
+        "name": "Dirt Road Dismemberment",
+        "year": "2027",
+        "genres": [
+          "Slam Metal",
+          "Brutal Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Slam Metal",
+      "Brutal Death Metal"
+    ]
+  },
+  {
     "normalizedName": "boyeatsgirl",
     "displayName": "Boy Eats Girl",
     "origin": "AU",
@@ -585,10 +603,24 @@
         "genres": [
           "Blackened Thrash Metal"
         ]
+      },
+      {
+        "name": "Midnight Fistfight",
+        "year": "2027",
+        "genres": [
+          "Black Metal",
+          "Thrash Metal",
+          "Blackened Heavy Metal",
+          "Power Metal"
+        ]
       }
     ],
     "tags": [
-      "Blackened Thrash Metal"
+      "Blackened Thrash Metal",
+      "Black Metal",
+      "Thrash Metal",
+      "Blackened Heavy Metal",
+      "Power Metal"
     ]
   },
   {
@@ -1479,6 +1511,22 @@
     ]
   },
   {
+    "normalizedName": "ewigerwiderstand",
+    "displayName": "Ewiger Widerstand",
+    "albums": [
+      {
+        "name": "Demo IV",
+        "year": "2026",
+        "genres": [
+          "Raw Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Raw Black Metal"
+    ]
+  },
+  {
     "normalizedName": "extinctionad",
     "displayName": "Extinction A.d.",
     "albums": [
@@ -1541,6 +1589,14 @@
       {
         "name": "Peasant Dreams",
         "year": "2026",
+        "genres": [
+          "Thrash Metal",
+          "Hardcore"
+        ]
+      },
+      {
+        "name": "They Live, They Die",
+        "year": "2027",
         "genres": [
           "Thrash Metal",
           "Hardcore"
@@ -4280,6 +4336,22 @@
     ],
     "tags": [
       "Rock"
+    ]
+  },
+  {
+    "normalizedName": "torrax",
+    "displayName": "Torrax",
+    "albums": [
+      {
+        "name": "Volání vln",
+        "year": "2026",
+        "genres": [
+          "Power Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Power Metal"
     ]
   },
   {

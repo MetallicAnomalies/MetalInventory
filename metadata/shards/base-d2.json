@@ -712,6 +712,29 @@
     ]
   },
   {
+    "normalizedName": "bleiklekam",
+    "displayName": "Bleik Lekam",
+    "albums": [
+      {
+        "name": "Demo IV: Sorg",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      },
+      {
+        "name": "Demo V: En lysning i skogen",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "blutvial",
     "displayName": "Blutvial",
     "albums": [
@@ -4673,6 +4696,22 @@
     "tags": [
       "Black Metal",
       "Progressive Rock"
+    ]
+  },
+  {
+    "normalizedName": "unblossomed",
+    "displayName": "Unblossomed",
+    "albums": [
+      {
+        "name": "15 Years Later",
+        "year": "2026",
+        "genres": [
+          "Melodic Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Melodic Death Metal"
     ]
   },
   {

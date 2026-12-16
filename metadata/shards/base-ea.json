@@ -504,6 +504,22 @@
     ]
   },
   {
+    "normalizedName": "aponia",
+    "displayName": "Aponia",
+    "albums": [
+      {
+        "name": "Silentium Sepulcri",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "arcticmonkeys",
     "displayName": "Arctic Monkeys",
     "origin": "GB",
@@ -3321,6 +3337,42 @@
     ],
     "tags": [
       "Brutal Death Metal",
+      "Goregrind"
+    ]
+  },
+  {
+    "normalizedName": "modfalld",
+    "displayName": "Modfälld",
+    "albums": [
+      {
+        "name": "Förrädarnas fest",
+        "year": "2026",
+        "genres": [
+          "Atmospheric Black Metal",
+          "Doom Metal",
+          "Crust Punk"
+        ]
+      }
+    ],
+    "tags": [
+      "Atmospheric Black Metal",
+      "Doom Metal",
+      "Crust Punk"
+    ]
+  },
+  {
+    "normalizedName": "monstercreamer",
+    "displayName": "Monster Creamer",
+    "albums": [
+      {
+        "name": "Libido",
+        "year": "2026",
+        "genres": [
+          "Goregrind"
+        ]
+      }
+    ],
+    "tags": [
       "Goregrind"
     ]
   },

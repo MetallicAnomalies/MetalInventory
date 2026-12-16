@@ -854,6 +854,16 @@
           "Gothic Doom Metal",
           "Doom Metal"
         ]
+      },
+      {
+        "name": "Slumber",
+        "year": "2026",
+        "genres": [
+          "Melodic Doom Metal",
+          "Death Metal",
+          "Gothic Metal",
+          "Doom Metal"
+        ]
       }
     ],
     "tags": [
@@ -861,7 +871,8 @@
       "Gothic Metal",
       "Melodic Doom Death Metal",
       "Death Metal",
-      "Gothic Doom Metal"
+      "Gothic Doom Metal",
+      "Melodic Doom Metal"
     ]
   },
   {
@@ -3878,11 +3889,19 @@
           "Black Metal",
           "Folk Metal"
         ]
+      },
+      {
+        "name": "Der Soldat & Der Tod",
+        "year": "2027",
+        "genres": [
+          "Blackened Gothic Metal"
+        ]
       }
     ],
     "tags": [
       "Black Metal",
-      "Folk Metal"
+      "Folk Metal",
+      "Blackened Gothic Metal"
     ]
   },
   {
@@ -4210,6 +4229,13 @@
       {
         "name": "Remember Us To Death",
         "year": "2025",
+        "genres": [
+          "Thrash Metal"
+        ]
+      },
+      {
+        "name": "Not Even Death Is Sacred",
+        "year": "2027",
         "genres": [
           "Thrash Metal"
         ]

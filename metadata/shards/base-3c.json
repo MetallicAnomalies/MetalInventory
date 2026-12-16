@@ -1576,6 +1576,14 @@
           "Raw Black Metal",
           "Punk"
         ]
+      },
+      {
+        "name": "The World Wants to Be Deceived, Therefore It Is",
+        "year": "2026",
+        "genres": [
+          "Raw Black Metal",
+          "Punk"
+        ]
       }
     ],
     "tags": [
@@ -2707,6 +2715,22 @@
     "tags": [
       "Raw Metal",
       "Depressive Black Metal"
+    ]
+  },
+  {
+    "normalizedName": "krysys",
+    "displayName": "Krysys",
+    "albums": [
+      {
+        "name": "Burden",
+        "year": "2026",
+        "genres": [
+          "Blackened Metalcore"
+        ]
+      }
+    ],
+    "tags": [
+      "Blackened Metalcore"
     ]
   },
   {

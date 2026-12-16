@@ -498,6 +498,24 @@
     ]
   },
   {
+    "normalizedName": "crisalide",
+    "displayName": "Crisalide",
+    "albums": [
+      {
+        "name": "Zombieland",
+        "year": "2026",
+        "genres": [
+          "Thrash Metal",
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Thrash Metal",
+      "Death Metal"
+    ]
+  },
+  {
     "normalizedName": "daedalion",
     "displayName": "Daedalion",
     "albums": [
@@ -1361,6 +1379,22 @@
     ],
     "tags": [
       "Black Metal"
+    ]
+  },
+  {
+    "normalizedName": "hateangel",
+    "displayName": "Hate Angel",
+    "albums": [
+      {
+        "name": "Senseless Life",
+        "year": "2026",
+        "genres": [
+          "Melodic Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Melodic Death Metal"
     ]
   },
   {

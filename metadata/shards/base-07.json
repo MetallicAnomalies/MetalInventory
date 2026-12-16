@@ -3363,9 +3363,18 @@
         "name": "Miekka ja Varjo EP",
         "year": "2026",
         "genres": []
+      },
+      {
+        "name": "Mind",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
       }
     ],
-    "tags": []
+    "tags": [
+      "Black Metal"
+    ]
   },
   {
     "normalizedName": "rottenimmortals",

@@ -2970,6 +2970,26 @@
     ]
   },
   {
+    "normalizedName": "nekara",
+    "displayName": "Nekara",
+    "albums": [
+      {
+        "name": "Distopia",
+        "year": "2026",
+        "genres": [
+          "Death Metal",
+          "Crust Punk",
+          "D-Beat"
+        ]
+      }
+    ],
+    "tags": [
+      "Death Metal",
+      "Crust Punk",
+      "D-Beat"
+    ]
+  },
+  {
     "normalizedName": "nekrosmanteia",
     "displayName": "Nekros Manteia",
     "albums": [
@@ -5213,10 +5233,18 @@
         "genres": [
           "Atmospheric Black Metal"
         ]
+      },
+      {
+        "name": "A Crown of Absence",
+        "year": "2027",
+        "genres": [
+          "Post-Black Metal"
+        ]
       }
     ],
     "tags": [
-      "Atmospheric Black Metal"
+      "Atmospheric Black Metal",
+      "Post-Black Metal"
     ]
   },
   {

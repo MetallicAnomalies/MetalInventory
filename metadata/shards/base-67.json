@@ -3297,6 +3297,22 @@
     ]
   },
   {
+    "normalizedName": "orinkozh",
+    "displayName": "Orin Kozh",
+    "albums": [
+      {
+        "name": "Tudo o que Resta é o que Deve Permanecer",
+        "year": "2026",
+        "genres": [
+          "Atmospheric Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Atmospheric Black Metal"
+    ]
+  },
+  {
     "normalizedName": "pascalallaigre",
     "displayName": "Pascal Allaigre",
     "albums": [
@@ -3444,12 +3460,22 @@
           "Sludge Metal",
           "Hardcore"
         ]
+      },
+      {
+        "name": "Under the West End (Live at Shoehorse Sound)",
+        "year": "2026",
+        "genres": [
+          "Southern Metal",
+          "Sludge Metal",
+          "Hardcore"
+        ]
       }
     ],
     "tags": [
       "Southern Hardcore",
       "Sludge Metal",
-      "Hardcore"
+      "Hardcore",
+      "Southern Metal"
     ]
   },
   {

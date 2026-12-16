@@ -2070,6 +2070,22 @@
     ]
   },
   {
+    "normalizedName": "inhibitions",
+    "displayName": "Inhibitions",
+    "albums": [
+      {
+        "name": "The Harrowing Epiphany",
+        "year": "2026",
+        "genres": [
+          "Symphonic Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Symphonic Black Metal"
+    ]
+  },
+  {
     "normalizedName": "inrage",
     "displayName": "Inrage",
     "albums": [
@@ -2434,6 +2450,15 @@
       },
       {
         "name": "Maggot Vomit / Fibrosis Purulence",
+        "year": "2026",
+        "genres": [
+          "Slam Metal",
+          "Brutal Death Metal",
+          "Goregrind"
+        ]
+      },
+      {
+        "name": "Maggots, Gore and Whores",
         "year": "2026",
         "genres": [
           "Slam Metal",

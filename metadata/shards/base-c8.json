@@ -1041,10 +1041,19 @@
         "genres": [
           "Heavy Metal"
         ]
+      },
+      {
+        "name": "Crazy Train",
+        "year": "2027",
+        "genres": [
+          "Heavy Metal",
+          "Hard Rock"
+        ]
       }
     ],
     "tags": [
-      "Heavy Metal"
+      "Heavy Metal",
+      "Hard Rock"
     ]
   },
   {
@@ -3282,6 +3291,22 @@
     "tags": [
       "New Wave",
       "Electronic"
+    ]
+  },
+  {
+    "normalizedName": "throneofoffal",
+    "displayName": "Throne of Offal",
+    "albums": [
+      {
+        "name": "Vomiting Rehearsal",
+        "year": "2026",
+        "genres": [
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Death Metal"
     ]
   },
   {

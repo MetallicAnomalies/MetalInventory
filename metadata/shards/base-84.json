@@ -2429,6 +2429,26 @@
     ]
   },
   {
+    "normalizedName": "kerrring",
+    "displayName": "Kerr Ring",
+    "albums": [
+      {
+        "name": "Vampire in Love",
+        "year": "2026",
+        "genres": [
+          "Symphonic Gothic Metal",
+          "Folk Metal",
+          "Rock"
+        ]
+      }
+    ],
+    "tags": [
+      "Symphonic Gothic Metal",
+      "Folk Metal",
+      "Rock"
+    ]
+  },
+  {
     "normalizedName": "kllk",
     "displayName": "K.l.l.k.",
     "albums": [
@@ -3456,6 +3476,24 @@
     "tags": [
       "Progressive Metal",
       "Avant-garde Metal"
+    ]
+  },
+  {
+    "normalizedName": "pleural",
+    "displayName": "Pleural",
+    "albums": [
+      {
+        "name": "Demo II",
+        "year": "2026",
+        "genres": [
+          "Death Metal",
+          "Goregrind"
+        ]
+      }
+    ],
+    "tags": [
+      "Death Metal",
+      "Goregrind"
     ]
   },
   {

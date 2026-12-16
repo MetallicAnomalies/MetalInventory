@@ -2272,6 +2272,14 @@
           "Experimental Black Metal",
           "Techno"
         ]
+      },
+      {
+        "name": "Waarom",
+        "year": "2026",
+        "genres": [
+          "Experimental Black Metal",
+          "Techno"
+        ]
       }
     ],
     "tags": [
@@ -2760,6 +2768,22 @@
     "tags": [
       "Progressive Metal",
       "Melodic Death Metal"
+    ]
+  },
+  {
+    "normalizedName": "kaldhet",
+    "displayName": "Kaldhet",
+    "albums": [
+      {
+        "name": "On the Northern Mountains",
+        "year": "2026",
+        "genres": [
+          "Raw Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Raw Black Metal"
     ]
   },
   {

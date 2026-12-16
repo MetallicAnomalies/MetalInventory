@@ -561,6 +561,13 @@
         "genres": [
           "Black Metal"
         ]
+      },
+      {
+        "name": "A Map of Desire; Etched in Fleeting Crimson",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
       }
     ],
     "tags": [
@@ -734,6 +741,24 @@
     ],
     "tags": [
       "Death Metal"
+    ]
+  },
+  {
+    "normalizedName": "cytotoxicbath",
+    "displayName": "Cytotoxic Bath",
+    "albums": [
+      {
+        "name": "Cytotoxic Bath / Uthrea Torn by a Bent Catheter",
+        "year": "2026",
+        "genres": [
+          "Death Metal",
+          "Grindcore"
+        ]
+      }
+    ],
+    "tags": [
+      "Death Metal",
+      "Grindcore"
     ]
   },
   {
@@ -1926,11 +1951,20 @@
           "Depressive Post-Black Metal",
           "Post-Black Metal"
         ]
+      },
+      {
+        "name": "Here Lies One Whose Name was Writ in Water",
+        "year": "2026",
+        "genres": [
+          "Depressive Metal",
+          "Post-Black Metal"
+        ]
       }
     ],
     "tags": [
       "Depressive Post-Black Metal",
-      "Post-Black Metal"
+      "Post-Black Metal",
+      "Depressive Metal"
     ]
   },
   {
@@ -7105,6 +7139,22 @@
     ]
   },
   {
+    "normalizedName": "vaakevandring",
+    "displayName": "Vaakevandring",
+    "albums": [
+      {
+        "name": "Some Day",
+        "year": "2026",
+        "genres": [
+          "Symphonic Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Symphonic Black Metal"
+    ]
+  },
+  {
     "normalizedName": "vermyapre",
     "displayName": "Vermyapre",
     "albums": [
@@ -7570,6 +7620,26 @@
       "Thrash Metal",
       "Death Metal",
       "Progressive Metal"
+    ]
+  },
+  {
+    "normalizedName": "zetar",
+    "displayName": "Zetar",
+    "albums": [
+      {
+        "name": "Gateway to the Spectral Realm",
+        "year": "2027",
+        "genres": [
+          "Black Metal",
+          "Death Metal",
+          "Thrash Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal",
+      "Death Metal",
+      "Thrash Metal"
     ]
   },
   {

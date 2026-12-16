@@ -1810,6 +1810,13 @@
         "genres": [
           "Brutal Death Metal"
         ]
+      },
+      {
+        "name": "The Ossuary Exhumation",
+        "year": "2026",
+        "genres": [
+          "Brutal Death Metal"
+        ]
       }
     ],
     "tags": [
@@ -2792,11 +2799,19 @@
           "Hard Rock",
           "Heavy Metal"
         ]
+      },
+      {
+        "name": "Disciple of Chaos",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
       }
     ],
     "tags": [
       "Hard Rock",
-      "Heavy Metal"
+      "Heavy Metal",
+      "Black Metal"
     ]
   },
   {

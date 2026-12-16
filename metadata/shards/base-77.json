@@ -3940,6 +3940,22 @@
     ]
   },
   {
+    "normalizedName": "obscurusrex",
+    "displayName": "Obscurus Rex",
+    "albums": [
+      {
+        "name": "...et Homo Factus Est",
+        "year": "2026",
+        "genres": [
+          "Heavy Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Heavy Metal"
+    ]
+  },
+  {
     "normalizedName": "offalgrinder",
     "displayName": "Offal Grinder",
     "albums": [
@@ -4624,6 +4640,22 @@
       {
         "name": "Resisting Time",
         "year": "2018",
+        "genres": [
+          "Thrash Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Thrash Metal"
+    ]
+  },
+  {
+    "normalizedName": "soulbreaker",
+    "displayName": "SoulBreaker",
+    "albums": [
+      {
+        "name": "Severing the Stream",
+        "year": "2027",
         "genres": [
           "Thrash Metal"
         ]

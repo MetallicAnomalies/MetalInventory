@@ -3072,6 +3072,24 @@
     ]
   },
   {
+    "normalizedName": "nitebite",
+    "displayName": "Nite Bite",
+    "albums": [
+      {
+        "name": "Steel Knife",
+        "year": "2026",
+        "genres": [
+          "Heavy Metal",
+          "Punk"
+        ]
+      }
+    ],
+    "tags": [
+      "Heavy Metal",
+      "Punk"
+    ]
+  },
+  {
     "normalizedName": "nocturnalabbey",
     "displayName": "Nocturnal Abbey",
     "albums": [
@@ -3597,6 +3615,24 @@
     ],
     "tags": [
       "Progressive Heavy Metal"
+    ]
+  },
+  {
+    "normalizedName": "razielstree",
+    "displayName": "Raziel's Tree",
+    "albums": [
+      {
+        "name": "Doomin' for a White Christmas Volume 2: The Subgrinchinal Verses",
+        "year": "2026",
+        "genres": [
+          "Sludge Metal",
+          "Stoner Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Sludge Metal",
+      "Stoner Metal"
     ]
   },
   {

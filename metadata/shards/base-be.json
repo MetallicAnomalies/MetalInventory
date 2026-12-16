@@ -3504,10 +3504,22 @@
         "genres": [
           "Symphonic Black Metal"
         ]
+      },
+      {
+        "name": "13.12.37",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Folk Metal",
+          "Thrash Metal"
+        ]
       }
     ],
     "tags": [
-      "Symphonic Black Metal"
+      "Symphonic Black Metal",
+      "Black Metal",
+      "Folk Metal",
+      "Thrash Metal"
     ]
   },
   {

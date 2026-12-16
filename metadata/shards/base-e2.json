@@ -3582,11 +3582,20 @@
           "Thrash Metal",
           "Death Metal"
         ]
+      },
+      {
+        "name": "Ashes of Salvation",
+        "year": "2027",
+        "genres": [
+          "Blackened Death Metal",
+          "Thrash Metal"
+        ]
       }
     ],
     "tags": [
       "Thrash Metal",
-      "Death Metal"
+      "Death Metal",
+      "Blackened Death Metal"
     ]
   },
   {

@@ -1080,10 +1080,19 @@
         "name": "Magick Rites Re-Release",
         "year": "2026",
         "genres": []
+      },
+      {
+        "name": "Just This Once",
+        "year": "2026",
+        "genres": [
+          "Stoner Metal",
+          "Doom Metal"
+        ]
       }
     ],
     "tags": [
-      "Stoner Metal"
+      "Stoner Metal",
+      "Doom Metal"
     ]
   },
   {
@@ -1652,6 +1661,24 @@
     ],
     "tags": [
       "Gothic Metal"
+    ]
+  },
+  {
+    "normalizedName": "grimjaw",
+    "displayName": "Grimjaw",
+    "albums": [
+      {
+        "name": "Flame, Cleanse Me",
+        "year": "2026",
+        "genres": [
+          "Post-Black Metal",
+          "Doom Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Post-Black Metal",
+      "Doom Metal"
     ]
   },
   {

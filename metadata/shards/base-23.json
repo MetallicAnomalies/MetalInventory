@@ -1681,6 +1681,22 @@
     "tags": []
   },
   {
+    "normalizedName": "hesed",
+    "displayName": "Hesed",
+    "albums": [
+      {
+        "name": "The Covenant of Blood",
+        "year": "2026",
+        "genres": [
+          "Atmospheric Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Atmospheric Black Metal"
+    ]
+  },
+  {
     "normalizedName": "immortalizer",
     "displayName": "Immortalizer",
     "albums": [
@@ -3753,6 +3769,24 @@
     "tags": [
       "Funeral Doom Metal",
       "Folk Metal"
+    ]
+  },
+  {
+    "normalizedName": "vulgusdeprivated",
+    "displayName": "Vulgus Deprivated",
+    "albums": [
+      {
+        "name": "Казематъ",
+        "year": "2026",
+        "genres": [
+          "Atmospheric Metal",
+          "Depressive Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Atmospheric Metal",
+      "Depressive Black Metal"
     ]
   },
   {

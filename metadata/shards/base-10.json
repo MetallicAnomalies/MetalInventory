@@ -1181,6 +1181,26 @@
     ]
   },
   {
+    "normalizedName": "dermestid",
+    "displayName": "Dermestid",
+    "albums": [
+      {
+        "name": "The Land of Purgatory",
+        "year": "2026",
+        "genres": [
+          "Slam Metal",
+          "Brutal Death Metal",
+          "Hardcore"
+        ]
+      }
+    ],
+    "tags": [
+      "Slam Metal",
+      "Brutal Death Metal",
+      "Hardcore"
+    ]
+  },
+  {
     "normalizedName": "desensitised",
     "displayName": "Desensitised",
     "albums": [
@@ -1807,6 +1827,24 @@
     "tags": [
       "Metalcore",
       "Melodic Death Metal"
+    ]
+  },
+  {
+    "normalizedName": "ghxst3r",
+    "displayName": "Ghxst3r",
+    "albums": [
+      {
+        "name": "Protagonisth",
+        "year": "2026",
+        "genres": [
+          "Post-Black Metal",
+          "Shoegaze, Hip-Hop"
+        ]
+      }
+    ],
+    "tags": [
+      "Post-Black Metal",
+      "Shoegaze, Hip-Hop"
     ]
   },
   {
@@ -4939,6 +4977,22 @@
     ]
   },
   {
+    "normalizedName": "vinterweizen",
+    "displayName": "Vinterweizen",
+    "albums": [
+      {
+        "name": "Seemannsgarn aus Porto Ventorum",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "viperqueen",
     "displayName": "Viper Queen",
     "albums": [
@@ -5155,6 +5209,22 @@
     ],
     "tags": [
       "Blackened Doom Metal"
+    ]
+  },
+  {
+    "normalizedName": "xylia",
+    "displayName": "Xylia",
+    "albums": [
+      {
+        "name": "The Black Flame",
+        "year": "2026",
+        "genres": [
+          "Depressive Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Depressive Black Metal"
     ]
   },
   {

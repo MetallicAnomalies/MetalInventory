@@ -4383,6 +4383,22 @@
     ]
   },
   {
+    "normalizedName": "stermination",
+    "displayName": "Stermination",
+    "albums": [
+      {
+        "name": "Ancient Hatred",
+        "year": "2026",
+        "genres": [
+          "Raw Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Raw Black Metal"
+    ]
+  },
+  {
     "normalizedName": "stillborn",
     "displayName": "Stillborn",
     "albums": [
@@ -5384,5 +5400,23 @@
       }
     ],
     "tags": []
+  },
+  {
+    "normalizedName": "погань",
+    "displayName": "Погань",
+    "albums": [
+      {
+        "name": "Чорна магія",
+        "year": "2026",
+        "genres": [
+          "Raw Black Metal",
+          "Dungeon Synth"
+        ]
+      }
+    ],
+    "tags": [
+      "Raw Black Metal",
+      "Dungeon Synth"
+    ]
   }
 ]

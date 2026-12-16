@@ -1427,6 +1427,22 @@
     ]
   },
   {
+    "normalizedName": "evropioid",
+    "displayName": "Evropioid",
+    "albums": [
+      {
+        "name": "Oren",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "excineratus",
     "displayName": "Ex Cineratus",
     "albums": [
@@ -4311,6 +4327,24 @@
     ],
     "tags": [
       "Death Metal"
+    ]
+  },
+  {
+    "normalizedName": "todeslicht",
+    "displayName": "Todeslicht",
+    "albums": [
+      {
+        "name": "In Darkness.. and Sorrow",
+        "year": "2026",
+        "genres": [
+          "Atmospheric Black Metal",
+          "Ambient"
+        ]
+      }
+    ],
+    "tags": [
+      "Atmospheric Black Metal",
+      "Ambient"
     ]
   },
   {

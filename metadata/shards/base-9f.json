@@ -969,6 +969,24 @@
     ]
   },
   {
+    "normalizedName": "bleakexistence",
+    "displayName": "Bleak Existence",
+    "albums": [
+      {
+        "name": "Null",
+        "year": "2026",
+        "genres": [
+          "Doom",
+          "Sludge Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Doom",
+      "Sludge Metal"
+    ]
+  },
+  {
     "normalizedName": "blight",
     "displayName": "Blight",
     "albums": [
@@ -3998,6 +4016,26 @@
     "tags": [
       "Darkwave",
       "Atmospheric Black Metal"
+    ]
+  },
+  {
+    "normalizedName": "nuclearprey",
+    "displayName": "Nuclear Prey",
+    "albums": [
+      {
+        "name": "1949",
+        "year": "2026",
+        "genres": [
+          "Slam Metal",
+          "Brutal Death Metal",
+          "Deathcore"
+        ]
+      }
+    ],
+    "tags": [
+      "Slam Metal",
+      "Brutal Death Metal",
+      "Deathcore"
     ]
   },
   {

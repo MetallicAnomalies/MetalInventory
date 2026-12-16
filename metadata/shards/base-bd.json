@@ -375,11 +375,20 @@
           "Stoner Doom Metal",
           "Doom Metal"
         ]
+      },
+      {
+        "name": "Lovesick",
+        "year": "2026",
+        "genres": [
+          "Stoner Metal",
+          "Doom Metal"
+        ]
       }
     ],
     "tags": [
       "Stoner Doom Metal",
-      "Doom Metal"
+      "Doom Metal",
+      "Stoner Metal"
     ]
   },
   {

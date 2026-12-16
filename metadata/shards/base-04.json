@@ -3048,6 +3048,24 @@
     ]
   },
   {
+    "normalizedName": "obsidianchamber",
+    "displayName": "Obsidian Chamber",
+    "albums": [
+      {
+        "name": "Semmelweis",
+        "year": "2026",
+        "genres": [
+          "Symphonic Black Metal",
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Symphonic Black Metal",
+      "Death Metal"
+    ]
+  },
+  {
     "normalizedName": "odedmenashe",
     "displayName": "Oded Menashe",
     "origin": "US",
@@ -3176,6 +3194,40 @@
     ],
     "tags": [
       "Melodic Death Metal"
+    ]
+  },
+  {
+    "normalizedName": "outofcontrol",
+    "displayName": "Out of Control",
+    "albums": [
+      {
+        "name": "We Are...Out of Control",
+        "year": "2026",
+        "genres": [
+          "Speed Metal",
+          "Thrash Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Speed Metal",
+      "Thrash Metal"
+    ]
+  },
+  {
+    "normalizedName": "ovra",
+    "displayName": "Ovra",
+    "albums": [
+      {
+        "name": "Ovra",
+        "year": "2026",
+        "genres": [
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Death Metal"
     ]
   },
   {
@@ -4789,6 +4841,22 @@
       {
         "name": "El rugir de la batalla",
         "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
+    "normalizedName": "toorvond",
+    "displayName": "Toorvond",
+    "albums": [
+      {
+        "name": "Horizon",
+        "year": "2027",
         "genres": [
           "Black Metal"
         ]

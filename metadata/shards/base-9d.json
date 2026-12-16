@@ -3960,6 +3960,13 @@
           "Djent",
           "Progressive Metal"
         ]
+      },
+      {
+        "name": "Far from Home",
+        "year": "2026",
+        "genres": [
+          "Progressive Metal"
+        ]
       }
     ],
     "tags": [
@@ -4512,5 +4519,25 @@
       }
     ],
     "tags": []
+  },
+  {
+    "normalizedName": "筮人",
+    "displayName": "筮人",
+    "albums": [
+      {
+        "name": "Silent Litany of the Shrouded",
+        "year": "2026",
+        "genres": [
+          "Raw Post-Black Metal, Harsh Noise",
+          "Power Electronics Ambient",
+          "Dark Ambient"
+        ]
+      }
+    ],
+    "tags": [
+      "Raw Post-Black Metal, Harsh Noise",
+      "Power Electronics Ambient",
+      "Dark Ambient"
+    ]
   }
 ]

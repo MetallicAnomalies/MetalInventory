@@ -2947,12 +2947,24 @@
           "Death Metal",
           "Symphonic Metal"
         ]
+      },
+      {
+        "name": "Axial Precession",
+        "year": "2026",
+        "genres": [
+          "Drone Doom Metal",
+          "Doom",
+          "Post-Metal"
+        ]
       }
     ],
     "tags": [
       "Black Metal",
       "Death Metal",
-      "Symphonic Metal"
+      "Symphonic Metal",
+      "Drone Doom Metal",
+      "Doom",
+      "Post-Metal"
     ]
   },
   {
@@ -4451,11 +4463,19 @@
           "Raw Black Metal",
           "Noise"
         ]
+      },
+      {
+        "name": "Winters Land",
+        "year": "2026",
+        "genres": [
+          "Raw Black Metal, Noise"
+        ]
       }
     ],
     "tags": [
       "Raw Black Metal",
-      "Noise"
+      "Noise",
+      "Raw Black Metal, Noise"
     ]
   },
   {

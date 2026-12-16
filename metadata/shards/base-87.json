@@ -1393,6 +1393,24 @@
     ]
   },
   {
+    "normalizedName": "demonsgrave",
+    "displayName": "Demon's Grave",
+    "albums": [
+      {
+        "name": "The Weight of Nothing",
+        "year": "2026",
+        "genres": [
+          "Metalcore",
+          "Melodic Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Metalcore",
+      "Melodic Death Metal"
+    ]
+  },
+  {
     "normalizedName": "devilshour",
     "displayName": "Devil's Hour",
     "albums": [
@@ -1822,6 +1840,22 @@
     ],
     "tags": [
       "Black Metal"
+    ]
+  },
+  {
+    "normalizedName": "fungalmass",
+    "displayName": "Fungal Mass",
+    "albums": [
+      {
+        "name": "Weight of the Universe",
+        "year": "2026",
+        "genres": [
+          "Thrash Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Thrash Metal"
     ]
   },
   {

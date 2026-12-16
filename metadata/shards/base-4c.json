@@ -1524,10 +1524,16 @@
       {
         "name": "A Vile Disfigurement",
         "year": "2026",
-        "genres": []
+        "genres": [
+          "Technical Black Metal",
+          "Death Metal"
+        ]
       }
     ],
-    "tags": []
+    "tags": [
+      "Technical Black Metal",
+      "Death Metal"
+    ]
   },
   {
     "normalizedName": "dormanth",
@@ -2325,6 +2331,24 @@
     "tags": [
       "Progressive Death Metal",
       "Metalcore"
+    ]
+  },
+  {
+    "normalizedName": "imaginature",
+    "displayName": "Imaginature",
+    "albums": [
+      {
+        "name": "Keys to the Mystery",
+        "year": "2026",
+        "genres": [
+          "Power Metal",
+          "Symphonic Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Power Metal",
+      "Symphonic Metal"
     ]
   },
   {

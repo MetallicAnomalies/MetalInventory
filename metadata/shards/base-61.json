@@ -29,10 +29,14 @@
       {
         "name": "The System Won't Save You From the System",
         "year": "2026",
-        "genres": []
+        "genres": [
+          "Death Metal"
+        ]
       }
     ],
-    "tags": []
+    "tags": [
+      "Death Metal"
+    ]
   },
   {
     "normalizedName": "analdissectedangel",
@@ -1570,6 +1574,13 @@
       },
       {
         "name": "And Those Who Remain Forgotten",
+        "year": "2026",
+        "genres": [
+          "Doom Metal, Various"
+        ]
+      },
+      {
+        "name": "For We Remain Forgotten",
         "year": "2026",
         "genres": [
           "Doom Metal, Various"

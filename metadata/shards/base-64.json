@@ -2146,6 +2146,22 @@
     ]
   },
   {
+    "normalizedName": "einkalterwindstoss",
+    "displayName": "Ein kalter Windstoß",
+    "albums": [
+      {
+        "name": "Othala",
+        "year": "2026",
+        "genres": [
+          "Depressive Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Depressive Black Metal"
+    ]
+  },
+  {
     "normalizedName": "empress",
     "displayName": "Empress",
     "albums": [
@@ -2293,6 +2309,35 @@
     ],
     "tags": [
       "Progressive Metal"
+    ]
+  },
+  {
+    "normalizedName": "executivedisorder",
+    "displayName": "Executive Disorder",
+    "albums": [
+      {
+        "name": "Thrashark... the Destroyer",
+        "year": "2026",
+        "genres": [
+          "Crossover Metal",
+          "Thrash Metal",
+          "Hardcore Punk"
+        ]
+      },
+      {
+        "name": "Mass Extinction",
+        "year": "2026",
+        "genres": [
+          "Crossover Metal",
+          "Thrash Metal",
+          "Hardcore Punk"
+        ]
+      }
+    ],
+    "tags": [
+      "Crossover Metal",
+      "Thrash Metal",
+      "Hardcore Punk"
     ]
   },
   {
@@ -3250,6 +3295,22 @@
     ]
   },
   {
+    "normalizedName": "mortal",
+    "displayName": "Mortal",
+    "albums": [
+      {
+        "name": "One With the Abyss Above",
+        "year": "2026",
+        "genres": [
+          "Atmospheric Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Atmospheric Black Metal"
+    ]
+  },
+  {
     "normalizedName": "motorikroadtrip",
     "displayName": "Motorik Road Trip",
     "albums": [
@@ -3515,10 +3576,20 @@
         "genres": [
           "Depressive Black Metal"
         ]
+      },
+      {
+        "name": "For All Untimely Passings",
+        "year": "2027",
+        "genres": [
+          "Atmospheric Metal",
+          "Post-Black Metal"
+        ]
       }
     ],
     "tags": [
-      "Depressive Black Metal"
+      "Depressive Black Metal",
+      "Atmospheric Metal",
+      "Post-Black Metal"
     ]
   },
   {

@@ -4459,6 +4459,22 @@
     ]
   },
   {
+    "normalizedName": "unfurlingserpent",
+    "displayName": "Unfurling Serpent",
+    "albums": [
+      {
+        "name": "Remains to Be Seen",
+        "year": "2026",
+        "genres": [
+          "Melodic Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Melodic Death Metal"
+    ]
+  },
+  {
     "normalizedName": "vallendusk",
     "displayName": "Vallendusk",
     "albums": [
@@ -4493,6 +4509,13 @@
       {
         "name": "Heralds Of Strife",
         "year": "2021",
+        "genres": [
+          "Atmospheric Black Metal"
+        ]
+      },
+      {
+        "name": "The Silent Pursuit",
+        "year": "2026",
         "genres": [
           "Atmospheric Black Metal"
         ]

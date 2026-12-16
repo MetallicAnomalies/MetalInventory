@@ -2027,6 +2027,22 @@
     ]
   },
   {
+    "normalizedName": "geistwahn",
+    "displayName": "Geistwahn",
+    "albums": [
+      {
+        "name": "At War Against Your World",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "gnosisofthewitch",
     "displayName": "Gnosis Of The Witch",
     "albums": [
@@ -3644,12 +3660,29 @@
           "Thrash Speed Metal",
           "Speed Metal"
         ]
+      },
+      {
+        "name": "We all Fall Down",
+        "year": "2027",
+        "genres": [
+          "Power Metal",
+          "Speed Metal"
+        ]
+      },
+      {
+        "name": "Feed the Beast",
+        "year": "2026",
+        "genres": [
+          "Power Metal",
+          "Speed Metal"
+        ]
       }
     ],
     "tags": [
       "Black Metal",
       "Thrash Speed Metal",
-      "Speed Metal"
+      "Speed Metal",
+      "Power Metal"
     ]
   },
   {
@@ -5264,6 +5297,22 @@
       "House",
       "Electronic",
       "Trance"
+    ]
+  },
+  {
+    "normalizedName": "treazon",
+    "displayName": "Treazon",
+    "albums": [
+      {
+        "name": "Jealousy",
+        "year": "2026",
+        "genres": [
+          "Heavy Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Heavy Metal"
     ]
   },
   {

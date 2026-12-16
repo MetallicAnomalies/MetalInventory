@@ -140,6 +140,24 @@
     ]
   },
   {
+    "normalizedName": "anueridu",
+    "displayName": "Anu Eridu",
+    "albums": [
+      {
+        "name": "Unknown Soul",
+        "year": "2026",
+        "genres": [
+          "Melodic Black Metal",
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Melodic Black Metal",
+      "Death Metal"
+    ]
+  },
+  {
     "normalizedName": "arrealhue",
     "displayName": "Arrealhue",
     "albums": [
@@ -2195,6 +2213,11 @@
     "albums": [
       {
         "name": "Rhodes Scholar",
+        "year": "2026",
+        "genres": []
+      },
+      {
+        "name": "FatFat Assed Freak",
         "year": "2026",
         "genres": []
       }

@@ -1980,6 +1980,22 @@
     ]
   },
   {
+    "normalizedName": "ferentestenebris",
+    "displayName": "Ferentes Tenebris",
+    "albums": [
+      {
+        "name": "Absence of Light... Travel to Nowhere",
+        "year": "2026",
+        "genres": [
+          "Progressive Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Progressive Black Metal"
+    ]
+  },
+  {
     "normalizedName": "frankklepacki",
     "displayName": "Frank Klepacki",
     "origin": "US",
@@ -2265,6 +2281,24 @@
     ],
     "tags": [
       "Black Metal"
+    ]
+  },
+  {
+    "normalizedName": "gutblade",
+    "displayName": "Gutblade",
+    "albums": [
+      {
+        "name": "The World Is a Slayground",
+        "year": "2026",
+        "genres": [
+          "Death Metal",
+          "Thrash Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Death Metal",
+      "Thrash Metal"
     ]
   },
   {
@@ -4561,6 +4595,24 @@
     ],
     "tags": [
       "Thrash Metal",
+      "Death Metal"
+    ]
+  },
+  {
+    "normalizedName": "todesfuge",
+    "displayName": "Todesfuge",
+    "albums": [
+      {
+        "name": "Live Demo 2026",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal",
       "Death Metal"
     ]
   },

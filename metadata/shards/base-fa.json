@@ -933,6 +933,22 @@
     ]
   },
   {
+    "normalizedName": "clementis",
+    "displayName": "Clementis",
+    "albums": [
+      {
+        "name": "Institoris",
+        "year": "2026",
+        "genres": [
+          "Raw Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Raw Black Metal"
+    ]
+  },
+  {
     "normalizedName": "conflict",
     "displayName": "Conflict",
     "albums": [
@@ -4393,6 +4409,24 @@
     "tags": [
       "Black Thrash Metal",
       "Thrash Metal"
+    ]
+  },
+  {
+    "normalizedName": "sulphuratus",
+    "displayName": "Sulphuratus",
+    "albums": [
+      {
+        "name": "Futuro Ancestral",
+        "year": "2026",
+        "genres": [
+          "Symphonic Gothic Metal",
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Symphonic Gothic Metal",
+      "Death Metal"
     ]
   },
   {

@@ -819,6 +819,24 @@
     ]
   },
   {
+    "normalizedName": "burninghammer",
+    "displayName": "Burning Hammer",
+    "albums": [
+      {
+        "name": "Burning Hammer",
+        "year": "2027",
+        "genres": [
+          "Death Metal",
+          "Thrash Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Death Metal",
+      "Thrash Metal"
+    ]
+  },
+  {
     "normalizedName": "chroma",
     "displayName": "Chroma",
     "albums": [
@@ -826,9 +844,18 @@
         "name": "25 Forever",
         "year": "2026",
         "genres": []
+      },
+      {
+        "name": "Echoes in Eternity",
+        "year": "2026",
+        "genres": [
+          "Progressive Metal"
+        ]
       }
     ],
-    "tags": []
+    "tags": [
+      "Progressive Metal"
+    ]
   },
   {
     "normalizedName": "chthonian",

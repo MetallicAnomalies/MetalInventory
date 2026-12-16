@@ -1335,6 +1335,22 @@
     ]
   },
   {
+    "normalizedName": "fatainferna",
+    "displayName": "Fata Inferna",
+    "albums": [
+      {
+        "name": "Viacrux",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "fenrisusa",
     "displayName": "Fenris (Usa)",
     "albums": [
@@ -4774,9 +4790,18 @@
         "name": "Love Is A Battlefield",
         "year": "2023",
         "genres": []
+      },
+      {
+        "name": "Souvenirs éteints",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
       }
     ],
-    "tags": []
+    "tags": [
+      "Black Metal"
+    ]
   },
   {
     "normalizedName": "vreditel",

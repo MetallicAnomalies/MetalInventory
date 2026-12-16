@@ -3182,6 +3182,22 @@
     ]
   },
   {
+    "normalizedName": "jacoblizotte",
+    "displayName": "Jacob Lizotte",
+    "albums": [
+      {
+        "name": "Unplug",
+        "year": "2026",
+        "genres": [
+          "Metalcore, Heavy Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Metalcore, Heavy Metal"
+    ]
+  },
+  {
     "normalizedName": "jamesbrown",
     "displayName": "James Brown",
     "origin": "US",
@@ -4946,6 +4962,26 @@
       }
     ],
     "tags": []
+  },
+  {
+    "normalizedName": "ubergeist",
+    "displayName": "Übergeist",
+    "albums": [
+      {
+        "name": "Bleak Kingdom of Satan",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Death Metal",
+          "Noise"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal",
+      "Death Metal",
+      "Noise"
+    ]
   },
   {
     "normalizedName": "ubiquity",

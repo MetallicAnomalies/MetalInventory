@@ -2213,6 +2213,14 @@
           "Atmospheric Black Metal",
           "Ambient"
         ]
+      },
+      {
+        "name": "Reminiscing in the Snowfall",
+        "year": "2026",
+        "genres": [
+          "Atmospheric Black Metal",
+          "Ambient"
+        ]
       }
     ],
     "tags": [
@@ -2681,10 +2689,18 @@
         "genres": [
           "Heavy Metal"
         ]
+      },
+      {
+        "name": "Demon Filth",
+        "year": "2026",
+        "genres": [
+          "Raw Black Metal"
+        ]
       }
     ],
     "tags": [
-      "Heavy Metal"
+      "Heavy Metal",
+      "Raw Black Metal"
     ]
   },
   {
@@ -5838,6 +5854,13 @@
       {
         "name": "Merciless by Nature",
         "year": "2026",
+        "genres": [
+          "Technical Deathcore"
+        ]
+      },
+      {
+        "name": "Hunting Season",
+        "year": "2027",
         "genres": [
           "Technical Deathcore"
         ]

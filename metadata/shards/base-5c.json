@@ -485,6 +485,24 @@
     ]
   },
   {
+    "normalizedName": "bordersdown",
+    "displayName": "Borders Down",
+    "albums": [
+      {
+        "name": "Futureless Is Written",
+        "year": "2026",
+        "genres": [
+          "Thrash Metal",
+          "Sludge Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Thrash Metal",
+      "Sludge Metal"
+    ]
+  },
+  {
     "normalizedName": "buddyguy",
     "displayName": "Buddy Guy",
     "origin": "US",
@@ -4213,6 +4231,22 @@
     ],
     "tags": [
       "Electro-Industrial"
+    ]
+  },
+  {
+    "normalizedName": "волчиикрюк",
+    "displayName": "Волчий Крюк",
+    "albums": [
+      {
+        "name": "Солнцеворот",
+        "year": "2026",
+        "genres": [
+          "Raw Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Raw Black Metal"
     ]
   },
   {

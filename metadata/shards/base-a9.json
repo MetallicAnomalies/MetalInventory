@@ -1631,6 +1631,14 @@
           "Viking Folk Metal",
           "Power Metal"
         ]
+      },
+      {
+        "name": "Back To North",
+        "year": "2027",
+        "genres": [
+          "Epic Power Metal",
+          "Heavy Metal"
+        ]
       }
     ],
     "tags": [
@@ -1639,7 +1647,8 @@
       "Viking Folk Metal",
       "Power Metal",
       "Heavy Metal",
-      "Viking Metal"
+      "Viking Metal",
+      "Epic Power Metal"
     ]
   },
   {
@@ -2343,6 +2352,22 @@
     ],
     "tags": [
       "Death Metal"
+    ]
+  },
+  {
+    "normalizedName": "fehmarn",
+    "displayName": "Fehmarn",
+    "albums": [
+      {
+        "name": "Der Kampf für Die Freiheit/The Fight for Freedom (Hymns for the War of Resistance)",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
     ]
   },
   {
@@ -4383,6 +4408,22 @@
     ]
   },
   {
+    "normalizedName": "nebelreissen",
+    "displayName": "Nebelreißen",
+    "albums": [
+      {
+        "name": "Gewaltmarsch",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "necrodios",
     "displayName": "Necrodios",
     "albums": [
@@ -5752,7 +5793,9 @@
       {
         "name": "Totätänzer",
         "year": "2026",
-        "genres": []
+        "genres": [
+          "Black Metal"
+        ]
       }
     ],
     "tags": [

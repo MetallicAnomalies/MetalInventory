@@ -2249,6 +2249,22 @@
     ]
   },
   {
+    "normalizedName": "intransigent",
+    "displayName": "Intransigent",
+    "albums": [
+      {
+        "name": "Demo 2026",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "ithaca",
     "displayName": "Ithaca",
     "origin": "GB",
@@ -2350,6 +2366,24 @@
     ],
     "tags": [
       "Brutal Death Metal"
+    ]
+  },
+  {
+    "normalizedName": "loom",
+    "displayName": "Loom",
+    "albums": [
+      {
+        "name": "Demo 2026",
+        "year": "2026",
+        "genres": [
+          "Doom",
+          "Sludge Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Doom",
+      "Sludge Metal"
     ]
   },
   {

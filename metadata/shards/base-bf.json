@@ -821,14 +821,18 @@
       {
         "name": "Above, Below & Through",
         "year": "2027",
-        "genres": []
+        "genres": [
+          "Gothic Metal",
+          "Black Metal"
+        ]
       }
     ],
     "tags": [
       "Black Metal",
       "Heavy Metal",
       "Gothic Rock",
-      "Death Metal"
+      "Death Metal",
+      "Gothic Metal"
     ]
   },
   {
@@ -1640,6 +1644,14 @@
     "albums": [
       {
         "name": "Fear and Contentment",
+        "year": "2026",
+        "genres": [
+          "Various, Shred Metal",
+          "Technical Melodic Death Metal"
+        ]
+      },
+      {
+        "name": "Consequence of Personality",
         "year": "2026",
         "genres": [
           "Various, Shred Metal",

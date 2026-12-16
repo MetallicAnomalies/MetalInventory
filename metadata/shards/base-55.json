@@ -416,6 +416,22 @@
     ]
   },
   {
+    "normalizedName": "assur",
+    "displayName": "Aš-šur",
+    "albums": [
+      {
+        "name": "Rites of Retaliation",
+        "year": "2026",
+        "genres": [
+          "Technical Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Technical Death Metal"
+    ]
+  },
+  {
     "normalizedName": "beastpetrify",
     "displayName": "Beast Petrify",
     "albums": [
@@ -4544,11 +4560,22 @@
           "Neoclassical Heavy Metal",
           "Shred"
         ]
+      },
+      {
+        "name": "Presencing the Void",
+        "year": "2026",
+        "genres": [
+          "Technical Progressive Metal",
+          "Neoclassical Metal",
+          "Shred"
+        ]
       }
     ],
     "tags": [
       "Neoclassical Heavy Metal",
-      "Shred"
+      "Shred",
+      "Technical Progressive Metal",
+      "Neoclassical Metal"
     ]
   },
   {

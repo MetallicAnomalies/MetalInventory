@@ -507,10 +507,21 @@
         "genres": [
           "Black Metal"
         ]
+      },
+      {
+        "name": "Ross Bay Compendium 1984-2001",
+        "year": "2027",
+        "genres": [
+          "Black Metal",
+          "Death Metal",
+          "War Metal"
+        ]
       }
     ],
     "tags": [
-      "Black Metal"
+      "Black Metal",
+      "Death Metal",
+      "War Metal"
     ]
   },
   {
@@ -973,10 +984,19 @@
         "genres": [
           "Heavy Metal"
         ]
+      },
+      {
+        "name": "Live in Germany 〜 Keep It True 2026 Live 〜 25th April 2026 Lauda Konigshofen, Germany",
+        "year": "2026",
+        "genres": [
+          "Heavy Metal",
+          "Hard Rock"
+        ]
       }
     ],
     "tags": [
-      "Heavy Metal"
+      "Heavy Metal",
+      "Hard Rock"
     ]
   },
   {
@@ -4203,6 +4223,22 @@
     ],
     "tags": [
       "Heavy Metal"
+    ]
+  },
+  {
+    "normalizedName": "swordofthorns",
+    "displayName": "Sword of Thorns",
+    "albums": [
+      {
+        "name": "Wichry...",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
     ]
   },
   {

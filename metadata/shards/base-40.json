@@ -2684,6 +2684,22 @@
     ]
   },
   {
+    "normalizedName": "krahe",
+    "displayName": "Krähe",
+    "albums": [
+      {
+        "name": "Cypress Forest",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "ladymaggot",
     "displayName": "Lady Maggot",
     "albums": [
@@ -4642,6 +4658,13 @@
       },
       {
         "name": "1488",
+        "year": "2026",
+        "genres": [
+          "Raw Black Metal"
+        ]
+      },
+      {
+        "name": "War Metal Oi!",
         "year": "2026",
         "genres": [
           "Raw Black Metal"

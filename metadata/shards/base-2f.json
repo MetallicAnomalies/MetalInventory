@@ -368,6 +368,28 @@
     "tags": []
   },
   {
+    "normalizedName": "avoidnamedlifebloodflowing",
+    "displayName": "A Void Named Life/Blood Flowing",
+    "albums": [
+      {
+        "name": "Death Exiles the Gloomy Tomorrow",
+        "year": "2026",
+        "genres": [
+          "Melodic Death Metal",
+          "Doom Metal",
+          "Atmospheric Metal",
+          "Depressive Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Melodic Death Metal",
+      "Doom Metal",
+      "Atmospheric Metal",
+      "Depressive Black Metal"
+    ]
+  },
+  {
     "normalizedName": "beneath",
     "displayName": "Beneath",
     "origin": "GB",
@@ -928,6 +950,26 @@
     "tags": [
       "Thrash Metal",
       "Melodic Death Metal"
+    ]
+  },
+  {
+    "normalizedName": "danielamoreiraproject",
+    "displayName": "Daniela Moreira Project",
+    "albums": [
+      {
+        "name": "Only You",
+        "year": "2026",
+        "genres": [
+          "Power Metal",
+          "Symphonic Metal",
+          "Rock"
+        ]
+      }
+    ],
+    "tags": [
+      "Power Metal",
+      "Symphonic Metal",
+      "Rock"
     ]
   },
   {

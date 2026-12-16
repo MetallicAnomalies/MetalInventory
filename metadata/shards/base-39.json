@@ -1969,6 +1969,24 @@
     ]
   },
   {
+    "normalizedName": "greenpoison",
+    "displayName": "Green Poison",
+    "albums": [
+      {
+        "name": "Green Poison",
+        "year": "2026",
+        "genres": [
+          "Stoner Metal",
+          "Rock"
+        ]
+      }
+    ],
+    "tags": [
+      "Stoner Metal",
+      "Rock"
+    ]
+  },
+  {
     "normalizedName": "grimdor",
     "displayName": "Grimdor",
     "albums": [
@@ -2123,6 +2141,14 @@
       {
         "name": "Dissolved in Acid",
         "year": "2026",
+        "genres": [
+          "Progressive Death Metal",
+          "Thrash Metal"
+        ]
+      },
+      {
+        "name": "The Vicious Cycle",
+        "year": "2027",
         "genres": [
           "Progressive Death Metal",
           "Thrash Metal"
@@ -3264,6 +3290,24 @@
     ],
     "tags": [
       "Heavy Metal"
+    ]
+  },
+  {
+    "normalizedName": "maara",
+    "displayName": "Maāra",
+    "albums": [
+      {
+        "name": "Post Human Glory",
+        "year": "2026",
+        "genres": [
+          "Doom",
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Doom",
+      "Black Metal"
     ]
   },
   {

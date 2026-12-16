@@ -1563,6 +1563,22 @@
     ]
   },
   {
+    "normalizedName": "desolatesphere",
+    "displayName": "Desolate Sphere",
+    "albums": [
+      {
+        "name": "The Outer Ones",
+        "year": "2026",
+        "genres": [
+          "Melodic Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Melodic Death Metal"
+    ]
+  },
+  {
     "normalizedName": "devo",
     "displayName": "Devo",
     "origin": "US",
@@ -2041,6 +2057,14 @@
       {
         "name": "Firewatching",
         "year": "2027",
+        "genres": [
+          "Progressive Death Metal",
+          "Post-Punk"
+        ]
+      },
+      {
+        "name": "Larval Crown",
+        "year": "2026",
         "genres": [
           "Progressive Death Metal",
           "Post-Punk"

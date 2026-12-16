@@ -58,11 +58,22 @@
           "Atmospheric Black Metal",
           "Death Metal"
         ]
+      },
+      {
+        "name": "Prasvit",
+        "year": "2027",
+        "genres": [
+          "Atmospheric Post-Black Metal",
+          "Death Metal",
+          "Sludge Metal"
+        ]
       }
     ],
     "tags": [
       "Atmospheric Black Metal",
-      "Death Metal"
+      "Death Metal",
+      "Atmospheric Post-Black Metal",
+      "Sludge Metal"
     ]
   },
   {
@@ -2502,6 +2513,22 @@
     ]
   },
   {
+    "normalizedName": "mookhon",
+    "displayName": "Mookhon",
+    "albums": [
+      {
+        "name": "Nightmare",
+        "year": "2026",
+        "genres": [
+          "Power Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Power Metal"
+    ]
+  },
+  {
     "normalizedName": "mordab",
     "displayName": "Mordab",
     "albums": [
@@ -3074,6 +3101,24 @@
     ],
     "tags": [
       "Atmospheric Black Metal"
+    ]
+  },
+  {
+    "normalizedName": "repugnance",
+    "displayName": "Repugnance",
+    "albums": [
+      {
+        "name": "Death or Misery",
+        "year": "2027",
+        "genres": [
+          "Death Metal",
+          "Grindcore"
+        ]
+      }
+    ],
+    "tags": [
+      "Death Metal",
+      "Grindcore"
     ]
   },
   {

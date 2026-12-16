@@ -30,6 +30,22 @@
     ]
   },
   {
+    "normalizedName": "acharniae",
+    "displayName": "Acharniae",
+    "albums": [
+      {
+        "name": "The Auspicious Era of Humanity",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "acres",
     "displayName": "Acres",
     "origin": "GB",
@@ -1912,11 +1928,20 @@
           "Death Doom Metal",
           "Doom Metal"
         ]
+      },
+      {
+        "name": "Greatest Riffs",
+        "year": "2026",
+        "genres": [
+          "Death Metal",
+          "Doom Metal"
+        ]
       }
     ],
     "tags": [
       "Death Doom Metal",
-      "Doom Metal"
+      "Doom Metal",
+      "Death Metal"
     ]
   },
   {
@@ -3524,6 +3549,24 @@
     ]
   },
   {
+    "normalizedName": "quinthate",
+    "displayName": "Quinthate",
+    "albums": [
+      {
+        "name": "Нет времени чтобы уснуть",
+        "year": "2026",
+        "genres": [
+          "Atmospheric Black Metal",
+          "Ambient"
+        ]
+      }
+    ],
+    "tags": [
+      "Atmospheric Black Metal",
+      "Ambient"
+    ]
+  },
+  {
     "normalizedName": "ramos",
     "displayName": "Ramos",
     "origin": "GB",
@@ -3693,6 +3736,22 @@
     "tags": [
       "Sludge Metal",
       "Stoner Metal"
+    ]
+  },
+  {
+    "normalizedName": "sarkh",
+    "displayName": "Sarkh",
+    "albums": [
+      {
+        "name": "As the Moon Falls Beside Her",
+        "year": "2026",
+        "genres": [
+          "Depressive Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Depressive Black Metal"
     ]
   },
   {

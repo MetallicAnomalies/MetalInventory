@@ -2772,6 +2772,15 @@
           "Goregrind Grindcore",
           "Grindcore"
         ]
+      },
+      {
+        "name": "Emberiség Szennyei",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Goregrind Grindcore",
+          "Grindcore"
+        ]
       }
     ],
     "tags": [
@@ -3786,6 +3795,26 @@
     ],
     "tags": [
       "Hard Rock"
+    ]
+  },
+  {
+    "normalizedName": "pontedeldiavolohexbane",
+    "displayName": "Ponte del Diavolo/Hexbane",
+    "albums": [
+      {
+        "name": "The Return of Darkness and Evil / Lucifer Over London",
+        "year": "2027",
+        "genres": [
+          "Doom",
+          "Black Metal",
+          "Gothic Rock"
+        ]
+      }
+    ],
+    "tags": [
+      "Doom",
+      "Black Metal",
+      "Gothic Rock"
     ]
   },
   {

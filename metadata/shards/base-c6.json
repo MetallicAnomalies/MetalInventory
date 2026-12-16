@@ -3748,10 +3748,20 @@
         "genres": [
           "Symphonic Power Metal"
         ]
+      },
+      {
+        "name": "Melancholia",
+        "year": "2027",
+        "genres": [
+          "Symphonic Metal",
+          "Progressive Power Metal"
+        ]
       }
     ],
     "tags": [
-      "Symphonic Power Metal"
+      "Symphonic Power Metal",
+      "Symphonic Metal",
+      "Progressive Power Metal"
     ]
   },
   {

@@ -3556,10 +3556,22 @@
         "genres": [
           "Industrial Metal"
         ]
+      },
+      {
+        "name": "Replaced",
+        "year": "2026",
+        "genres": [
+          "Industrial",
+          "Melodic Death Metal",
+          "Electronic"
+        ]
       }
     ],
     "tags": [
-      "Industrial Metal"
+      "Industrial Metal",
+      "Industrial",
+      "Melodic Death Metal",
+      "Electronic"
     ]
   },
   {
@@ -4585,11 +4597,22 @@
         "genres": [
           "Progressive Metal"
         ]
+      },
+      {
+        "name": "Live at the Bergy Bandroom",
+        "year": "2026",
+        "genres": [
+          "Progressive Thrash Metal",
+          "Progressive Metal",
+          "Rock"
+        ]
       }
     ],
     "tags": [
       "Progressive Metal",
-      "Heavy Metal"
+      "Heavy Metal",
+      "Progressive Thrash Metal",
+      "Rock"
     ]
   },
   {
@@ -4806,6 +4829,13 @@
       {
         "name": "Hammer of Justice",
         "year": "2026",
+        "genres": [
+          "Thrash Metal"
+        ]
+      },
+      {
+        "name": "Nemesis",
+        "year": "2027",
         "genres": [
           "Thrash Metal"
         ]
