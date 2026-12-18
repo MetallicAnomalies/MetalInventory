@@ -3226,6 +3226,22 @@
     ]
   },
   {
+    "normalizedName": "moselig",
+    "displayName": "Moselig",
+    "albums": [
+      {
+        "name": "Død i dynd",
+        "year": "2026",
+        "genres": [
+          "Raw Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Raw Black Metal"
+    ]
+  },
+  {
     "normalizedName": "myndkill",
     "displayName": "Myndkill",
     "albums": [
@@ -4116,6 +4132,14 @@
         "genres": [
           "Progressive Metal",
           "Progressive Rock"
+        ]
+      },
+      {
+        "name": "From the Deep",
+        "year": "2026",
+        "genres": [
+          "Progressive Rock",
+          "Metal"
         ]
       }
     ],

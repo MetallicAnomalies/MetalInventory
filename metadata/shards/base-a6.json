@@ -1980,6 +1980,24 @@
     ]
   },
   {
+    "normalizedName": "hexennacht",
+    "displayName": "Hexennacht",
+    "albums": [
+      {
+        "name": "Haunted Whore",
+        "year": "2026",
+        "genres": [
+          "Speed Metal",
+          "Thrash Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Speed Metal",
+      "Thrash Metal"
+    ]
+  },
+  {
     "normalizedName": "hiddenagenda",
     "displayName": "Hidden Agenda",
     "albums": [
@@ -3602,12 +3620,24 @@
           "Dark Ambient",
           "Drone Doom Metal"
         ]
+      },
+      {
+        "name": "Sentience",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Doom Metal",
+          "Noise"
+        ]
       }
     ],
     "tags": [
       "Atmospheric Black Metal",
       "Dark Ambient",
-      "Drone Doom Metal"
+      "Drone Doom Metal",
+      "Black Metal",
+      "Doom Metal",
+      "Noise"
     ]
   },
   {
@@ -3747,10 +3777,18 @@
         "genres": [
           "Pagan Black Metal"
         ]
+      },
+      {
+        "name": "Wrath of the Ancients",
+        "year": "2026",
+        "genres": [
+          "Atmospheric Black Metal"
+        ]
       }
     ],
     "tags": [
-      "Pagan Black Metal"
+      "Pagan Black Metal",
+      "Atmospheric Black Metal"
     ]
   },
   {

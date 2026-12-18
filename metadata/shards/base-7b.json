@@ -3311,6 +3311,14 @@
           "Heavy Metal",
           "Hard Rock"
         ]
+      },
+      {
+        "name": "Czarne skrzydła",
+        "year": "2026",
+        "genres": [
+          "Heavy Metal",
+          "Hard Rock"
+        ]
       }
     ],
     "tags": [
@@ -3912,6 +3920,22 @@
     ],
     "tags": [
       "Heavy Metal"
+    ]
+  },
+  {
+    "normalizedName": "weightofdespair",
+    "displayName": "Weight of Despair",
+    "albums": [
+      {
+        "name": "A Life Worth Losing",
+        "year": "2026",
+        "genres": [
+          "Depressive Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Depressive Black Metal"
     ]
   },
   {

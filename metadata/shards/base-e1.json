@@ -230,11 +230,22 @@
           "Death Metal",
           "Atmospheric Doom Metal"
         ]
+      },
+      {
+        "name": "Winter",
+        "year": "2026",
+        "genres": [
+          "Death Metal",
+          "Doom Metal",
+          "Psychedelic Doom Metal"
+        ]
       }
     ],
     "tags": [
       "Death Metal",
-      "Atmospheric Doom Metal"
+      "Atmospheric Doom Metal",
+      "Doom Metal",
+      "Psychedelic Doom Metal"
     ]
   },
   {

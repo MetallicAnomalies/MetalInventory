@@ -3815,6 +3815,22 @@
     ]
   },
   {
+    "normalizedName": "skinbreather",
+    "displayName": "Skinbreather",
+    "albums": [
+      {
+        "name": "Worm Sermons",
+        "year": "2026",
+        "genres": [
+          "Deathcore"
+        ]
+      }
+    ],
+    "tags": [
+      "Deathcore"
+    ]
+  },
+  {
     "normalizedName": "sodom",
     "displayName": "Sodom",
     "origin": "DE",
@@ -4186,6 +4202,24 @@
     ],
     "tags": [
       "Heavy Metal"
+    ]
+  },
+  {
+    "normalizedName": "straighttothebar",
+    "displayName": "Straight to the Bar",
+    "albums": [
+      {
+        "name": "Buried but Unbroken",
+        "year": "2026",
+        "genres": [
+          "Death Metal",
+          "Metalcore"
+        ]
+      }
+    ],
+    "tags": [
+      "Death Metal",
+      "Metalcore"
     ]
   },
   {

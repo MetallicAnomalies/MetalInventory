@@ -32,10 +32,18 @@
         "genres": [
           "Doom Metal"
         ]
+      },
+      {
+        "name": "Demo MMXXVI",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
       }
     ],
     "tags": [
-      "Doom Metal"
+      "Doom Metal",
+      "Black Metal"
     ]
   },
   {

@@ -773,10 +773,18 @@
         "genres": [
           "Hard Rock"
         ]
+      },
+      {
+        "name": "Beyond the Sun",
+        "year": "2026",
+        "genres": [
+          "Heavy Metal"
+        ]
       }
     ],
     "tags": [
-      "Hard Rock"
+      "Hard Rock",
+      "Heavy Metal"
     ]
   },
   {
@@ -1520,6 +1528,26 @@
     ],
     "tags": [
       "Grindcore"
+    ]
+  },
+  {
+    "normalizedName": "dandoguerra",
+    "displayName": "Dando Guerra",
+    "albums": [
+      {
+        "name": "JUSTICIA",
+        "year": "2026",
+        "genres": [
+          "Crust Punk",
+          "Hardcore Punk",
+          "Groove Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Crust Punk",
+      "Hardcore Punk",
+      "Groove Metal"
     ]
   },
   {

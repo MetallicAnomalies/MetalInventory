@@ -3689,11 +3689,20 @@
           "Sludge Metal",
           "Doom Metal"
         ]
+      },
+      {
+        "name": "Stolen Land",
+        "year": "2026",
+        "genres": [
+          "Doom",
+          "Sludge Metal"
+        ]
       }
     ],
     "tags": [
       "Sludge Metal",
-      "Doom Metal"
+      "Doom Metal",
+      "Doom"
     ]
   },
   {

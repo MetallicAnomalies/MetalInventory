@@ -4070,13 +4070,24 @@
           "Melodic Black Metal",
           "Pagan Folk Metal"
         ]
+      },
+      {
+        "name": "Jul",
+        "year": "2026",
+        "genres": [
+          "Melodic Death Metal",
+          "Black Metal",
+          "Metalcore"
+        ]
       }
     ],
     "tags": [
       "Melodic Black Metal",
       "Pagan Folk Metal",
       "Black Metal",
-      "Viking Metal"
+      "Viking Metal",
+      "Melodic Death Metal",
+      "Metalcore"
     ]
   },
   {

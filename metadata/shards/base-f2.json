@@ -1487,6 +1487,26 @@
     ]
   },
   {
+    "normalizedName": "drovich",
+    "displayName": "Drôvich",
+    "albums": [
+      {
+        "name": "Ferlern Oan De Wyn",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Death Metal",
+          "Thrash Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal",
+      "Death Metal",
+      "Thrash Metal"
+    ]
+  },
+  {
     "normalizedName": "dødsengel",
     "displayName": "Dødsengel",
     "origin": "NO",
@@ -2392,6 +2412,24 @@
     ],
     "tags": [
       "Progressive Heavy Metal"
+    ]
+  },
+  {
+    "normalizedName": "humatha",
+    "displayName": "Humatha",
+    "albums": [
+      {
+        "name": "Praecones Ultimi Spiritus",
+        "year": "2026",
+        "genres": [
+          "Death Metal",
+          "Grindcore"
+        ]
+      }
+    ],
+    "tags": [
+      "Death Metal",
+      "Grindcore"
     ]
   },
   {

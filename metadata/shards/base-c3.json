@@ -1393,6 +1393,22 @@
     ]
   },
   {
+    "normalizedName": "frozenlake",
+    "displayName": "Frozen Lake",
+    "albums": [
+      {
+        "name": "Beyond the Light",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "fugazi",
     "displayName": "Fugazi",
     "albums": [
@@ -3754,11 +3770,19 @@
           "Thrash Metal",
           "Speed Metal"
         ]
+      },
+      {
+        "name": "Tonitrus Autumnalis - Live",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
       }
     ],
     "tags": [
       "Thrash Metal",
-      "Speed Metal"
+      "Speed Metal",
+      "Black Metal"
     ]
   },
   {

@@ -1611,6 +1611,24 @@
     ]
   },
   {
+    "normalizedName": "falecidomortelenta",
+    "displayName": "Falecido Morte Lenta",
+    "albums": [
+      {
+        "name": "Necessária Morte",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal",
+      "Death Metal"
+    ]
+  },
+  {
     "normalizedName": "fallingsilence",
     "displayName": "Falling Silence",
     "albums": [
@@ -4056,6 +4074,24 @@
     "tags": [
       "Progressive Doom Death Metal",
       "Death Metal"
+    ]
+  },
+  {
+    "normalizedName": "psychoticbeating",
+    "displayName": "Psychotic Beating",
+    "albums": [
+      {
+        "name": "Autopsy of a Dying Sun",
+        "year": "2026",
+        "genres": [
+          "Slam Metal",
+          "Brutal Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Slam Metal",
+      "Brutal Death Metal"
     ]
   },
   {

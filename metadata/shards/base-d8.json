@@ -1,5 +1,21 @@
 [
   {
+    "normalizedName": "acidattack",
+    "displayName": "Acid Attack",
+    "albums": [
+      {
+        "name": "Aftermath",
+        "year": "2026",
+        "genres": [
+          "Heavy Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Heavy Metal"
+    ]
+  },
+  {
     "normalizedName": "agoraphobicnosebleed",
     "displayName": "Agoraphobic Nosebleed",
     "origin": "US",
@@ -2967,6 +2983,13 @@
       {
         "name": "Ancient Ulairi",
         "year": "2026",
+        "genres": [
+          "Doom Metal"
+        ]
+      },
+      {
+        "name": "Old Hag on the Mountain",
+        "year": "2027",
         "genres": [
           "Doom Metal"
         ]

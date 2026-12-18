@@ -3323,10 +3323,20 @@
         "genres": [
           "Doom Metal"
         ]
+      },
+      {
+        "name": "The Source of Will",
+        "year": "2026",
+        "genres": [
+          "Melodic Doom Metal",
+          "Death Metal"
+        ]
       }
     ],
     "tags": [
-      "Doom Metal"
+      "Doom Metal",
+      "Melodic Doom Metal",
+      "Death Metal"
     ]
   },
   {
