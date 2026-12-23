@@ -514,6 +514,22 @@
     ]
   },
   {
+    "normalizedName": "astrofaes",
+    "displayName": "Astrofaes",
+    "albums": [
+      {
+        "name": "Relicts Marked with Chaos",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "atkinsmayproject",
     "displayName": "Atkins / May Project",
     "albums": [
@@ -3705,6 +3721,26 @@
       "Death Metal",
       "Doom Metal",
       "Avant-garde Metal"
+    ]
+  },
+  {
+    "normalizedName": "sandmonolith",
+    "displayName": "Sand Monolith",
+    "albums": [
+      {
+        "name": "Sand Monolith",
+        "year": "2026",
+        "genres": [
+          "Sludge Metal",
+          "Stoner Metal",
+          "Doom Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Sludge Metal",
+      "Stoner Metal",
+      "Doom Metal"
     ]
   },
   {

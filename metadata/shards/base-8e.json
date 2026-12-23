@@ -636,6 +636,13 @@
         "genres": [
           "Thrash Metal"
         ]
+      },
+      {
+        "name": "Haunted by Visions",
+        "year": "2026",
+        "genres": [
+          "Thrash Metal"
+        ]
       }
     ],
     "tags": [
@@ -3724,6 +3731,22 @@
     ]
   },
   {
+    "normalizedName": "silberbach",
+    "displayName": "Silberbach",
+    "albums": [
+      {
+        "name": "In Pulverem Reverteris",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "silenceusa",
     "displayName": "Silence (Usa)",
     "albums": [
@@ -4599,6 +4622,22 @@
     "tags": [
       "Ambient Black Metal",
       "Doom Metal"
+    ]
+  },
+  {
+    "normalizedName": "vrahevea",
+    "displayName": "Vrahevea",
+    "albums": [
+      {
+        "name": "Vrahevea I.",
+        "year": "2026",
+        "genres": [
+          "Depressive Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Depressive Black Metal"
     ]
   },
   {

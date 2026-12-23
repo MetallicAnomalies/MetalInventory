@@ -4460,6 +4460,24 @@
     ]
   },
   {
+    "normalizedName": "priapist",
+    "displayName": "Priapist",
+    "albums": [
+      {
+        "name": "Coping with Penility",
+        "year": "2026",
+        "genres": [
+          "Death Metal",
+          "Grindcore"
+        ]
+      }
+    ],
+    "tags": [
+      "Death Metal",
+      "Grindcore"
+    ]
+  },
+  {
     "normalizedName": "queiron",
     "displayName": "Queiron",
     "albums": [
@@ -5522,6 +5540,24 @@
     ],
     "tags": [
       "Death Doom Metal"
+    ]
+  },
+  {
+    "normalizedName": "verroden",
+    "displayName": "Verroden",
+    "albums": [
+      {
+        "name": "Overly Tired of Fighting",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Doom Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal",
+      "Doom Metal"
     ]
   },
   {

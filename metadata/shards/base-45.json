@@ -4006,6 +4006,22 @@
     ]
   },
   {
+    "normalizedName": "scream3days",
+    "displayName": "Scream 3 Days",
+    "albums": [
+      {
+        "name": "The Craftiest Beast",
+        "year": "2026",
+        "genres": [
+          "Melodic Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Melodic Death Metal"
+    ]
+  },
+  {
     "normalizedName": "sharonapick",
     "displayName": "sharona pick",
     "origin": "IL",
@@ -4375,6 +4391,22 @@
     ],
     "tags": [
       "Thrash Metal"
+    ]
+  },
+  {
+    "normalizedName": "terpgraf",
+    "displayName": "Terpgraf",
+    "albums": [
+      {
+        "name": "Waar hun namen verstierven",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
     ]
   },
   {
@@ -5389,6 +5421,24 @@
     "tags": [
       "Death Metal",
       "Crossover Thrash"
+    ]
+  },
+  {
+    "normalizedName": "vindkaldr",
+    "displayName": "Vindkaldr",
+    "albums": [
+      {
+        "name": "The Bezels of Wisdom",
+        "year": "2026",
+        "genres": [
+          "Atmospheric Black Ambient",
+          "Viking Metal, Ambient"
+        ]
+      }
+    ],
+    "tags": [
+      "Atmospheric Black Ambient",
+      "Viking Metal, Ambient"
     ]
   },
   {

@@ -2753,6 +2753,24 @@
     ]
   },
   {
+    "normalizedName": "hexavalent",
+    "displayName": "Hexavalent",
+    "albums": [
+      {
+        "name": "Ascension Protocol",
+        "year": "2026",
+        "genres": [
+          "Technical Metal",
+          "Progressive Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Technical Metal",
+      "Progressive Death Metal"
+    ]
+  },
+  {
     "normalizedName": "hildrvalkyrie",
     "displayName": "Hildr Valkyrie",
     "albums": [
@@ -4514,6 +4532,24 @@
     ]
   },
   {
+    "normalizedName": "spectraluniform",
+    "displayName": "Spectral Uniform",
+    "albums": [
+      {
+        "name": "Найдовша темна ніч",
+        "year": "2026",
+        "genres": [
+          "Psychedelic Black Metal",
+          "Dungeon Synth"
+        ]
+      }
+    ],
+    "tags": [
+      "Psychedelic Black Metal",
+      "Dungeon Synth"
+    ]
+  },
+  {
     "normalizedName": "squalor",
     "displayName": "Squalor",
     "albums": [
@@ -5475,6 +5511,22 @@
     ],
     "tags": [
       "Death Metal"
+    ]
+  },
+  {
+    "normalizedName": "whomthunderhathmadegreater",
+    "displayName": "Whom Thunder Hath Made Greater",
+    "albums": [
+      {
+        "name": "Still Below",
+        "year": "2026",
+        "genres": [
+          "Progressive Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Progressive Metal"
     ]
   },
   {

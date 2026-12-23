@@ -2531,6 +2531,22 @@
     ]
   },
   {
+    "normalizedName": "haxawark",
+    "displayName": "Häxäwärk",
+    "albums": [
+      {
+        "name": "Release Khaos",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "heritageuk",
     "displayName": "Heritage (Uk)",
     "albums": [
@@ -5884,6 +5900,24 @@
     ],
     "tags": [
       "Symphonic Math"
+    ]
+  },
+  {
+    "normalizedName": "кадия",
+    "displayName": "Кадия",
+    "albums": [
+      {
+        "name": "Ужас, что обитает во тьме",
+        "year": "2026",
+        "genres": [
+          "Thrash Metal",
+          "Rock"
+        ]
+      }
+    ],
+    "tags": [
+      "Thrash Metal",
+      "Rock"
     ]
   }
 ]

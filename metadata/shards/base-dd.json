@@ -3169,6 +3169,22 @@
     ]
   },
   {
+    "normalizedName": "myrkul",
+    "displayName": "Myrkul",
+    "albums": [
+      {
+        "name": "Demo 2026",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "necrovomit666",
     "displayName": "Necrovomit 666",
     "albums": [
@@ -3184,6 +3200,16 @@
       },
       {
         "name": "All Shall Perish",
+        "year": "2026",
+        "genres": [
+          "Raw Black Metal",
+          "Black Metal",
+          "Death Metal",
+          "Grindcore"
+        ]
+      },
+      {
+        "name": "Bestial Rehearsal",
         "year": "2026",
         "genres": [
           "Raw Black Metal",
@@ -4524,10 +4550,18 @@
       {
         "name": "Despaire",
         "year": "2026",
-        "genres": []
+        "genres": [
+          "Black Metal",
+          "Death Metal",
+          "Doom Metal"
+        ]
       }
     ],
-    "tags": []
+    "tags": [
+      "Black Metal",
+      "Death Metal",
+      "Doom Metal"
+    ]
   },
   {
     "normalizedName": "tulus",
@@ -4825,6 +4859,22 @@
     "tags": [
       "Death Metal",
       "Thrash Metal"
+    ]
+  },
+  {
+    "normalizedName": "winterkult",
+    "displayName": "Winterkult",
+    "albums": [
+      {
+        "name": "Birken im Schnee",
+        "year": "2026",
+        "genres": [
+          "Atmospheric Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Atmospheric Black Metal"
     ]
   },
   {

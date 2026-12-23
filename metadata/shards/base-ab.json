@@ -6547,6 +6547,22 @@
     "tags": []
   },
   {
+    "normalizedName": "oubliete",
+    "displayName": "Oubliete",
+    "albums": [
+      {
+        "name": "Tales O' Warmasters",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "palemannequin",
     "displayName": "Pale Mannequin",
     "origin": "PL",
@@ -7461,6 +7477,22 @@
     ]
   },
   {
+    "normalizedName": "urthos",
+    "displayName": "Urthos",
+    "albums": [
+      {
+        "name": "Whispers From Beyond",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "violenceunleashed",
     "displayName": "Violence Unleashed",
     "albums": [
@@ -7688,6 +7720,24 @@
     ],
     "tags": [
       "Black Metal"
+    ]
+  },
+  {
+    "normalizedName": "землекоп",
+    "displayName": "Землекоп",
+    "albums": [
+      {
+        "name": "Під Шкірою Грунт (Soil Beneath the Skin)",
+        "year": "2026",
+        "genres": [
+          "Stoner Metal",
+          "Doom Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Stoner Metal",
+      "Doom Metal"
     ]
   },
   {

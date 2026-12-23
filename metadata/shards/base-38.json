@@ -5714,6 +5714,22 @@
     ]
   },
   {
+    "normalizedName": "tirdiffrwyth",
+    "displayName": "Tir Diffrwyth",
+    "albums": [
+      {
+        "name": "Beneath a Dead Sun",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "totalagony",
     "displayName": "Total Agony",
     "albums": [
@@ -6035,6 +6051,24 @@
     ],
     "tags": [
       "Black Metal"
+    ]
+  },
+  {
+    "normalizedName": "столетодиночества",
+    "displayName": "Сто Лет Одиночества",
+    "albums": [
+      {
+        "name": "Witch Speed",
+        "year": "2026",
+        "genres": [
+          "Depressive Metal",
+          "Raw Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Depressive Metal",
+      "Raw Black Metal"
     ]
   }
 ]

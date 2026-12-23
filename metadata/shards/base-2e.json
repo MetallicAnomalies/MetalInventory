@@ -132,6 +132,22 @@
     ]
   },
   {
+    "normalizedName": "abysskvlt",
+    "displayName": "Abysskvlt",
+    "albums": [
+      {
+        "name": "Om",
+        "year": "2026",
+        "genres": [
+          "Funeral Doom Metal, Dark Ambient"
+        ]
+      }
+    ],
+    "tags": [
+      "Funeral Doom Metal, Dark Ambient"
+    ]
+  },
+  {
     "normalizedName": "addaura",
     "displayName": "Addaura",
     "albums": [
@@ -2284,6 +2300,26 @@
     ],
     "tags": [
       "Doom Metal"
+    ]
+  },
+  {
+    "normalizedName": "gravehymn",
+    "displayName": "Gravehymn",
+    "albums": [
+      {
+        "name": "Gravehymn",
+        "year": "2026",
+        "genres": [
+          "Doom",
+          "Death Metal",
+          "Heavy Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Doom",
+      "Death Metal",
+      "Heavy Metal"
     ]
   },
   {

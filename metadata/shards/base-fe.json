@@ -612,6 +612,24 @@
     ]
   },
   {
+    "normalizedName": "dangerofdeath",
+    "displayName": "Danger of Death",
+    "albums": [
+      {
+        "name": "Deranged!",
+        "year": "2026",
+        "genres": [
+          "Melodic Death Metal",
+          "Thrash Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Melodic Death Metal",
+      "Thrash Metal"
+    ]
+  },
+  {
     "normalizedName": "darkcze",
     "displayName": "Dark (Cze)",
     "albums": [
@@ -667,6 +685,15 @@
       },
       {
         "name": "Ars Goetia",
+        "year": "2026",
+        "genres": [
+          "Blackened Death Metal",
+          "Grindcore",
+          "Black Metal"
+        ]
+      },
+      {
+        "name": "Moloch's Dream",
         "year": "2026",
         "genres": [
           "Blackened Death Metal",

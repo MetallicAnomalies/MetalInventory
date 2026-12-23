@@ -4077,6 +4077,26 @@
     ]
   },
   {
+    "normalizedName": "resmortis",
+    "displayName": "ResMortis",
+    "albums": [
+      {
+        "name": "Post Mortem",
+        "year": "2026",
+        "genres": [
+          "Melodic Death Metal",
+          "Gothic Metal",
+          "Metalcore"
+        ]
+      }
+    ],
+    "tags": [
+      "Melodic Death Metal",
+      "Gothic Metal",
+      "Metalcore"
+    ]
+  },
+  {
     "normalizedName": "restinpeace",
     "displayName": "Rest In Peace",
     "albums": [
@@ -4485,6 +4505,22 @@
       "Pop Rock",
       "Rock",
       "Funk"
+    ]
+  },
+  {
+    "normalizedName": "silchasruin",
+    "displayName": "Silchas Ruin",
+    "albums": [
+      {
+        "name": "Decimation Epoch",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
     ]
   },
   {

@@ -901,6 +901,22 @@
     ]
   },
   {
+    "normalizedName": "cwield",
+    "displayName": "Cwield",
+    "albums": [
+      {
+        "name": "The Spectral Veil",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "czar",
     "displayName": "Czar",
     "albums": [
@@ -2264,6 +2280,14 @@
           "Heavy Metal",
           "Thrash Metal"
         ]
+      },
+      {
+        "name": "Shadows of Souls",
+        "year": "2027",
+        "genres": [
+          "Heavy Metal",
+          "Thrash Metal"
+        ]
       }
     ],
     "tags": [
@@ -3396,6 +3420,24 @@
     ],
     "tags": [
       "Black Metal"
+    ]
+  },
+  {
+    "normalizedName": "obsess",
+    "displayName": "Obsess",
+    "albums": [
+      {
+        "name": "TNT",
+        "year": "2026",
+        "genres": [
+          "Thrash Metal",
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Thrash Metal",
+      "Death Metal"
     ]
   },
   {

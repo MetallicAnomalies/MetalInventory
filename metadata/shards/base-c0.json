@@ -4221,11 +4221,22 @@
           "Black Death Metal",
           "Death Metal"
         ]
+      },
+      {
+        "name": "Swallowed by Darkness",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Death Metal",
+          "War Metal"
+        ]
       }
     ],
     "tags": [
       "Black Death Metal",
-      "Death Metal"
+      "Death Metal",
+      "Black Metal",
+      "War Metal"
     ]
   },
   {

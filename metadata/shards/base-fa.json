@@ -1374,6 +1374,22 @@
     ]
   },
   {
+    "normalizedName": "desolatetapes",
+    "displayName": "Desolate Tapes",
+    "albums": [
+      {
+        "name": "Towards Your Embrace...",
+        "year": "2026",
+        "genres": [
+          "Depressive Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Depressive Black Metal"
+    ]
+  },
+  {
     "normalizedName": "dethelm",
     "displayName": "Dethelm",
     "albums": [
@@ -2942,6 +2958,24 @@
     "tags": [
       "Heavy Metal",
       "Power Metal"
+    ]
+  },
+  {
+    "normalizedName": "masterofnight",
+    "displayName": "Master of Night",
+    "albums": [
+      {
+        "name": "Hell Has Arived",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Thrash Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal",
+      "Thrash Metal"
     ]
   },
   {

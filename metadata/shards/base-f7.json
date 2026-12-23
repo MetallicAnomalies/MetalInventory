@@ -384,6 +384,13 @@
         "genres": [
           "Black Metal"
         ]
+      },
+      {
+        "name": "The Darkest Days",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
       }
     ],
     "tags": [
@@ -2169,6 +2176,13 @@
         "genres": [
           "Death Metal"
         ]
+      },
+      {
+        "name": "The Sludge",
+        "year": "2026",
+        "genres": [
+          "Death Metal"
+        ]
       }
     ],
     "tags": [
@@ -2207,6 +2221,22 @@
     "tags": [
       "Death Metal",
       "Thrash Metal"
+    ]
+  },
+  {
+    "normalizedName": "grigioinferno",
+    "displayName": "Grigioinferno",
+    "albums": [
+      {
+        "name": "Grigioinferno",
+        "year": "2027",
+        "genres": [
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Death Metal"
     ]
   },
   {
@@ -4639,11 +4669,21 @@
           "Gothic Metal",
           "Electro-Industrial"
         ]
+      },
+      {
+        "name": "Pestregen",
+        "year": "2026",
+        "genres": [
+          "Death Metal",
+          "Black Metal"
+        ]
       }
     ],
     "tags": [
       "Gothic Metal",
-      "Electro-Industrial"
+      "Electro-Industrial",
+      "Death Metal",
+      "Black Metal"
     ]
   },
   {

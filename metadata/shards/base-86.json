@@ -1726,6 +1726,24 @@
     ]
   },
   {
+    "normalizedName": "hagalma",
+    "displayName": "Hagalma",
+    "albums": [
+      {
+        "name": "Resistencia en Vivo",
+        "year": "2026",
+        "genres": [
+          "Heavy Metal",
+          "Power Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Heavy Metal",
+      "Power Metal"
+    ]
+  },
+  {
     "normalizedName": "hananbenari",
     "displayName": "Hanan Ben Ari",
     "origin": "US",
@@ -4464,6 +4482,22 @@
     ],
     "tags": [
       "Djent"
+    ]
+  },
+  {
+    "normalizedName": "whiteabbey",
+    "displayName": "Whiteabbey",
+    "albums": [
+      {
+        "name": "Reality (Acoustic)",
+        "year": "2026",
+        "genres": [
+          "Symphonic Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Symphonic Metal"
     ]
   },
   {

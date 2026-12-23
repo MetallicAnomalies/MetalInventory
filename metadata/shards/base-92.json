@@ -2531,10 +2531,16 @@
       {
         "name": "Meristeme",
         "year": "2027",
-        "genres": []
+        "genres": [
+          "Post-Black Metal",
+          "Gothic Metal"
+        ]
       }
     ],
-    "tags": []
+    "tags": [
+      "Post-Black Metal",
+      "Gothic Metal"
+    ]
   },
   {
     "normalizedName": "lepoka",
@@ -4547,6 +4553,22 @@
     "tags": [
       "Heavy Metal",
       "Hard Rock"
+    ]
+  },
+  {
+    "normalizedName": "sveketsfris",
+    "displayName": "Sveketsfris",
+    "albums": [
+      {
+        "name": "Om ödets uppstigande",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
     ]
   },
   {

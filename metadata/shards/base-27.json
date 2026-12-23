@@ -4313,7 +4313,9 @@
       {
         "name": "Temporal Lapse",
         "year": "2026",
-        "genres": []
+        "genres": [
+          "Post-Metal"
+        ]
       }
     ],
     "tags": [
@@ -4976,6 +4978,22 @@
     "tags": [
       "Stoner Metal",
       "Stoner Rock"
+    ]
+  },
+  {
+    "normalizedName": "sukulfuss",
+    "displayName": "Sukulfuss",
+    "albums": [
+      {
+        "name": "Nightstyle",
+        "year": "2026",
+        "genres": [
+          "Blackened Heavy Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Blackened Heavy Metal"
     ]
   },
   {

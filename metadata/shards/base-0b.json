@@ -1228,13 +1228,22 @@
           "Melodic Symphonic Power Metal",
           "Symphonic Power Metal"
         ]
+      },
+      {
+        "name": "The Erlking",
+        "year": "2026",
+        "genres": [
+          "Melodic Metal",
+          "Symphonic Power Metal"
+        ]
       }
     ],
     "tags": [
       "Power Metal",
       "Symphonic Metal",
       "Melodic Symphonic Power Metal",
-      "Symphonic Power Metal"
+      "Symphonic Power Metal",
+      "Melodic Metal"
     ]
   },
   {
@@ -3080,6 +3089,22 @@
     ],
     "tags": [
       "Melodic Heavy Metal"
+    ]
+  },
+  {
+    "normalizedName": "purus",
+    "displayName": "Purus",
+    "albums": [
+      {
+        "name": "Tempus Puritatis",
+        "year": "2026",
+        "genres": [
+          "Atmospheric Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Atmospheric Black Metal"
     ]
   },
   {

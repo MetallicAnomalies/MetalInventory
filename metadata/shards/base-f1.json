@@ -102,6 +102,22 @@
     ]
   },
   {
+    "normalizedName": "adifferentcloud",
+    "displayName": "A Different Cloud",
+    "albums": [
+      {
+        "name": "Animalistic Existence",
+        "year": "2026",
+        "genres": [
+          "Atmospheric Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Atmospheric Black Metal"
+    ]
+  },
+  {
     "normalizedName": "alllifeends",
     "displayName": "All Life Ends",
     "albums": [
@@ -2147,6 +2163,24 @@
     ]
   },
   {
+    "normalizedName": "massecutor",
+    "displayName": "Massecutor",
+    "albums": [
+      {
+        "name": "Cryogenocide",
+        "year": "2026",
+        "genres": [
+          "Death Metal",
+          "Thrash Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Death Metal",
+      "Thrash Metal"
+    ]
+  },
+  {
     "normalizedName": "mes",
     "displayName": "MÉS",
     "albums": [
@@ -2968,12 +3002,21 @@
           "Folk Pagan Metal",
           "Pagan Metal"
         ]
+      },
+      {
+        "name": "Seensucht",
+        "year": "2027",
+        "genres": [
+          "Folk Metal",
+          "Pagan Metal"
+        ]
       }
     ],
     "tags": [
       "Blackened Folk Metal",
       "Folk Pagan Metal",
-      "Pagan Metal"
+      "Pagan Metal",
+      "Folk Metal"
     ]
   },
   {
@@ -3140,10 +3183,34 @@
         "genres": [
           "Black Metal"
         ]
+      },
+      {
+        "name": "Korzenie naszej ziemi",
+        "year": "2026",
+        "genres": [
+          "Pagan Black Metal"
+        ]
       }
     ],
     "tags": [
-      "Black Metal"
+      "Black Metal",
+      "Pagan Black Metal"
+    ]
+  },
+  {
+    "normalizedName": "soundofsouls",
+    "displayName": "Sound of Souls",
+    "albums": [
+      {
+        "name": "Land of Souls",
+        "year": "2026",
+        "genres": [
+          "Doom Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Doom Metal"
     ]
   },
   {

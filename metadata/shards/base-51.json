@@ -698,6 +698,24 @@
     ]
   },
   {
+    "normalizedName": "blastcasualties",
+    "displayName": "Blast Casualties",
+    "albums": [
+      {
+        "name": "Demo 2026",
+        "year": "2026",
+        "genres": [
+          "Brutal Death Metal",
+          "Grindcore"
+        ]
+      }
+    ],
+    "tags": [
+      "Brutal Death Metal",
+      "Grindcore"
+    ]
+  },
+  {
     "normalizedName": "bloodduster",
     "displayName": "Blood Duster",
     "albums": [
@@ -3659,6 +3677,14 @@
       {
         "name": "Liminal",
         "year": "2027",
+        "genres": [
+          "Progressive Metal",
+          "Power Metal"
+        ]
+      },
+      {
+        "name": "Time",
+        "year": "2026",
         "genres": [
           "Progressive Metal",
           "Power Metal"

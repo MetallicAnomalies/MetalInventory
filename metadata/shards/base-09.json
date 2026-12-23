@@ -5604,11 +5604,19 @@
           "Symphonic Gothic Metal",
           "Atmospheric Doom Metal"
         ]
+      },
+      {
+        "name": "Fragments of Life",
+        "year": "2026",
+        "genres": [
+          "Depressive Black Metal"
+        ]
       }
     ],
     "tags": [
       "Symphonic Gothic Metal",
-      "Atmospheric Doom Metal"
+      "Atmospheric Doom Metal",
+      "Depressive Black Metal"
     ]
   }
 ]

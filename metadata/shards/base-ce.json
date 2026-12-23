@@ -734,6 +734,22 @@
     "tags": []
   },
   {
+    "normalizedName": "carthus",
+    "displayName": "Carthus",
+    "albums": [
+      {
+        "name": "Exegesis",
+        "year": "2026",
+        "genres": [
+          "Melodic Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Melodic Death Metal"
+    ]
+  },
+  {
     "normalizedName": "catchyourbreath",
     "displayName": "Catch Your Breath",
     "origin": "US",
@@ -1688,6 +1704,14 @@
       {
         "name": "Missa Profana",
         "year": "2021",
+        "genres": [
+          "Death Metal",
+          "Grindcore"
+        ]
+      },
+      {
+        "name": "Lázaro",
+        "year": "2026",
         "genres": [
           "Death Metal",
           "Grindcore"

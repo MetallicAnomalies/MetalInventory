@@ -1525,6 +1525,22 @@
     ]
   },
   {
+    "normalizedName": "deboweled",
+    "displayName": "Deboweled",
+    "albums": [
+      {
+        "name": "Demo 2026",
+        "year": "2026",
+        "genres": [
+          "Brutal Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Brutal Death Metal"
+    ]
+  },
+  {
     "normalizedName": "defaultdimension",
     "displayName": "Default Dimension",
     "origin": "ES",
@@ -1694,10 +1710,20 @@
         "genres": [
           "Atmospheric Black Metal"
         ]
+      },
+      {
+        "name": "In Hyperion’s Shadow",
+        "year": "2027",
+        "genres": [
+          "Atmospheric Folk Metal",
+          "Black Metal"
+        ]
       }
     ],
     "tags": [
-      "Atmospheric Black Metal"
+      "Atmospheric Black Metal",
+      "Atmospheric Folk Metal",
+      "Black Metal"
     ]
   },
   {

@@ -2112,7 +2112,9 @@
       {
         "name": "Other Times",
         "year": "2027",
-        "genres": []
+        "genres": [
+          "Symphonic Power Metal"
+        ]
       },
       {
         "name": "Pessimus Inimicus",
@@ -4771,6 +4773,22 @@
     "tags": [
       "Folk, World, & Country",
       "Rock"
+    ]
+  },
+  {
+    "normalizedName": "thepulsetheory",
+    "displayName": "The Pulse Theory",
+    "albums": [
+      {
+        "name": "Dreaming in Dystopia",
+        "year": "2026",
+        "genres": [
+          "Progressive Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Progressive Metal"
     ]
   },
   {

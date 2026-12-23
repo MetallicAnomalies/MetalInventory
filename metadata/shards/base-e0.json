@@ -345,6 +345,22 @@
     ]
   },
   {
+    "normalizedName": "beercannon",
+    "displayName": "Beer Cannon",
+    "albums": [
+      {
+        "name": "Alcolepsy",
+        "year": "2026",
+        "genres": [
+          "Thrash Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Thrash Metal"
+    ]
+  },
+  {
     "normalizedName": "bloodcoven",
     "displayName": "Blood Coven",
     "albums": [
@@ -1162,7 +1178,10 @@
       {
         "name": "Weaponized Chaos",
         "year": "2027",
-        "genres": []
+        "genres": [
+          "Thrash Metal",
+          "Speed Metal"
+        ]
       },
       {
         "name": "Bloodstains",
@@ -4586,6 +4605,22 @@
       "Doom Metal"
     ],
     "origin": "DK"
+  },
+  {
+    "normalizedName": "yen",
+    "displayName": "Yen",
+    "albums": [
+      {
+        "name": "Soliloquio",
+        "year": "2026",
+        "genres": [
+          "Heavy Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Heavy Metal"
+    ]
   },
   {
     "normalizedName": "yetivalhalla",

@@ -1525,6 +1525,24 @@
     ]
   },
   {
+    "normalizedName": "deathlyscythe",
+    "displayName": "Deathly Scythe",
+    "albums": [
+      {
+        "name": "Deathlike Essence of Time",
+        "year": "2026",
+        "genres": [
+          "Death Metal",
+          "Thrash Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Death Metal",
+      "Thrash Metal"
+    ]
+  },
+  {
     "normalizedName": "deathraider",
     "displayName": "Death Raider",
     "albums": [
@@ -2582,12 +2600,21 @@
           "Gothic Metal",
           "Rock"
         ]
+      },
+      {
+        "name": "Twisted Tales of Human Butchery",
+        "year": "2026",
+        "genres": [
+          "Death Metal",
+          "Thrash Metal"
+        ]
       }
     ],
     "tags": [
       "Death Metal",
       "Gothic Metal",
-      "Rock"
+      "Rock",
+      "Thrash Metal"
     ]
   },
   {

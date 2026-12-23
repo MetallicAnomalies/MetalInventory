@@ -557,6 +557,22 @@
     ]
   },
   {
+    "normalizedName": "betweentwocastles",
+    "displayName": "Between Two Castles",
+    "albums": [
+      {
+        "name": "The Mask and Its Silence",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "blackcobra",
     "displayName": "Black Cobra",
     "origin": "GB",
@@ -2736,6 +2752,36 @@
     ]
   },
   {
+    "normalizedName": "mourningsoulsnecrovomit666nocturnalperversornojeira",
+    "displayName": "Mourning Souls/Necrovomit 666/Nocturnal Perversor/Nojeira",
+    "albums": [
+      {
+        "name": "Soldiers of Hell",
+        "year": "2026",
+        "genres": [
+          "Raw Black Metal, Drone Noise",
+          "Noise",
+          "Experimental",
+          "Raw Black Metal",
+          "Black Metal",
+          "Death Metal",
+          "Grindcore",
+          "War Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Raw Black Metal, Drone Noise",
+      "Noise",
+      "Experimental",
+      "Raw Black Metal",
+      "Black Metal",
+      "Death Metal",
+      "Grindcore",
+      "War Metal"
+    ]
+  },
+  {
     "normalizedName": "mourningstar",
     "displayName": "Mourning Star",
     "albums": [
@@ -4769,6 +4815,14 @@
     "albums": [
       {
         "name": "Zagajnik",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Ambient"
+        ]
+      },
+      {
+        "name": "Blask",
         "year": "2026",
         "genres": [
           "Black Metal",

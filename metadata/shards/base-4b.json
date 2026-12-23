@@ -2067,6 +2067,24 @@
     ]
   },
   {
+    "normalizedName": "josephthemorbid",
+    "displayName": "Joseph the Morbid",
+    "albums": [
+      {
+        "name": "Bloody Dusk",
+        "year": "2026",
+        "genres": [
+          "Raw Black Metal",
+          "Ambient, Dungeon Synth"
+        ]
+      }
+    ],
+    "tags": [
+      "Raw Black Metal",
+      "Ambient, Dungeon Synth"
+    ]
+  },
+  {
     "normalizedName": "krvsade",
     "displayName": "KRVSADE",
     "origin": "US",
@@ -2809,9 +2827,18 @@
         "name": "L’appel Du Vide EP",
         "year": "2026",
         "genres": []
+      },
+      {
+        "name": "Live at Soundlab Studios",
+        "year": "2026",
+        "genres": [
+          "Melodic Death Metal"
+        ]
       }
     ],
-    "tags": []
+    "tags": [
+      "Melodic Death Metal"
+    ]
   },
   {
     "normalizedName": "osculumserpentis",

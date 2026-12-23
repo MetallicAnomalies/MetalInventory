@@ -1317,6 +1317,22 @@
     ]
   },
   {
+    "normalizedName": "draakanaon",
+    "displayName": "Draakanaon",
+    "albums": [
+      {
+        "name": "Like a Ship on the Reefs of Death",
+        "year": "2026",
+        "genres": [
+          "Raw Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Raw Black Metal"
+    ]
+  },
+  {
     "normalizedName": "eardanger",
     "displayName": "Ear Danger",
     "albums": [
@@ -4843,6 +4859,13 @@
       {
         "name": "Voodoo Ranger",
         "year": "2027",
+        "genres": [
+          "Heavy Metal"
+        ]
+      },
+      {
+        "name": "A Lifetime of Metal",
+        "year": "2026",
         "genres": [
           "Heavy Metal"
         ]

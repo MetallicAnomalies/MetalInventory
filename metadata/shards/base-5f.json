@@ -623,6 +623,22 @@
     ]
   },
   {
+    "normalizedName": "bleedblack",
+    "displayName": "Bleed Black",
+    "albums": [
+      {
+        "name": "Hypovolemic Exsanguination",
+        "year": "2026",
+        "genres": [
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Death Metal"
+    ]
+  },
+  {
     "normalizedName": "blindpetition",
     "displayName": "Blind Petition",
     "albums": [
@@ -3849,6 +3865,22 @@
     ],
     "tags": [
       "Avant-garde Black Metal"
+    ]
+  },
+  {
+    "normalizedName": "orbitalcut",
+    "displayName": "Orbital Cut",
+    "albums": [
+      {
+        "name": "Orbital Cut II",
+        "year": "2026",
+        "genres": [
+          "Doom Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Doom Metal"
     ]
   },
   {

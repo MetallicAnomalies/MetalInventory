@@ -1454,6 +1454,24 @@
     ]
   },
   {
+    "normalizedName": "endlessslaughter",
+    "displayName": "Endless Slaughter",
+    "albums": [
+      {
+        "name": "Total Erosion",
+        "year": "2026",
+        "genres": [
+          "Thrash Metal",
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Thrash Metal",
+      "Death Metal"
+    ]
+  },
+  {
     "normalizedName": "enochian",
     "displayName": "Enochian",
     "albums": [
@@ -1968,7 +1986,10 @@
       {
         "name": "Gods, Myths & Titans",
         "year": "2026",
-        "genres": []
+        "genres": [
+          "Heavy Metal",
+          "Power Metal"
+        ]
       },
       {
         "name": "Firegod",

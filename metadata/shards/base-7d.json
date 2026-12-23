@@ -887,6 +887,24 @@
     ]
   },
   {
+    "normalizedName": "cryptaabyssi",
+    "displayName": "Crypta Abyssi",
+    "albums": [
+      {
+        "name": "Monasterium Damnatorum",
+        "year": "2026",
+        "genres": [
+          "Raw Black Metal",
+          "Dungeon Synth"
+        ]
+      }
+    ],
+    "tags": [
+      "Raw Black Metal",
+      "Dungeon Synth"
+    ]
+  },
+  {
     "normalizedName": "cultesdesghoules",
     "displayName": "Cultes Des Ghoules",
     "albums": [
@@ -2216,6 +2234,14 @@
       },
       {
         "name": "Reminiscing in the Snowfall",
+        "year": "2026",
+        "genres": [
+          "Atmospheric Black Metal",
+          "Ambient"
+        ]
+      },
+      {
+        "name": "Transience in Winter",
         "year": "2026",
         "genres": [
           "Atmospheric Black Metal",
@@ -6007,6 +6033,24 @@
     ],
     "tags": [
       "Sludge Metal"
+    ]
+  },
+  {
+    "normalizedName": "каландар",
+    "displayName": "Каландар",
+    "albums": [
+      {
+        "name": "Дискография",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Punk"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal",
+      "Punk"
     ]
   }
 ]

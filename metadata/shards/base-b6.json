@@ -1915,12 +1915,23 @@
           "Sludge Doom Metal",
           "Doom Metal"
         ]
+      },
+      {
+        "name": "Beneath an Imperial Sun",
+        "year": "2026",
+        "genres": [
+          "Stoner Metal",
+          "Sludge Metal",
+          "Doom Metal"
+        ]
       }
     ],
     "tags": [
       "Stoner Doom Metal",
       "Sludge Doom Metal",
-      "Doom Metal"
+      "Doom Metal",
+      "Stoner Metal",
+      "Sludge Metal"
     ]
   },
   {
@@ -2450,6 +2461,13 @@
       {
         "name": "Ashes Of Silence",
         "year": "2008",
+        "genres": [
+          "Melodic Death Metal"
+        ]
+      },
+      {
+        "name": "Deceiver",
+        "year": "2026",
         "genres": [
           "Melodic Death Metal"
         ]

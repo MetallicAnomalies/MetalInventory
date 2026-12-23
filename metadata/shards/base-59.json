@@ -1099,6 +1099,24 @@
     ]
   },
   {
+    "normalizedName": "dashidas",
+    "displayName": "Das Hidas",
+    "albums": [
+      {
+        "name": "Das Hidas",
+        "year": "2026",
+        "genres": [
+          "Doom",
+          "Post-Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Doom",
+      "Post-Metal"
+    ]
+  },
+  {
     "normalizedName": "dawnofrelic",
     "displayName": "Dawn Of Relic",
     "origin": "FI",
@@ -2261,6 +2279,24 @@
     ],
     "tags": [
       "Doom Metal"
+    ]
+  },
+  {
+    "normalizedName": "hrvatskipaladin",
+    "displayName": "Hrvatski paladin",
+    "albums": [
+      {
+        "name": "Hrvatski paladin",
+        "year": "2026",
+        "genres": [
+          "Raw Black Metal",
+          "Dungeon Synth"
+        ]
+      }
+    ],
+    "tags": [
+      "Raw Black Metal",
+      "Dungeon Synth"
     ]
   },
   {

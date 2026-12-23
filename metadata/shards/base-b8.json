@@ -1946,6 +1946,24 @@
     ]
   },
   {
+    "normalizedName": "foulmold",
+    "displayName": "Foul Mold",
+    "albums": [
+      {
+        "name": "Remissionem Peccatorvm",
+        "year": "2026",
+        "genres": [
+          "Doom",
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Doom",
+      "Death Metal"
+    ]
+  },
+  {
     "normalizedName": "funlovincriminals",
     "displayName": "Fun Lovin' Criminals",
     "origin": "US",
@@ -4871,6 +4889,13 @@
       },
       {
         "name": "Death in the Emptiness",
+        "year": "2026",
+        "genres": [
+          "Metalcore"
+        ]
+      },
+      {
+        "name": "Lord and Master",
         "year": "2026",
         "genres": [
           "Metalcore"

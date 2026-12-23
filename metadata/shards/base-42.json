@@ -3855,6 +3855,24 @@
     ]
   },
   {
+    "normalizedName": "nebulamontis",
+    "displayName": "Nebula Montis",
+    "albums": [
+      {
+        "name": "Atlantic Forest",
+        "year": "2026",
+        "genres": [
+          "Atmospheric Black Metal",
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Atmospheric Black Metal",
+      "Death Metal"
+    ]
+  },
+  {
     "normalizedName": "necrovation",
     "displayName": "Necrovation",
     "origin": "SE",
@@ -4718,6 +4736,22 @@
     "tags": [
       "Hard Rock",
       "Glam Metal"
+    ]
+  },
+  {
+    "normalizedName": "runespell",
+    "displayName": "Runespell",
+    "albums": [
+      {
+        "name": "The Primordial Spirit",
+        "year": "2027",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
     ]
   },
   {
@@ -5857,6 +5891,26 @@
     ],
     "tags": [
       "Death Metal"
+    ]
+  },
+  {
+    "normalizedName": "vomitonthealtar",
+    "displayName": "Vomit on the Altar",
+    "albums": [
+      {
+        "name": "Bestial Rites of the Horned Cult",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Death Metal",
+          "War Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal",
+      "Death Metal",
+      "War Metal"
     ]
   },
   {

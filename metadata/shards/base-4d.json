@@ -1394,6 +1394,24 @@
     ]
   },
   {
+    "normalizedName": "chernomor",
+    "displayName": "Chernomor",
+    "albums": [
+      {
+        "name": "Call of Hyperborea",
+        "year": "2026",
+        "genres": [
+          "Atmospheric Black Metal",
+          "Ambient, Dungeon Synth"
+        ]
+      }
+    ],
+    "tags": [
+      "Atmospheric Black Metal",
+      "Ambient, Dungeon Synth"
+    ]
+  },
+  {
     "normalizedName": "circleofdeadchildren",
     "displayName": "Circle Of Dead Children",
     "albums": [
@@ -3892,6 +3910,24 @@
     ],
     "tags": [
       "Black Metal"
+    ]
+  },
+  {
+    "normalizedName": "nekrommander",
+    "displayName": "Nekrommander",
+    "albums": [
+      {
+        "name": "Excruciation Mass",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal",
+      "Death Metal"
     ]
   },
   {

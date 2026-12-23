@@ -1139,10 +1139,18 @@
         "genres": [
           "Pagan Black Metal"
         ]
+      },
+      {
+        "name": "Under the Blue Sky of Tengri",
+        "year": "2026",
+        "genres": [
+          "Epic Black Metal"
+        ]
       }
     ],
     "tags": [
-      "Pagan Black Metal"
+      "Pagan Black Metal",
+      "Epic Black Metal"
     ]
   },
   {
@@ -1406,6 +1414,13 @@
     "albums": [
       {
         "name": "The Council",
+        "year": "2026",
+        "genres": [
+          "Progressive Power Metal"
+        ]
+      },
+      {
+        "name": "Reconquest",
         "year": "2026",
         "genres": [
           "Progressive Power Metal"

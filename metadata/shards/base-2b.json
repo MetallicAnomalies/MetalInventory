@@ -1923,6 +1923,24 @@
     ]
   },
   {
+    "normalizedName": "heksengott",
+    "displayName": "Heksengott",
+    "albums": [
+      {
+        "name": "Who Is Your God?",
+        "year": "2026",
+        "genres": [
+          "Blackened Sludge Metal",
+          "Doom Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Blackened Sludge Metal",
+      "Doom Metal"
+    ]
+  },
+  {
     "normalizedName": "hellcannon",
     "displayName": "Hellcannon",
     "origin": "US",
@@ -3208,6 +3226,14 @@
         "name": "Too Fast For Love 45th Anniversary Box Set",
         "year": "2026",
         "genres": []
+      },
+      {
+        "name": "The Gaming EP",
+        "year": "2026",
+        "genres": [
+          "Heavy Rock",
+          "Glam Metal, Hard Rock"
+        ]
       }
     ],
     "tags": [
@@ -3218,7 +3244,9 @@
       "Arena Rock",
       "Soundtrack",
       "Stage & Screen",
-      "Rock"
+      "Rock",
+      "Heavy Rock",
+      "Glam Metal, Hard Rock"
     ]
   },
   {

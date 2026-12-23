@@ -171,6 +171,22 @@
     ]
   },
   {
+    "normalizedName": "abies",
+    "displayName": "Abies",
+    "albums": [
+      {
+        "name": "Demo",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "acrossthesun",
     "displayName": "Across the Sun",
     "origin": "IT",
@@ -3026,6 +3042,32 @@
     ]
   },
   {
+    "normalizedName": "marcheurdenuit",
+    "displayName": "Marcheur de Nuit",
+    "albums": [
+      {
+        "name": "Sans regrets, sans peur",
+        "year": "2026",
+        "genres": [
+          "Raw Black Metal",
+          "Dungeon Synth"
+        ]
+      },
+      {
+        "name": "Berceuse pour un damné",
+        "year": "2026",
+        "genres": [
+          "Raw Black Metal",
+          "Dungeon Synth"
+        ]
+      }
+    ],
+    "tags": [
+      "Raw Black Metal",
+      "Dungeon Synth"
+    ]
+  },
+  {
     "normalizedName": "materializer",
     "displayName": "Materializer",
     "albums": [
@@ -4410,11 +4452,20 @@
           "Heavy Metal",
           "Hard Rock"
         ]
+      },
+      {
+        "name": "Last Man Down",
+        "year": "2027",
+        "genres": [
+          "Progressive Heavy Metal",
+          "Hard Rock"
+        ]
       }
     ],
     "tags": [
       "Heavy Metal",
-      "Hard Rock"
+      "Hard Rock",
+      "Progressive Heavy Metal"
     ]
   },
   {

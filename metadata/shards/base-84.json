@@ -834,6 +834,13 @@
         "genres": [
           "Black Metal"
         ]
+      },
+      {
+        "name": "Into the Abyss",
+        "year": "2027",
+        "genres": [
+          "Black Metal"
+        ]
       }
     ],
     "tags": [
@@ -2219,6 +2226,24 @@
     ],
     "tags": [
       "Brutal Death Metal"
+    ]
+  },
+  {
+    "normalizedName": "icidar",
+    "displayName": "Icidar",
+    "albums": [
+      {
+        "name": "Doomed to Ruin",
+        "year": "2026",
+        "genres": [
+          "Atmospheric Metal",
+          "Post-Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Atmospheric Metal",
+      "Post-Black Metal"
     ]
   },
   {

@@ -533,6 +533,26 @@
     "origin": "IS"
   },
   {
+    "normalizedName": "bedpisschapel",
+    "displayName": "Bedpiss/Chapel",
+    "albums": [
+      {
+        "name": "Birth of Attrition / In Fear, I Fear",
+        "year": "2026",
+        "genres": [
+          "Sludge Metal",
+          "Hardcore",
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Sludge Metal",
+      "Hardcore",
+      "Death Metal"
+    ]
+  },
+  {
     "normalizedName": "beecher",
     "displayName": "Beecher",
     "origin": "GB",
@@ -5116,6 +5136,24 @@
     ],
     "tags": [
       "Progressive Heavy Metal"
+    ]
+  },
+  {
+    "normalizedName": "vaticide",
+    "displayName": "Vaticide",
+    "albums": [
+      {
+        "name": "Devils & Demons",
+        "year": "2026",
+        "genres": [
+          "Thrash Metal",
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Thrash Metal",
+      "Death Metal"
     ]
   },
   {

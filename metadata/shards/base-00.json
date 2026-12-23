@@ -1325,6 +1325,24 @@
     ]
   },
   {
+    "normalizedName": "dionero",
+    "displayName": "DioNero",
+    "albums": [
+      {
+        "name": "Eternal Pestilence",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal",
+      "Death Metal"
+    ]
+  },
+  {
     "normalizedName": "dmc",
     "displayName": "D.m.c.",
     "albums": [
@@ -3655,6 +3673,13 @@
       },
       {
         "name": "Black Stones of Kali Gandaki",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      },
+      {
+        "name": "Basuki Dham",
         "year": "2026",
         "genres": [
           "Black Metal"

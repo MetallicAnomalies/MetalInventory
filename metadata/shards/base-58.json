@@ -2785,6 +2785,14 @@
           "Symphonic Power Metal",
           "Power Metal"
         ]
+      },
+      {
+        "name": "Moonbow Empire",
+        "year": "2026",
+        "genres": [
+          "Symphonic Metal",
+          "Power Metal"
+        ]
       }
     ],
     "tags": [
@@ -4347,6 +4355,22 @@
     ]
   },
   {
+    "normalizedName": "sebittu",
+    "displayName": "Sebittu",
+    "albums": [
+      {
+        "name": "Zeroth Chaos",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "seelenwalzer",
     "displayName": "Seelenwalzer",
     "albums": [
@@ -5551,6 +5575,24 @@
       "Drone Doom Metal",
       "Post-Rock",
       "Shoegaze"
+    ]
+  },
+  {
+    "normalizedName": "viduus",
+    "displayName": "Viduus",
+    "albums": [
+      {
+        "name": "In the Dark",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal",
+      "Death Metal"
     ]
   },
   {

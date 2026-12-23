@@ -1683,6 +1683,13 @@
           "Post-Metal",
           "Atmospheric Sludge Metal"
         ]
+      },
+      {
+        "name": "Duality Reality",
+        "year": "2027",
+        "genres": [
+          "Post-Metal"
+        ]
       }
     ],
     "tags": [
@@ -3417,6 +3424,22 @@
     ],
     "tags": [
       "Progressive Metal"
+    ]
+  },
+  {
+    "normalizedName": "perdominum",
+    "displayName": "Per Dominum",
+    "albums": [
+      {
+        "name": "Skin Them",
+        "year": "2026",
+        "genres": [
+          "Melodic Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Melodic Death Metal"
     ]
   },
   {

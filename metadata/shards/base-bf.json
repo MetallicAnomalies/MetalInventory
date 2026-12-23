@@ -1698,6 +1698,13 @@
         "genres": [
           "Atmospheric Black Metal"
         ]
+      },
+      {
+        "name": "Despair of a Thousand Children",
+        "year": "2026",
+        "genres": [
+          "Atmospheric Black Metal"
+        ]
       }
     ],
     "tags": [
@@ -2949,6 +2956,22 @@
       {
         "name": "The Complex",
         "year": "2002",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
+    "normalizedName": "neron",
+    "displayName": "Neron",
+    "albums": [
+      {
+        "name": "Omnes Una Manet Nox",
+        "year": "2026",
         "genres": [
           "Black Metal"
         ]

@@ -742,6 +742,16 @@
           "Death Metal",
           "Folk, World, & Country"
         ]
+      },
+      {
+        "name": "Nine Lives Before the World Ends",
+        "year": "2027",
+        "genres": [
+          "Folk Metal",
+          "Thrash Metal",
+          "Power Metal",
+          "Melodic Death Metal"
+        ]
       }
     ],
     "tags": [
@@ -750,7 +760,8 @@
       "Melodic Death Metal",
       "Thrash Metal",
       "Folk, World, & Country",
-      "Black Metal"
+      "Black Metal",
+      "Power Metal"
     ]
   },
   {
@@ -2131,6 +2142,24 @@
     ],
     "tags": [
       "Thrash Metal"
+    ]
+  },
+  {
+    "normalizedName": "heathengod",
+    "displayName": "Heathen God",
+    "albums": [
+      {
+        "name": "Shadow Work",
+        "year": "2026",
+        "genres": [
+          "Blackened Metal",
+          "Melodic Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Blackened Metal",
+      "Melodic Death Metal"
     ]
   },
   {
@@ -3744,6 +3773,24 @@
       "Gothic Metal",
       "Pop Rock",
       "Symphonic Metal"
+    ]
+  },
+  {
+    "normalizedName": "sacredorigin",
+    "displayName": "Sacred Origin",
+    "albums": [
+      {
+        "name": "Hypnotizing Evil",
+        "year": "2026",
+        "genres": [
+          "Thrash Metal",
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Thrash Metal",
+      "Death Metal"
     ]
   },
   {

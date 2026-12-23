@@ -2239,6 +2239,22 @@
     ]
   },
   {
+    "normalizedName": "fellothrash",
+    "displayName": "Fellothrash",
+    "albums": [
+      {
+        "name": "Carabobo 1821",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "fungusinc",
     "displayName": "Fungus Inc.",
     "albums": [
@@ -4902,6 +4918,15 @@
           "Doom",
           "Stoner Metal"
         ]
+      },
+      {
+        "name": "A Hollow Prayer",
+        "year": "2027",
+        "genres": [
+          "Drone Doom Metal",
+          "Doom",
+          "Stoner Metal"
+        ]
       }
     ],
     "tags": [
@@ -5034,6 +5059,14 @@
       {
         "name": "Uendelig Begravelsesmarch",
         "year": "2025",
+        "genres": [
+          "Black Metal",
+          "Death Metal"
+        ]
+      },
+      {
+        "name": "Forever in the Moment of Death",
+        "year": "2027",
         "genres": [
           "Black Metal",
           "Death Metal"

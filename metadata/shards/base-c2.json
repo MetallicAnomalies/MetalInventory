@@ -1189,6 +1189,22 @@
     ]
   },
   {
+    "normalizedName": "deadeternity",
+    "displayName": "Dead Eternity",
+    "albums": [
+      {
+        "name": "Stolen from Your Soul",
+        "year": "2026",
+        "genres": [
+          "Melodic Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Melodic Death Metal"
+    ]
+  },
+  {
     "normalizedName": "debackliner",
     "displayName": "Debackliner",
     "origin": "FR",
@@ -5378,6 +5394,13 @@
       {
         "name": "We Don't Need Kings",
         "year": "2026",
+        "genres": [
+          "Power Metal"
+        ]
+      },
+      {
+        "name": "Divide and Conquer",
+        "year": "2027",
         "genres": [
           "Power Metal"
         ]

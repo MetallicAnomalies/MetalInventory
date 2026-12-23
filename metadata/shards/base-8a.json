@@ -2089,6 +2089,22 @@
     ]
   },
   {
+    "normalizedName": "haldoklocsillagok",
+    "displayName": "Haldokló Csillagok",
+    "albums": [
+      {
+        "name": "Örök tél",
+        "year": "2026",
+        "genres": [
+          "Raw Atmospheric Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Raw Atmospheric Black Metal"
+    ]
+  },
+  {
     "normalizedName": "hogmeetsfrog",
     "displayName": "Hog Meets Frog",
     "origin": "DE",
@@ -4120,6 +4136,22 @@
     "tags": [
       "Death Metal",
       "Thrash Metal"
+    ]
+  },
+  {
+    "normalizedName": "spacelust",
+    "displayName": "Spacelust",
+    "albums": [
+      {
+        "name": "Avoidance Paradox",
+        "year": "2026",
+        "genres": [
+          "Melodic Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Melodic Death Metal"
     ]
   },
   {

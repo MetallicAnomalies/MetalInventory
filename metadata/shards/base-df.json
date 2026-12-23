@@ -675,12 +675,22 @@
           "Power Metal",
           "Progressive Metal"
         ]
+      },
+      {
+        "name": "My Name Is Doom (The Doctor Is In)",
+        "year": "2026",
+        "genres": [
+          "Heavy Rock",
+          "Power Metal, Hard Rock"
+        ]
       }
     ],
     "tags": [
       "Heavy Metal",
       "Power Metal",
-      "Progressive Metal"
+      "Progressive Metal",
+      "Heavy Rock",
+      "Power Metal, Hard Rock"
     ]
   },
   {

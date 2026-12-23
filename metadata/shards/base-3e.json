@@ -349,6 +349,14 @@
           "Heavy Metal",
           "Shred"
         ]
+      },
+      {
+        "name": "The Glass Tide",
+        "year": "2026",
+        "genres": [
+          "Heavy Metal",
+          "Shred"
+        ]
       }
     ],
     "tags": [
@@ -1568,6 +1576,22 @@
       "Hard Rock",
       "Pop",
       "Symphonic Metal"
+    ]
+  },
+  {
+    "normalizedName": "forgettingtears",
+    "displayName": "Forgetting Tears",
+    "albums": [
+      {
+        "name": "Without Me",
+        "year": "2026",
+        "genres": [
+          "Depressive Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Depressive Black Metal"
     ]
   },
   {
@@ -3022,6 +3046,26 @@
       }
     ],
     "tags": []
+  },
+  {
+    "normalizedName": "monestrel",
+    "displayName": "Monestrel",
+    "albums": [
+      {
+        "name": "La grande Nuit des terres closes",
+        "year": "2026",
+        "genres": [
+          "Raw Metal",
+          "Atmospheric Black Metal",
+          "Ambient"
+        ]
+      }
+    ],
+    "tags": [
+      "Raw Metal",
+      "Atmospheric Black Metal",
+      "Ambient"
+    ]
   },
   {
     "normalizedName": "morphosisirl",

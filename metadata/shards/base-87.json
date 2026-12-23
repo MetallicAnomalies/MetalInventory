@@ -398,6 +398,22 @@
     ]
   },
   {
+    "normalizedName": "askawardog",
+    "displayName": "Askawardog",
+    "albums": [
+      {
+        "name": "Askawardog",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "atlaslosinggrip",
     "displayName": "Atlas Losing Grip",
     "origin": "BE",
@@ -4587,6 +4603,13 @@
       {
         "name": "We Are Shadows",
         "year": "2025",
+        "genres": [
+          "Melodic Death Metal"
+        ]
+      },
+      {
+        "name": "The Sum of Us",
+        "year": "2027",
         "genres": [
           "Melodic Death Metal"
         ]

@@ -2188,6 +2188,22 @@
     ]
   },
   {
+    "normalizedName": "grimnoire",
+    "displayName": "Grim Noire",
+    "albums": [
+      {
+        "name": "The Everfog",
+        "year": "2026",
+        "genres": [
+          "Symphonic Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Symphonic Black Metal"
+    ]
+  },
+  {
     "normalizedName": "gurthang",
     "displayName": "Gurthang",
     "albums": [
@@ -5485,6 +5501,24 @@
     ],
     "tags": [
       "Black Metal"
+    ]
+  },
+  {
+    "normalizedName": "vomitousdischarge",
+    "displayName": "Vomitous Discharge",
+    "albums": [
+      {
+        "name": "Panzergrind",
+        "year": "2026",
+        "genres": [
+          "Goregrind",
+          "Grindcore"
+        ]
+      }
+    ],
+    "tags": [
+      "Goregrind",
+      "Grindcore"
     ]
   },
   {

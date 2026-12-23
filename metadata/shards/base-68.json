@@ -1501,10 +1501,20 @@
         "genres": [
           "Brutal Death Metal"
         ]
+      },
+      {
+        "name": "Despedazados por odio",
+        "year": "2026",
+        "genres": [
+          "Death Metal",
+          "Thrash Metal"
+        ]
       }
     ],
     "tags": [
-      "Brutal Death Metal"
+      "Brutal Death Metal",
+      "Death Metal",
+      "Thrash Metal"
     ]
   },
   {
@@ -2574,9 +2584,20 @@
         "name": "Exsanguination EP",
         "year": "2027",
         "genres": []
+      },
+      {
+        "name": "Exsanguination",
+        "year": "2027",
+        "genres": [
+          "Atmospheric Metal",
+          "Blackened Death Metal"
+        ]
       }
     ],
-    "tags": []
+    "tags": [
+      "Atmospheric Metal",
+      "Blackened Death Metal"
+    ]
   },
   {
     "normalizedName": "imagesofviolence",
@@ -4723,6 +4744,11 @@
     "albums": [
       {
         "name": "All Knives Matter",
+        "year": "2026",
+        "genres": []
+      },
+      {
+        "name": "Hasspoetrie",
         "year": "2026",
         "genres": []
       }

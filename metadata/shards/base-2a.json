@@ -566,6 +566,24 @@
     ]
   },
   {
+    "normalizedName": "bitterexistence",
+    "displayName": "Bitter Existence",
+    "albums": [
+      {
+        "name": "A Bitter Christmas",
+        "year": "2026",
+        "genres": [
+          "Doom",
+          "Sludge Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Doom",
+      "Sludge Metal"
+    ]
+  },
+  {
     "normalizedName": "blackbilefin",
     "displayName": "Black Bile (Fin)",
     "albums": [
@@ -2968,6 +2986,24 @@
     ],
     "tags": [
       "Heavy Metal"
+    ]
+  },
+  {
+    "normalizedName": "mezel",
+    "displayName": "Mezel",
+    "albums": [
+      {
+        "name": "Limina",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal",
+      "Death Metal"
     ]
   },
   {

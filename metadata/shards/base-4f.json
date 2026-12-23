@@ -1929,6 +1929,22 @@
     ]
   },
   {
+    "normalizedName": "grimnir",
+    "displayName": "Grimnir",
+    "albums": [
+      {
+        "name": "По воле норн",
+        "year": "2026",
+        "genres": [
+          "Pagan Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Pagan Metal"
+    ]
+  },
+  {
     "normalizedName": "heavenblast",
     "displayName": "Heavenblast",
     "albums": [
@@ -2021,10 +2037,20 @@
         "genres": [
           "Melodic Black Metal"
         ]
+      },
+      {
+        "name": "Damned",
+        "year": "2026",
+        "genres": [
+          "Atmospheric Black Metal",
+          "Death Metal"
+        ]
       }
     ],
     "tags": [
-      "Melodic Black Metal"
+      "Melodic Black Metal",
+      "Atmospheric Black Metal",
+      "Death Metal"
     ]
   },
   {
@@ -3126,6 +3152,22 @@
     "tags": [
       "Melodic Death Metal",
       "Death Metal"
+    ]
+  },
+  {
+    "normalizedName": "nazgrim",
+    "displayName": "Nazgrim",
+    "albums": [
+      {
+        "name": "Empty Winter",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
     ]
   },
   {

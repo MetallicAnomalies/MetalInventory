@@ -3547,11 +3547,23 @@
           "Melodic Black Metal",
           "Doom Metal"
         ]
+      },
+      {
+        "name": "Quintessentia",
+        "year": "2026",
+        "genres": [
+          "Symphonic Black Metal",
+          "Gothic Metal",
+          "Folk Metal"
+        ]
       }
     ],
     "tags": [
       "Melodic Black Metal",
-      "Doom Metal"
+      "Doom Metal",
+      "Symphonic Black Metal",
+      "Gothic Metal",
+      "Folk Metal"
     ]
   },
   {
@@ -4814,6 +4826,22 @@
     ]
   },
   {
+    "normalizedName": "vanishingearth",
+    "displayName": "Vanishing Earth",
+    "albums": [
+      {
+        "name": "The Aimless",
+        "year": "2026",
+        "genres": [
+          "Post-Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Post-Metal"
+    ]
+  },
+  {
     "normalizedName": "visceracrown",
     "displayName": "Viscera Crown",
     "albums": [
@@ -4827,6 +4855,26 @@
     ],
     "tags": [
       "Brutal Death Metal"
+    ]
+  },
+  {
+    "normalizedName": "vomitonegro",
+    "displayName": "Vômito Negro",
+    "albums": [
+      {
+        "name": "Massacre Brutal",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Death Metal",
+          "Thrash Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal",
+      "Death Metal",
+      "Thrash Metal"
     ]
   },
   {

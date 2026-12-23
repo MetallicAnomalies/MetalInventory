@@ -901,6 +901,22 @@
     ]
   },
   {
+    "normalizedName": "degull",
+    "displayName": "Degüll",
+    "albums": [
+      {
+        "name": "Voces del desierto",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "dehumanizingitatrainworship",
     "displayName": "Dehumanizing Itatrain Worship",
     "origin": "CN",
@@ -4611,6 +4627,14 @@
     "albums": [
       {
         "name": "Chronicles VIII",
+        "year": "2026",
+        "genres": [
+          "Progressive Death Metal",
+          "Metalcore"
+        ]
+      },
+      {
+        "name": "Chronicles XI",
         "year": "2026",
         "genres": [
           "Progressive Death Metal",

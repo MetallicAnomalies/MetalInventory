@@ -476,6 +476,22 @@
           "Power Metal",
           "Thrash Metal"
         ]
+      },
+      {
+        "name": "Divadlo světa",
+        "year": "2026",
+        "genres": [
+          "Power Metal",
+          "Thrash Metal"
+        ]
+      },
+      {
+        "name": "Traktoristka",
+        "year": "2026",
+        "genres": [
+          "Power Metal",
+          "Thrash Metal"
+        ]
       }
     ],
     "tags": [
@@ -3627,6 +3643,24 @@
     ]
   },
   {
+    "normalizedName": "reemboweled",
+    "displayName": "Reemboweled",
+    "albums": [
+      {
+        "name": "Demo 2026",
+        "year": "2026",
+        "genres": [
+          "Death Metal",
+          "Doom Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Death Metal",
+      "Doom Metal"
+    ]
+  },
+  {
     "normalizedName": "rimruna",
     "displayName": "Rimruna",
     "albums": [
@@ -4721,6 +4755,22 @@
     ]
   },
   {
+    "normalizedName": "unhallowedcreation",
+    "displayName": "Unhallowed Creation",
+    "albums": [
+      {
+        "name": "Beneath the Veil of Sorrow",
+        "year": "2026",
+        "genres": [
+          "Melodic Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Melodic Death Metal"
+    ]
+  },
+  {
     "normalizedName": "vinterkult",
     "displayName": "Vinterkult",
     "albums": [
@@ -4835,6 +4885,24 @@
     ],
     "tags": [
       "Atmospheric Black Metal"
+    ]
+  },
+  {
+    "normalizedName": "wolfdernacht",
+    "displayName": "Wolfdernacht",
+    "albums": [
+      {
+        "name": "Katekhon",
+        "year": "2026",
+        "genres": [
+          "Raw Metal",
+          "Experimental Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Raw Metal",
+      "Experimental Black Metal"
     ]
   },
   {

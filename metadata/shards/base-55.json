@@ -2066,6 +2066,26 @@
     ]
   },
   {
+    "normalizedName": "hellukubrathor",
+    "displayName": "Hellukubrathor",
+    "albums": [
+      {
+        "name": "Hellukubrathor",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Death Metal",
+          "Doom Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal",
+      "Death Metal",
+      "Doom Metal"
+    ]
+  },
+  {
     "normalizedName": "hexagonalsoul",
     "displayName": "Hexagonal Soul",
     "origin": "GR",
@@ -3664,11 +3684,21 @@
           "Black Metal",
           "Thrash Metal"
         ]
+      },
+      {
+        "name": "Primordial Disobedience",
+        "year": "2027",
+        "genres": [
+          "Black Metal",
+          "Thrash Metal",
+          "Speed Metal"
+        ]
       }
     ],
     "tags": [
       "Black Metal",
-      "Thrash Metal"
+      "Thrash Metal",
+      "Speed Metal"
     ]
   },
   {
@@ -5127,6 +5157,22 @@
     ],
     "tags": [
       "Depressive Black Metal"
+    ]
+  },
+  {
+    "normalizedName": "willianamorim",
+    "displayName": "Willian Amorim",
+    "albums": [
+      {
+        "name": "Shadow Crown",
+        "year": "2026",
+        "genres": [
+          "Progressive Power Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Progressive Power Metal"
     ]
   },
   {

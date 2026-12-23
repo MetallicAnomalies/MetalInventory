@@ -4484,6 +4484,24 @@
     ]
   },
   {
+    "normalizedName": "warfeast",
+    "displayName": "Warfeast",
+    "albums": [
+      {
+        "name": "Decimating Devastation",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Thrash Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal",
+      "Thrash Metal"
+    ]
+  },
+  {
     "normalizedName": "wasteofspaceorchestra",
     "displayName": "Waste Of Space Orchestra",
     "albums": [
@@ -4556,13 +4574,22 @@
           "Progressive Metal",
           "Melodic Death Metal"
         ]
+      },
+      {
+        "name": "The Rolling of the Stones",
+        "year": "2026",
+        "genres": [
+          "Symphonic Progressive Metal",
+          "Folk Metal"
+        ]
       }
     ],
     "tags": [
       "Progressive Metal",
       "Symphonic Metal",
       "Folk Metal",
-      "Melodic Death Metal"
+      "Melodic Death Metal",
+      "Symphonic Progressive Metal"
     ]
   },
   {

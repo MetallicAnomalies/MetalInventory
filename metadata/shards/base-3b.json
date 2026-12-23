@@ -1473,6 +1473,22 @@
     ]
   },
   {
+    "normalizedName": "divineascent",
+    "displayName": "Divine Ascent",
+    "albums": [
+      {
+        "name": "Candlelight Lullabies",
+        "year": "2026",
+        "genres": [
+          "Melodic Heavy Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Melodic Heavy Metal"
+    ]
+  },
+  {
     "normalizedName": "djinnghul",
     "displayName": "Djinn-ghül",
     "albums": [
@@ -1895,6 +1911,22 @@
     ],
     "tags": [
       "Death Metal"
+    ]
+  },
+  {
+    "normalizedName": "fatalaggression",
+    "displayName": "Fatal Aggression",
+    "albums": [
+      {
+        "name": "Back in the Day Volume 2",
+        "year": "2026",
+        "genres": [
+          "Thrash Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Thrash Metal"
     ]
   },
   {
@@ -2351,6 +2383,26 @@
       }
     ],
     "tags": []
+  },
+  {
+    "normalizedName": "ianhighhill",
+    "displayName": "Ian Highhill",
+    "albums": [
+      {
+        "name": "Might of the Hammer",
+        "year": "2026",
+        "genres": [
+          "Heavy Metal",
+          "Doom Metal",
+          "Hard Rock"
+        ]
+      }
+    ],
+    "tags": [
+      "Heavy Metal",
+      "Doom Metal",
+      "Hard Rock"
+    ]
   },
   {
     "normalizedName": "ibaraki",
@@ -2835,6 +2887,22 @@
     ],
     "tags": [
       "Heavy Metal"
+    ]
+  },
+  {
+    "normalizedName": "kriv",
+    "displayName": "Kriv",
+    "albums": [
+      {
+        "name": "Мертворождение",
+        "year": "2026",
+        "genres": [
+          "Blackened Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Blackened Death Metal"
     ]
   },
   {

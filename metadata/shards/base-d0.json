@@ -1246,6 +1246,22 @@
     ]
   },
   {
+    "normalizedName": "durnhul",
+    "displayName": "Durnhul",
+    "albums": [
+      {
+        "name": "Vampiric Solitude",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "equinoxusa",
     "displayName": "Equinox (Usa)",
     "albums": [
@@ -4418,6 +4434,15 @@
     "albums": [
       {
         "name": "Cursed in eternity",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Death Metal",
+          "Doom Metal"
+        ]
+      },
+      {
+        "name": "Doxology of Putrefaction",
         "year": "2026",
         "genres": [
           "Black Metal",

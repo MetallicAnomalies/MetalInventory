@@ -860,6 +860,22 @@
     ]
   },
   {
+    "normalizedName": "crapula",
+    "displayName": "Crápula",
+    "albums": [
+      {
+        "name": "Muerte Negra (El Ritual en los Barrotes)",
+        "year": "2026",
+        "genres": [
+          "Thrash Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Thrash Metal"
+    ]
+  },
+  {
     "normalizedName": "crystalknight",
     "displayName": "Crystal Knight",
     "albums": [
@@ -3690,11 +3706,19 @@
           "Heavy Metal",
           "Power Metal"
         ]
+      },
+      {
+        "name": "Winter's Splendor",
+        "year": "2026",
+        "genres": [
+          "Symphonic Power Metal"
+        ]
       }
     ],
     "tags": [
       "Heavy Metal",
-      "Power Metal"
+      "Power Metal",
+      "Symphonic Power Metal"
     ]
   },
   {

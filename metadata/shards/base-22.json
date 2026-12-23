@@ -879,6 +879,24 @@
     ]
   },
   {
+    "normalizedName": "commonsense",
+    "displayName": "Common Sense",
+    "albums": [
+      {
+        "name": "Очищение",
+        "year": "2026",
+        "genres": [
+          "Brutal Death Metal",
+          "Hardcore"
+        ]
+      }
+    ],
+    "tags": [
+      "Brutal Death Metal",
+      "Hardcore"
+    ]
+  },
+  {
     "normalizedName": "concatenatus",
     "displayName": "Concatenatus",
     "albums": [
@@ -1034,6 +1052,24 @@
     "tags": [
       "Thrash Metal",
       "Power Metal"
+    ]
+  },
+  {
+    "normalizedName": "covanje",
+    "displayName": "Covanje",
+    "albums": [
+      {
+        "name": "Something Wicked",
+        "year": "2026",
+        "genres": [
+          "Melodic Doom Metal",
+          "Gothic Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Melodic Doom Metal",
+      "Gothic Metal"
     ]
   },
   {
@@ -2768,6 +2804,24 @@
     ],
     "tags": [
       "Melodic Death Metal"
+    ]
+  },
+  {
+    "normalizedName": "malombra",
+    "displayName": "Malombra",
+    "albums": [
+      {
+        "name": "Soffitta Macabra",
+        "year": "2026",
+        "genres": [
+          "Heavy Rock",
+          "Gothic Metal, Symphonic Progressive Rock"
+        ]
+      }
+    ],
+    "tags": [
+      "Heavy Rock",
+      "Gothic Metal, Symphonic Progressive Rock"
     ]
   },
   {

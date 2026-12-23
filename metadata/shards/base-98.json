@@ -4810,6 +4810,22 @@
     ]
   },
   {
+    "normalizedName": "varkas",
+    "displayName": "Varkas",
+    "albums": [
+      {
+        "name": "Mens du fortsatt er i live",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "waterland",
     "displayName": "Waterland",
     "albums": [
@@ -4946,6 +4962,13 @@
     "albums": [
       {
         "name": "Hungry Hollow",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      },
+      {
+        "name": "Hungry Hollow II",
         "year": "2026",
         "genres": [
           "Black Metal"

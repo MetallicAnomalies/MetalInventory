@@ -333,6 +333,22 @@
     ]
   },
   {
+    "normalizedName": "astyanax",
+    "displayName": "Astyanax",
+    "albums": [
+      {
+        "name": "Scatological Delicacy",
+        "year": "2027",
+        "genres": [
+          "Brutal Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Brutal Death Metal"
+    ]
+  },
+  {
     "normalizedName": "asymmetry",
     "displayName": "Asymmetry",
     "albums": [
@@ -2832,6 +2848,22 @@
     ]
   },
   {
+    "normalizedName": "livstrott",
+    "displayName": "Livstrött",
+    "albums": [
+      {
+        "name": "Obehagliga tankar",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "londongrammar",
     "displayName": "London Grammar",
     "origin": "GB",
@@ -2995,6 +3027,24 @@
     ],
     "tags": [
       "Atmospheric Black Metal"
+    ]
+  },
+  {
+    "normalizedName": "malform",
+    "displayName": "Mal Form",
+    "albums": [
+      {
+        "name": "Dragging Through Desolation",
+        "year": "2026",
+        "genres": [
+          "Groove Metal",
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Groove Metal",
+      "Death Metal"
     ]
   },
   {
@@ -3326,6 +3376,24 @@
       "Progressive Metal",
       "Progressive Rock",
       "Rock"
+    ]
+  },
+  {
+    "normalizedName": "nathreism",
+    "displayName": "Nathreism",
+    "albums": [
+      {
+        "name": "Вершника Леза",
+        "year": "2026",
+        "genres": [
+          "Pagan Metal",
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Pagan Metal",
+      "Black Metal"
     ]
   },
   {

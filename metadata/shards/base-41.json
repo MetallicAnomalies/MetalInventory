@@ -2227,6 +2227,22 @@
     ]
   },
   {
+    "normalizedName": "kogeru",
+    "displayName": "Kogeru",
+    "albums": [
+      {
+        "name": "Disintegration",
+        "year": "2026",
+        "genres": [
+          "Heavy Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Heavy Metal"
+    ]
+  },
+  {
     "normalizedName": "kralizec",
     "displayName": "Kralizec",
     "albums": [
@@ -2236,10 +2252,19 @@
         "genres": [
           "Death Metal"
         ]
+      },
+      {
+        "name": "Promo Cassette",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Death Metal"
+        ]
       }
     ],
     "tags": [
-      "Death Metal"
+      "Death Metal",
+      "Black Metal"
     ]
   },
   {
@@ -3459,6 +3484,14 @@
     "albums": [
       {
         "name": "Drowned",
+        "year": "2026",
+        "genres": [
+          "Slam Metal",
+          "Brutal Death Metal"
+        ]
+      },
+      {
+        "name": "The Ultimate Resurrected Divinity Yuletide Collection",
         "year": "2026",
         "genres": [
           "Slam Metal",

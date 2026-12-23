@@ -3756,6 +3756,22 @@
     ]
   },
   {
+    "normalizedName": "oldestsea",
+    "displayName": "Oldest Sea",
+    "albums": [
+      {
+        "name": "Walking in the Air",
+        "year": "2026",
+        "genres": [
+          "Atmospheric Funeral Doom Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Atmospheric Funeral Doom Metal"
+    ]
+  },
+  {
     "normalizedName": "omerkoren",
     "displayName": "Omer Koren",
     "origin": "US",
@@ -4051,6 +4067,24 @@
       "Industrial Metal",
       "Progressive Metal",
       "Technical Death Metal"
+    ]
+  },
+  {
+    "normalizedName": "pulkhan",
+    "displayName": "Pulkhan",
+    "albums": [
+      {
+        "name": "Beyond Gehinnom",
+        "year": "2027",
+        "genres": [
+          "Industrial Black Metal",
+          "Doom Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Industrial Black Metal",
+      "Doom Metal"
     ]
   },
   {

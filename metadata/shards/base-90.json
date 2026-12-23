@@ -704,6 +704,22 @@
     ]
   },
   {
+    "normalizedName": "aorticdissection",
+    "displayName": "Aortic Dissection",
+    "albums": [
+      {
+        "name": "Melted into a Puddle and Lapped Up by Dogs",
+        "year": "2026",
+        "genres": [
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Death Metal"
+    ]
+  },
+  {
     "normalizedName": "arts",
     "displayName": "Arts",
     "albums": [
@@ -4475,6 +4491,14 @@
       {
         "name": "1755",
         "year": "2022",
+        "genres": [
+          "Death Metal",
+          "Grindcore"
+        ]
+      },
+      {
+        "name": "Terrorismo doméstico",
+        "year": "2027",
         "genres": [
           "Death Metal",
           "Grindcore"
