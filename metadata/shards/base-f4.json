@@ -2107,6 +2107,22 @@
     ]
   },
   {
+    "normalizedName": "iamgod",
+    "displayName": "IamGod",
+    "albums": [
+      {
+        "name": "Allein",
+        "year": "2026",
+        "genres": [
+          "Doom Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Doom Metal"
+    ]
+  },
+  {
     "normalizedName": "idealusmaximus",
     "displayName": "Idealus Maximus",
     "albums": [
@@ -5845,6 +5861,13 @@
     "albums": [
       {
         "name": "Quiet Places",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      },
+      {
+        "name": "Rohmaterial",
         "year": "2026",
         "genres": [
           "Black Metal"

@@ -311,6 +311,22 @@
     ]
   },
   {
+    "normalizedName": "baalkoth",
+    "displayName": "Baalkoth",
+    "albums": [
+      {
+        "name": "Endstation",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "badin",
     "displayName": "Bad-in",
     "albums": [
@@ -759,6 +775,22 @@
     ],
     "tags": [
       "Black Metal"
+    ]
+  },
+  {
+    "normalizedName": "cadaverousstench",
+    "displayName": "Cadaverous Stench",
+    "albums": [
+      {
+        "name": "Reincarnation of Bloodlust",
+        "year": "2026",
+        "genres": [
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Death Metal"
     ]
   },
   {
@@ -3047,6 +3079,26 @@
     "tags": [
       "Thrash Metal",
       "Crossover"
+    ]
+  },
+  {
+    "normalizedName": "painseek",
+    "displayName": "Painseek",
+    "albums": [
+      {
+        "name": "Creation",
+        "year": "2026",
+        "genres": [
+          "Thrash Metal",
+          "Groove Metal",
+          "Hardcore"
+        ]
+      }
+    ],
+    "tags": [
+      "Thrash Metal",
+      "Groove Metal",
+      "Hardcore"
     ]
   },
   {

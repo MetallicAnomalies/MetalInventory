@@ -889,6 +889,22 @@
     "tags": []
   },
   {
+    "normalizedName": "cageyseetkaah",
+    "displayName": "Cageyseetkaah",
+    "albums": [
+      {
+        "name": "Жить в согласии",
+        "year": "2026",
+        "genres": [
+          "Avant-garde Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Avant-garde Metal"
+    ]
+  },
+  {
     "normalizedName": "carthage",
     "displayName": "Carthage",
     "origin": "GB",
@@ -1566,6 +1582,26 @@
     ],
     "tags": [
       "Progressive Rock"
+    ]
+  },
+  {
+    "normalizedName": "excruciation",
+    "displayName": "Excruciation",
+    "albums": [
+      {
+        "name": "Into Decay",
+        "year": "2026",
+        "genres": [
+          "Death Doom Metal",
+          "Doom",
+          "Thrash Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Death Doom Metal",
+      "Doom",
+      "Thrash Metal"
     ]
   },
   {

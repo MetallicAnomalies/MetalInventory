@@ -4090,6 +4090,22 @@
     ]
   },
   {
+    "normalizedName": "narssil",
+    "displayName": "Narssil",
+    "albums": [
+      {
+        "name": "Silence Foretells Blood",
+        "year": "2026",
+        "genres": [
+          "Atmospheric Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Atmospheric Black Metal"
+    ]
+  },
+  {
     "normalizedName": "narzissus",
     "displayName": "Narzissus",
     "albums": [
@@ -4610,10 +4626,18 @@
         "genres": [
           "Death Metal"
         ]
+      },
+      {
+        "name": "Raw Xmas",
+        "year": "2026",
+        "genres": [
+          "Goregrind"
+        ]
       }
     ],
     "tags": [
-      "Death Metal"
+      "Death Metal",
+      "Goregrind"
     ]
   },
   {

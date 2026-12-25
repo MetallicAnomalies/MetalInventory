@@ -1612,6 +1612,24 @@
     ]
   },
   {
+    "normalizedName": "ecpatia",
+    "displayName": "Ecpatia",
+    "albums": [
+      {
+        "name": "Master of Elegant Cruelty",
+        "year": "2026",
+        "genres": [
+          "Depressive Metal",
+          "Post-Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Depressive Metal",
+      "Post-Black Metal"
+    ]
+  },
+  {
     "normalizedName": "endo",
     "displayName": "Endo",
     "origin": "US",
@@ -2745,6 +2763,13 @@
       {
         "name": "No Fear To Persevere...",
         "year": "2018",
+        "genres": [
+          "Heavy Metal"
+        ]
+      },
+      {
+        "name": "Sunet Under Swansea",
+        "year": "2026",
         "genres": [
           "Heavy Metal"
         ]

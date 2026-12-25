@@ -2459,11 +2459,20 @@
           "Death Black Metal",
           "Black Metal"
         ]
+      },
+      {
+        "name": "Standing in the Ashes",
+        "year": "2026",
+        "genres": [
+          "Death Metal",
+          "Black Metal"
+        ]
       }
     ],
     "tags": [
       "Death Black Metal",
-      "Black Metal"
+      "Black Metal",
+      "Death Metal"
     ]
   },
   {
@@ -2867,6 +2876,11 @@
           "Nu Metal",
           "Alternative Metal"
         ]
+      },
+      {
+        "name": "Engage Chase Protocol",
+        "year": "2026",
+        "genres": []
       }
     ],
     "tags": [
@@ -3843,6 +3857,24 @@
       "Black Metal",
       "Viking Metal",
       "Unblack Metal",
+      "Death Metal"
+    ]
+  },
+  {
+    "normalizedName": "sleepinghollow",
+    "displayName": "Sleeping Hollow",
+    "albums": [
+      {
+        "name": "Us and Them",
+        "year": "2026",
+        "genres": [
+          "Thrash Metal",
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Thrash Metal",
       "Death Metal"
     ]
   },

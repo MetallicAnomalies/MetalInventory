@@ -2059,6 +2059,24 @@
     ]
   },
   {
+    "normalizedName": "entranas",
+    "displayName": "Entrañas",
+    "albums": [
+      {
+        "name": "Mutílalos! Mutílalos! Mutílalos!",
+        "year": "2026",
+        "genres": [
+          "Death Metal",
+          "Grindcore"
+        ]
+      }
+    ],
+    "tags": [
+      "Death Metal",
+      "Grindcore"
+    ]
+  },
+  {
     "normalizedName": "epistasis",
     "displayName": "Epistasis",
     "albums": [
@@ -4238,6 +4256,24 @@
     ]
   },
   {
+    "normalizedName": "pervurtum",
+    "displayName": "Pervurtum",
+    "albums": [
+      {
+        "name": "A Grave to Lie In",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Doom Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal",
+      "Doom Metal"
+    ]
+  },
+  {
     "normalizedName": "predatorylight",
     "displayName": "Predatory Light",
     "albums": [
@@ -4729,6 +4765,26 @@
     "tags": [
       "Black Metal",
       "Sludge Metal"
+    ]
+  },
+  {
+    "normalizedName": "septiccommunion",
+    "displayName": "Septic Communion",
+    "albums": [
+      {
+        "name": "Sepulchral Reign",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Death Metal",
+          "War Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal",
+      "Death Metal",
+      "War Metal"
     ]
   },
   {

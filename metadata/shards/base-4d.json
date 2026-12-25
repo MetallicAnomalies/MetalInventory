@@ -2252,6 +2252,24 @@
     ]
   },
   {
+    "normalizedName": "fredrikjordanius",
+    "displayName": "Fredrik Jordanius",
+    "albums": [
+      {
+        "name": "Travelers",
+        "year": "2026",
+        "genres": [
+          "Progressive Metal",
+          "Rock"
+        ]
+      }
+    ],
+    "tags": [
+      "Progressive Metal",
+      "Rock"
+    ]
+  },
+  {
     "normalizedName": "freitod",
     "displayName": "Freitod",
     "albums": [
@@ -5597,6 +5615,22 @@
     ],
     "tags": [
       "Black Metal",
+      "Death Metal"
+    ]
+  },
+  {
+    "normalizedName": "uran",
+    "displayName": "Urán",
+    "albums": [
+      {
+        "name": "26041986",
+        "year": "2026",
+        "genres": [
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
       "Death Metal"
     ]
   },

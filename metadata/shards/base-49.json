@@ -5211,5 +5211,23 @@
       "Death Metal"
     ],
     "origin": "RU"
+  },
+  {
+    "normalizedName": "яблоня",
+    "displayName": "Яблоня",
+    "albums": [
+      {
+        "name": "Страда",
+        "year": "2026",
+        "genres": [
+          "Atmospheric Metal",
+          "Post-Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Atmospheric Metal",
+      "Post-Black Metal"
+    ]
   }
 ]

@@ -295,6 +295,24 @@
     ]
   },
   {
+    "normalizedName": "aorta",
+    "displayName": "Aorta",
+    "albums": [
+      {
+        "name": "What Makes Us the Same",
+        "year": "2026",
+        "genres": [
+          "Sludge Post-Metal",
+          "Post-Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Sludge Post-Metal",
+      "Post-Metal"
+    ]
+  },
+  {
     "normalizedName": "aphyxion",
     "displayName": "Aphyxion",
     "origin": "DK",
@@ -1006,6 +1024,14 @@
           "Slam Metal",
           "Brutal Death Metal"
         ]
+      },
+      {
+        "name": "Thou Didst Leave Thy Throne",
+        "year": "2026",
+        "genres": [
+          "Slam Metal",
+          "Brutal Death Metal"
+        ]
       }
     ],
     "tags": [
@@ -1698,6 +1724,22 @@
     ]
   },
   {
+    "normalizedName": "funeralescort",
+    "displayName": "Funeral Escort",
+    "albums": [
+      {
+        "name": "Possessed by the Nebula",
+        "year": "2026",
+        "genres": [
+          "Raw Black Metal, Dungeon Synth"
+        ]
+      }
+    ],
+    "tags": [
+      "Raw Black Metal, Dungeon Synth"
+    ]
+  },
+  {
     "normalizedName": "gem",
     "displayName": "Gem",
     "origin": "IT",
@@ -2262,6 +2304,24 @@
     ],
     "tags": [
       "Death Metal"
+    ]
+  },
+  {
+    "normalizedName": "ithilra",
+    "displayName": "Ithilrå",
+    "albums": [
+      {
+        "name": "The Hermit",
+        "year": "2026",
+        "genres": [
+          "Atmospheric Metal",
+          "Raw Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Atmospheric Metal",
+      "Raw Black Metal"
     ]
   },
   {

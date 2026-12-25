@@ -355,6 +355,26 @@
     ]
   },
   {
+    "normalizedName": "bolvættir",
+    "displayName": "Bölvættir",
+    "albums": [
+      {
+        "name": "Básúnurnar Sjö",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Death Metal",
+          "War Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal",
+      "Death Metal",
+      "War Metal"
+    ]
+  },
+  {
     "normalizedName": "breakingthrough",
     "displayName": "Breaking Through",
     "origin": "US",
@@ -3470,6 +3490,13 @@
       },
       {
         "name": "False Prophet and Unending Suffering of the Human Nature",
+        "year": "2026",
+        "genres": [
+          "Raw Black Metal"
+        ]
+      },
+      {
+        "name": "False Prophets",
         "year": "2026",
         "genres": [
           "Raw Black Metal"

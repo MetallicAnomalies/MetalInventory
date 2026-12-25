@@ -200,13 +200,24 @@
         "genres": [
           "Gothic Metal"
         ]
+      },
+      {
+        "name": "Chapter V",
+        "year": "2026",
+        "genres": [
+          "Gothic Doom Metal",
+          "Doom",
+          "Death Metal"
+        ]
       }
     ],
     "tags": [
       "Gothic Doom Metal",
       "Gothic Metal",
       "Doom Metal",
-      "Funeral Doom Metal"
+      "Funeral Doom Metal",
+      "Doom",
+      "Death Metal"
     ]
   },
   {

@@ -2823,6 +2823,14 @@
           "Dungeon Synth, Ambient",
           "Black Metal"
         ]
+      },
+      {
+        "name": "Sede Eterna",
+        "year": "2026",
+        "genres": [
+          "Dungeon Synth, Ambient",
+          "Black Metal"
+        ]
       }
     ],
     "tags": [
@@ -3678,10 +3686,37 @@
         "genres": [
           "Heavy Metal"
         ]
+      },
+      {
+        "name": "Live from the Hades",
+        "year": "2026",
+        "genres": [
+          "Heavy Metal"
+        ]
       }
     ],
     "tags": [
       "Heavy Metal"
+    ]
+  },
+  {
+    "normalizedName": "operationgomorrah",
+    "displayName": "Operation Gomorrah",
+    "albums": [
+      {
+        "name": "Pleasurable Mutilations on the Battlefield",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Death Metal",
+          "War Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal",
+      "Death Metal",
+      "War Metal"
     ]
   },
   {

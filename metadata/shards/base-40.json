@@ -1885,6 +1885,22 @@
     ]
   },
   {
+    "normalizedName": "faeceseruption",
+    "displayName": "Faeces Eruption",
+    "albums": [
+      {
+        "name": "Key Elements of Torture / Parasite",
+        "year": "2027",
+        "genres": [
+          "Goregrind"
+        ]
+      }
+    ],
+    "tags": [
+      "Goregrind"
+    ]
+  },
+  {
     "normalizedName": "failureanthem",
     "displayName": "Failure Anthem",
     "origin": "JP",
@@ -4821,11 +4837,23 @@
           "Speed Metal",
           "Thrash Metal"
         ]
+      },
+      {
+        "name": "A Legacy of Hate",
+        "year": "2026",
+        "genres": [
+          "Death Metal",
+          "Black Metal",
+          "Doom Metal"
+        ]
       }
     ],
     "tags": [
       "Speed Metal",
-      "Thrash Metal"
+      "Thrash Metal",
+      "Death Metal",
+      "Black Metal",
+      "Doom Metal"
     ]
   },
   {

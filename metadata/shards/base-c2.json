@@ -4500,11 +4500,22 @@
           "Death Metal",
           "Thrash Metal"
         ]
+      },
+      {
+        "name": "Neoteric Collapse",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Death Metal",
+          "War Metal"
+        ]
       }
     ],
     "tags": [
       "Death Metal",
-      "Thrash Metal"
+      "Thrash Metal",
+      "Black Metal",
+      "War Metal"
     ]
   },
   {

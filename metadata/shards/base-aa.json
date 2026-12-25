@@ -2731,6 +2731,22 @@
     ]
   },
   {
+    "normalizedName": "karcynir",
+    "displayName": "Karcynir",
+    "albums": [
+      {
+        "name": "Entombed",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "kinobe",
     "displayName": "Kinobe",
     "origin": "GB",
@@ -3752,6 +3768,22 @@
     ],
     "tags": [
       "Melodic Heavy Metal"
+    ]
+  },
+  {
+    "normalizedName": "rhinos",
+    "displayName": "Rhinos",
+    "albums": [
+      {
+        "name": "Wolves",
+        "year": "2026",
+        "genres": [
+          "Raw Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Raw Black Metal"
     ]
   },
   {
