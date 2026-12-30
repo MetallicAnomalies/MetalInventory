@@ -1018,6 +1018,14 @@
           "Depressive Black Metal",
           "Post-Punk"
         ]
+      },
+      {
+        "name": "Empty Room",
+        "year": "2026",
+        "genres": [
+          "Depressive Black Metal",
+          "Post-Punk"
+        ]
       }
     ],
     "tags": [
@@ -3177,6 +3185,22 @@
     ],
     "tags": [
       "Melodic Death Metal"
+    ]
+  },
+  {
+    "normalizedName": "mørknet",
+    "displayName": "Mørknet",
+    "albums": [
+      {
+        "name": "Blitzkrieg",
+        "year": "2026",
+        "genres": [
+          "Black Metal, Ambient"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal, Ambient"
     ]
   },
   {

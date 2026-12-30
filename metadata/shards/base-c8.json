@@ -339,6 +339,22 @@
     "tags": []
   },
   {
+    "normalizedName": "azygos",
+    "displayName": "Azygos",
+    "albums": [
+      {
+        "name": "Revelation of Dominion",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "baneofbedlam",
     "displayName": "Bane of Bedlam",
     "origin": "AU",
@@ -948,6 +964,22 @@
     ],
     "tags": [
       "Post-Hardcore"
+    ]
+  },
+  {
+    "normalizedName": "decapitatehatred",
+    "displayName": "Decapitate Hatred",
+    "albums": [
+      {
+        "name": "Pseudocracy",
+        "year": "2026",
+        "genres": [
+          "Brutal Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Brutal Death Metal"
     ]
   },
   {

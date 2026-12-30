@@ -322,12 +322,21 @@
           "Progressive Metal",
           "Metalcore"
         ]
+      },
+      {
+        "name": "Armageddon",
+        "year": "2026",
+        "genres": [
+          "Progressive Thrash Metal",
+          "Metalcore"
+        ]
       }
     ],
     "tags": [
       "Thrash Metal",
       "Progressive Metal",
-      "Metalcore"
+      "Metalcore",
+      "Progressive Thrash Metal"
     ]
   },
   {
@@ -897,6 +906,13 @@
     "albums": [
       {
         "name": "Prophecies of the Dark Past",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      },
+      {
+        "name": "Black Sorcery Unveiled",
         "year": "2026",
         "genres": [
           "Black Metal"
@@ -2479,6 +2495,24 @@
     ],
     "tags": [
       "Black Metal"
+    ]
+  },
+  {
+    "normalizedName": "kosir",
+    "displayName": "Kosir",
+    "albums": [
+      {
+        "name": "Sinovi Sunca",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Viking Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal",
+      "Viking Metal"
     ]
   },
   {

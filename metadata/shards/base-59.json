@@ -651,6 +651,22 @@
     ]
   },
   {
+    "normalizedName": "cefa",
+    "displayName": "C.E.F.A",
+    "albums": [
+      {
+        "name": "Questions",
+        "year": "2026",
+        "genres": [
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Death Metal"
+    ]
+  },
+  {
     "normalizedName": "chotza",
     "displayName": "Chotzä",
     "albums": [
@@ -1973,6 +1989,22 @@
     ],
     "tags": [
       "Power Metal"
+    ]
+  },
+  {
+    "normalizedName": "geistazika",
+    "displayName": "Geistaz'ika",
+    "albums": [
+      {
+        "name": "Om gengangeren og dennes uvæsen",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
     ]
   },
   {

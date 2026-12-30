@@ -2510,11 +2510,26 @@
           "Atmospheric Black Metal",
           "Blackgaze"
         ]
+      },
+      {
+        "name": "Svärta 1864",
+        "year": "2027",
+        "genres": [
+          "Atmospheric Black Metal",
+          "Post-Rock Shoegaze",
+          "Shoegaze",
+          "Atmospheric Doom Metal",
+          "Black Metal"
+        ]
       }
     ],
     "tags": [
       "Atmospheric Black Metal",
-      "Blackgaze"
+      "Blackgaze",
+      "Post-Rock Shoegaze",
+      "Shoegaze",
+      "Atmospheric Doom Metal",
+      "Black Metal"
     ]
   },
   {
@@ -3305,6 +3320,22 @@
       }
     ],
     "tags": []
+  },
+  {
+    "normalizedName": "predel",
+    "displayName": "Predel",
+    "albums": [
+      {
+        "name": "Legacy",
+        "year": "2026",
+        "genres": [
+          "Post-Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Post-Metal"
+    ]
   },
   {
     "normalizedName": "profaneburial",

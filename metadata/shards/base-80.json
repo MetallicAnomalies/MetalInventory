@@ -684,11 +684,21 @@
           "Heavy Metal",
           "Power Metal"
         ]
+      },
+      {
+        "name": "Electric Knights",
+        "year": "2027",
+        "genres": [
+          "Heavy Rock",
+          "Power Metal, Hard Rock"
+        ]
       }
     ],
     "tags": [
       "Heavy Metal",
-      "Power Metal"
+      "Power Metal",
+      "Heavy Rock",
+      "Power Metal, Hard Rock"
     ]
   },
   {
@@ -1371,6 +1381,22 @@
     ]
   },
   {
+    "normalizedName": "demoralizing",
+    "displayName": "Demoralizing",
+    "albums": [
+      {
+        "name": "Transcending in Silent Suffering",
+        "year": "2026",
+        "genres": [
+          "Brutal Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Brutal Death Metal"
+    ]
+  },
+  {
     "normalizedName": "devouringstar",
     "displayName": "Devouring Star",
     "albums": [
@@ -1418,6 +1444,22 @@
       {
         "name": "The Celestial Macrocosmic Scale And The Shimmering Path Of The Supreme Regulator",
         "year": "2022",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
+    "normalizedName": "dimholjd",
+    "displayName": "Dimhöljd",
+    "albums": [
+      {
+        "name": "In Pruinam Hiemis",
+        "year": "2026",
         "genres": [
           "Black Metal"
         ]
@@ -3684,6 +3726,22 @@
     ],
     "tags": [
       "Heavy Metal"
+    ]
+  },
+  {
+    "normalizedName": "sacrificialofuriel",
+    "displayName": "Sacrificial of Uriel",
+    "albums": [
+      {
+        "name": "Antichrist's Eve",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
     ]
   },
   {

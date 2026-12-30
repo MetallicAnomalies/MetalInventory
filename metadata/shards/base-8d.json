@@ -46,6 +46,22 @@
     ]
   },
   {
+    "normalizedName": "admiralbrowning",
+    "displayName": "Admiral Browning",
+    "albums": [
+      {
+        "name": "Six Days in Atlantis",
+        "year": "2026",
+        "genres": [
+          "Stoner Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Stoner Metal"
+    ]
+  },
+  {
     "normalizedName": "agressor",
     "displayName": "Agressor",
     "albums": [
@@ -425,6 +441,32 @@
     ],
     "tags": [
       "Death Metal"
+    ]
+  },
+  {
+    "normalizedName": "chateausepulcret",
+    "displayName": "Chateau Sepulcret",
+    "albums": [
+      {
+        "name": "Manor of the Howling Silnece",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Dungeon Synth"
+        ]
+      },
+      {
+        "name": "Beauty and Horror",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Dungeon Synth"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal",
+      "Dungeon Synth"
     ]
   },
   {
@@ -2429,6 +2471,24 @@
     ],
     "tags": [
       "Death Metal"
+    ]
+  },
+  {
+    "normalizedName": "nordelf",
+    "displayName": "Nordelf",
+    "albums": [
+      {
+        "name": "Visions from the Past",
+        "year": "2026",
+        "genres": [
+          "Melodic Death Metal",
+          "Progressive Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Melodic Death Metal",
+      "Progressive Metal"
     ]
   },
   {

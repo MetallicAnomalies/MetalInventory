@@ -1772,6 +1772,24 @@
     ]
   },
   {
+    "normalizedName": "eldvind",
+    "displayName": "Eldvind",
+    "albums": [
+      {
+        "name": "My Kingdom Come",
+        "year": "2026",
+        "genres": [
+          "Melodic Black Metal",
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Melodic Black Metal",
+      "Death Metal"
+    ]
+  },
+  {
     "normalizedName": "eluvian",
     "displayName": "Eluvian",
     "albums": [
@@ -4871,6 +4889,15 @@
           "Death Metal",
           "Black Metal"
         ]
+      },
+      {
+        "name": "SBP IV",
+        "year": "2026",
+        "genres": [
+          "Goregrind",
+          "Death Metal",
+          "Black Metal"
+        ]
       }
     ],
     "tags": [
@@ -5637,6 +5664,14 @@
         "genres": [
           "Hard Rock",
           "Heavy Metal"
+        ]
+      },
+      {
+        "name": "Behind the Scenes",
+        "year": "2027",
+        "genres": [
+          "Heavy Metal",
+          "Hard Rock"
         ]
       }
     ],

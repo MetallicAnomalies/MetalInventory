@@ -1775,6 +1775,22 @@
     ]
   },
   {
+    "normalizedName": "engelblut",
+    "displayName": "Engelblut",
+    "albums": [
+      {
+        "name": "Conspiracy Against Peace",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "enigmatik",
     "displayName": "Enigmatik",
     "albums": [
@@ -1933,6 +1949,13 @@
     "albums": [
       {
         "name": "Nobody Will Care Until I'm Gone",
+        "year": "2026",
+        "genres": [
+          "Depressive Black Metal"
+        ]
+      },
+      {
+        "name": "Decay. Isolation. Decay.",
         "year": "2026",
         "genres": [
           "Depressive Black Metal"
@@ -3060,6 +3083,22 @@
       "House",
       "Electronic",
       "UK Garage"
+    ]
+  },
+  {
+    "normalizedName": "keysof1000spirits",
+    "displayName": "Keys of 1000 Spirits",
+    "albums": [
+      {
+        "name": "Valleys Under the Bloodstained Moon",
+        "year": "2026",
+        "genres": [
+          "Raw Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Raw Black Metal"
     ]
   },
   {
@@ -4545,6 +4584,22 @@
       }
     ],
     "tags": []
+  },
+  {
+    "normalizedName": "skullpile",
+    "displayName": "Skullpile",
+    "albums": [
+      {
+        "name": "Skullpile",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
   },
   {
     "normalizedName": "snakeskin",

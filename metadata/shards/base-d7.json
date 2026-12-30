@@ -186,6 +186,13 @@
         "genres": [
           "Atmospheric Black Metal"
         ]
+      },
+      {
+        "name": "Arvo / Birke",
+        "year": "2026",
+        "genres": [
+          "Atmospheric Black Metal"
+        ]
       }
     ],
     "tags": [
@@ -3336,6 +3343,24 @@
     "tags": [
       "Raw Black Metal",
       "Funeral Doom Metal"
+    ]
+  },
+  {
+    "normalizedName": "rabies",
+    "displayName": "Rabies",
+    "albums": [
+      {
+        "name": "Eater of Rabies",
+        "year": "2026",
+        "genres": [
+          "Brutal Death Metal",
+          "Goregrind"
+        ]
+      }
+    ],
+    "tags": [
+      "Brutal Death Metal",
+      "Goregrind"
     ]
   },
   {

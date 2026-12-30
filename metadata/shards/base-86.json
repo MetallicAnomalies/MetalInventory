@@ -731,6 +731,24 @@
     ]
   },
   {
+    "normalizedName": "cartomancer",
+    "displayName": "Cartomancer",
+    "albums": [
+      {
+        "name": "Weight",
+        "year": "2026",
+        "genres": [
+          "Drone Metal",
+          "Doom Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Drone Metal",
+      "Doom Metal"
+    ]
+  },
+  {
     "normalizedName": "carved",
     "displayName": "Carved",
     "albums": [
@@ -4150,6 +4168,24 @@
       }
     ],
     "tags": [
+      "Thrash Metal"
+    ]
+  },
+  {
+    "normalizedName": "thrillogy",
+    "displayName": "Thrillogy",
+    "albums": [
+      {
+        "name": "Aftermath",
+        "year": "2026",
+        "genres": [
+          "Groove Metal",
+          "Thrash Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Groove Metal",
       "Thrash Metal"
     ]
   },

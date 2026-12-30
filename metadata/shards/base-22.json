@@ -476,6 +476,16 @@
           "Doom Metal",
           "Rock"
         ]
+      },
+      {
+        "name": "Mirror Is a Window",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Experimental Black Metal",
+          "Doom Metal",
+          "Rock"
+        ]
       }
     ],
     "tags": [
@@ -2804,6 +2814,22 @@
       }
     ],
     "tags": []
+  },
+  {
+    "normalizedName": "lydiga",
+    "displayName": "Lydiga",
+    "albums": [
+      {
+        "name": "Blood over the Corrupt Empire",
+        "year": "2026",
+        "genres": [
+          "Raw Atmospheric Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Raw Atmospheric Black Metal"
+    ]
   },
   {
     "normalizedName": "majesties",

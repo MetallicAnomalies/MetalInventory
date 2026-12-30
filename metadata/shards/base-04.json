@@ -3575,6 +3575,24 @@
     ]
   },
   {
+    "normalizedName": "sacrificialterror",
+    "displayName": "Sacrificial Terror",
+    "albums": [
+      {
+        "name": "Unholy Rehearsal",
+        "year": "2027",
+        "genres": [
+          "Black Metal",
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal",
+      "Death Metal"
+    ]
+  },
+  {
     "normalizedName": "sapata",
     "displayName": "Sapata",
     "albums": [
@@ -4782,6 +4800,14 @@
       },
       {
         "name": "Souleater",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Deathcore"
+        ]
+      },
+      {
+        "name": "Skin",
         "year": "2026",
         "genres": [
           "Black Metal",

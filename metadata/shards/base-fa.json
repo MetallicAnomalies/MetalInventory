@@ -1529,6 +1529,24 @@
     ]
   },
   {
+    "normalizedName": "enemyawake",
+    "displayName": "Enemy Awake",
+    "albums": [
+      {
+        "name": "Come to the Fight",
+        "year": "2026",
+        "genres": [
+          "Melodic Death Metal",
+          "Thrash Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Melodic Death Metal",
+      "Thrash Metal"
+    ]
+  },
+  {
     "normalizedName": "entombed",
     "displayName": "Entombed",
     "origin": "SE",
@@ -5530,11 +5548,19 @@
           "Raw Black Metal",
           "Phonk"
         ]
+      },
+      {
+        "name": "Beneath the Moonspell of the Moonlit Garden",
+        "year": "2026",
+        "genres": [
+          "Raw Black Metal, Phonk"
+        ]
       }
     ],
     "tags": [
       "Raw Black Metal",
-      "Phonk"
+      "Phonk",
+      "Raw Black Metal, Phonk"
     ]
   },
   {

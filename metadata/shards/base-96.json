@@ -788,6 +788,22 @@
     ]
   },
   {
+    "normalizedName": "autumnthedeathmetalunicorn",
+    "displayName": "Autumn the Death Metal Unicorn",
+    "albums": [
+      {
+        "name": "Remnant",
+        "year": "2026",
+        "genres": [
+          "Melodic Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Melodic Death Metal"
+    ]
+  },
+  {
     "normalizedName": "barbatos",
     "displayName": "Barbatos",
     "albums": [
@@ -1150,6 +1166,24 @@
     ]
   },
   {
+    "normalizedName": "blitzkaiser",
+    "displayName": "Blitzkaiser",
+    "albums": [
+      {
+        "name": "Raised by the Trench",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Melodic Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal",
+      "Melodic Death Metal"
+    ]
+  },
+  {
     "normalizedName": "blodværk",
     "displayName": "Blodværk",
     "albums": [
@@ -1408,6 +1442,22 @@
     ],
     "tags": [
       "Experimental Death Metal"
+    ]
+  },
+  {
+    "normalizedName": "coldjuly",
+    "displayName": "Cold July",
+    "albums": [
+      {
+        "name": "The Weeks After You Left",
+        "year": "2026",
+        "genres": [
+          "Depressive Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Depressive Black Metal"
     ]
   },
   {
@@ -2457,6 +2507,16 @@
       {
         "name": "Silver Dust",
         "year": "2026",
+        "genres": [
+          "Groove Metal",
+          "Thrash Metal",
+          "Stoner Metal",
+          "Rock"
+        ]
+      },
+      {
+        "name": "Mørkere",
+        "year": "2027",
         "genres": [
           "Groove Metal",
           "Thrash Metal",

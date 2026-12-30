@@ -562,6 +562,24 @@
     ]
   },
   {
+    "normalizedName": "consumhate",
+    "displayName": "Consumhate",
+    "albums": [
+      {
+        "name": "Dissolution of Identity",
+        "year": "2026",
+        "genres": [
+          "Slam Metal",
+          "Brutal Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Slam Metal",
+      "Brutal Death Metal"
+    ]
+  },
+  {
     "normalizedName": "cryofthenile",
     "displayName": "Cry of the Nile",
     "albums": [
@@ -1206,6 +1224,13 @@
         "genres": [
           "Progressive Metal"
         ]
+      },
+      {
+        "name": "Living the Dream: Live in Santiago",
+        "year": "2027",
+        "genres": [
+          "Progressive Metal"
+        ]
       }
     ],
     "tags": [
@@ -1281,6 +1306,22 @@
     "tags": [
       "Stoner Doom Metal",
       "Doom Metal"
+    ]
+  },
+  {
+    "normalizedName": "eldkling",
+    "displayName": "Eldkling",
+    "albums": [
+      {
+        "name": "Straight to Hell",
+        "year": "2026",
+        "genres": [
+          "Melodic Power Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Melodic Power Metal"
     ]
   },
   {
@@ -2610,6 +2651,22 @@
     "tags": [
       "Groove Metal",
       "Thrash Metal"
+    ]
+  },
+  {
+    "normalizedName": "loistenruhtinas",
+    "displayName": "Loisten Ruhtinas",
+    "albums": [
+      {
+        "name": "Julmuuden valta",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
     ]
   },
   {

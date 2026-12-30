@@ -837,6 +837,22 @@
     "tags": []
   },
   {
+    "normalizedName": "countverampe",
+    "displayName": "Count Verampe",
+    "albums": [
+      {
+        "name": "Twilight of a Dark Millennium",
+        "year": "2026",
+        "genres": [
+          "Raw Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Raw Black Metal"
+    ]
+  },
+  {
     "normalizedName": "covet",
     "displayName": "Covet",
     "origin": "US",
@@ -902,6 +918,22 @@
     "tags": [
       "Thrash Groove Metal",
       "Groove Metal"
+    ]
+  },
+  {
+    "normalizedName": "cruxtenebris",
+    "displayName": "Crux Tenebris",
+    "albums": [
+      {
+        "name": "The Four Horsemen",
+        "year": "2026",
+        "genres": [
+          "Melodic Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Melodic Death Metal"
     ]
   },
   {

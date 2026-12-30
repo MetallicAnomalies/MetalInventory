@@ -1981,6 +1981,13 @@
         "genres": [
           "Heavy Metal"
         ]
+      },
+      {
+        "name": "Transcending the Fire",
+        "year": "2027",
+        "genres": [
+          "Heavy Metal"
+        ]
       }
     ],
     "tags": [
@@ -3096,6 +3103,24 @@
     ],
     "tags": [
       "Atmospheric Black Metal"
+    ]
+  },
+  {
+    "normalizedName": "remembermychains",
+    "displayName": "Remember My Chains",
+    "albums": [
+      {
+        "name": "Voice for the Unborn",
+        "year": "2026",
+        "genres": [
+          "Death Metal",
+          "Sludge Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Death Metal",
+      "Sludge Metal"
     ]
   },
   {

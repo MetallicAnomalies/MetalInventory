@@ -1651,6 +1651,24 @@
     ]
   },
   {
+    "normalizedName": "eoforan",
+    "displayName": "Eoforan",
+    "albums": [
+      {
+        "name": "Eoforan",
+        "year": "2026",
+        "genres": [
+          "Raw Black Metal",
+          "Punk"
+        ]
+      }
+    ],
+    "tags": [
+      "Raw Black Metal",
+      "Punk"
+    ]
+  },
+  {
     "normalizedName": "ergodic",
     "displayName": "Ergodic",
     "origin": "US",
@@ -4591,6 +4609,13 @@
     "albums": [
       {
         "name": "The Transcient Nature of Existence",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      },
+      {
+        "name": "Architect of the Shadows",
         "year": "2026",
         "genres": [
           "Black Metal"

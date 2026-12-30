@@ -1566,6 +1566,53 @@
     ]
   },
   {
+    "normalizedName": "excived",
+    "displayName": "Excived",
+    "albums": [
+      {
+        "name": "Waves",
+        "year": "2026",
+        "genres": [
+          "Slam Metal",
+          "Brutal Death Metal",
+          "Grindcore"
+        ]
+      },
+      {
+        "name": "Impalement",
+        "year": "2026",
+        "genres": [
+          "Slam Metal",
+          "Brutal Death Metal",
+          "Grindcore"
+        ]
+      },
+      {
+        "name": "Industrial Meatgrind",
+        "year": "2026",
+        "genres": [
+          "Slam Metal",
+          "Brutal Death Metal",
+          "Grindcore"
+        ]
+      },
+      {
+        "name": "Midnight",
+        "year": "2026",
+        "genres": [
+          "Slam Metal",
+          "Brutal Death Metal",
+          "Grindcore"
+        ]
+      }
+    ],
+    "tags": [
+      "Slam Metal",
+      "Brutal Death Metal",
+      "Grindcore"
+    ]
+  },
+  {
     "normalizedName": "exordiummors",
     "displayName": "Exordium Mors",
     "albums": [
@@ -3141,6 +3188,24 @@
     "tags": [
       "Black Metal",
       "Thrash Metal"
+    ]
+  },
+  {
+    "normalizedName": "palantyr",
+    "displayName": "Palantyr",
+    "albums": [
+      {
+        "name": "The Whispering Stone",
+        "year": "2027",
+        "genres": [
+          "Heavy Metal",
+          "Speed Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Heavy Metal",
+      "Speed Metal"
     ]
   },
   {

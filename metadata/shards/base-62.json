@@ -4215,6 +4215,22 @@
     ]
   },
   {
+    "normalizedName": "seasickgladiator",
+    "displayName": "Seasick Gladiator",
+    "albums": [
+      {
+        "name": "Protozoa",
+        "year": "2026",
+        "genres": [
+          "Progressive Doom Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Progressive Doom Metal"
+    ]
+  },
+  {
     "normalizedName": "serpentsofpakhangba",
     "displayName": "Serpents Of Pakhangba",
     "albums": [
@@ -5251,10 +5267,19 @@
         "genres": [
           "Heavy Metal"
         ]
+      },
+      {
+        "name": "Wailing Banshee",
+        "year": "2027",
+        "genres": [
+          "Heavy Metal",
+          "Hard Rock"
+        ]
       }
     ],
     "tags": [
-      "Heavy Metal"
+      "Heavy Metal",
+      "Hard Rock"
     ]
   },
   {

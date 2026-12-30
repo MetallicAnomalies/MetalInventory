@@ -1069,13 +1069,21 @@
         "name": "Conspiracy Of Warheads",
         "year": "2026",
         "genres": []
+      },
+      {
+        "name": "Woe to You",
+        "year": "2026",
+        "genres": [
+          "Thrash Metal"
+        ]
       }
     ],
     "tags": [
       "Death Metal",
       "House",
       "Downtempo",
-      "Electronic"
+      "Electronic",
+      "Thrash Metal"
     ]
   },
   {
@@ -1844,6 +1852,22 @@
     ],
     "tags": [
       "Children's"
+    ]
+  },
+  {
+    "normalizedName": "krigsvard",
+    "displayName": "Krigsvard",
+    "albums": [
+      {
+        "name": "The Age of the Voiceless",
+        "year": "2027",
+        "genres": [
+          "Atmospheric Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Atmospheric Black Metal"
     ]
   },
   {

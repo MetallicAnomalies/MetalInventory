@@ -360,7 +360,9 @@
       {
         "name": "The Worrier",
         "year": "2027",
-        "genres": []
+        "genres": [
+          "Post-Metal"
+        ]
       }
     ],
     "tags": [
@@ -1982,6 +1984,26 @@
     "tags": []
   },
   {
+    "normalizedName": "glutton",
+    "displayName": "Glutton",
+    "albums": [
+      {
+        "name": "The A.L.I.C.E Plan",
+        "year": "2026",
+        "genres": [
+          "Sludge Metal",
+          "Stoner Metal",
+          "Hardcore"
+        ]
+      }
+    ],
+    "tags": [
+      "Sludge Metal",
+      "Stoner Metal",
+      "Hardcore"
+    ]
+  },
+  {
     "normalizedName": "grinninggod",
     "displayName": "Grinning God",
     "albums": [
@@ -3597,10 +3619,19 @@
         "genres": [
           "Hard Rock"
         ]
+      },
+      {
+        "name": "Something for the Pain",
+        "year": "2027",
+        "genres": [
+          "Heavy Metal",
+          "Hard Rock"
+        ]
       }
     ],
     "tags": [
-      "Hard Rock"
+      "Hard Rock",
+      "Heavy Metal"
     ]
   },
   {
@@ -4937,6 +4968,22 @@
     ],
     "tags": [
       "Neofolk"
+    ]
+  },
+  {
+    "normalizedName": "vurdullak",
+    "displayName": "Vurdullak",
+    "albums": [
+      {
+        "name": "Vurdullak",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
     ]
   },
   {

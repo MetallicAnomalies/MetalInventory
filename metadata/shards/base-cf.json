@@ -153,6 +153,13 @@
         "genres": [
           "Symphonic Metal"
         ]
+      },
+      {
+        "name": "Время Рождества",
+        "year": "2026",
+        "genres": [
+          "Symphonic Metal"
+        ]
       }
     ],
     "tags": [
@@ -1513,6 +1520,22 @@
     ],
     "tags": [
       "Groove Metal"
+    ]
+  },
+  {
+    "normalizedName": "hastaloshuesos",
+    "displayName": "Hasta los Huesos",
+    "albums": [
+      {
+        "name": "No Service in Newtown",
+        "year": "2026",
+        "genres": [
+          "Goregrind"
+        ]
+      }
+    ],
+    "tags": [
+      "Goregrind"
     ]
   },
   {

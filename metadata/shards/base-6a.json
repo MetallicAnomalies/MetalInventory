@@ -4535,10 +4535,20 @@
         "genres": [
           "Atmospheric Black Metal"
         ]
+      },
+      {
+        "name": "Steadfast",
+        "year": "2027",
+        "genres": [
+          "Atmospheric Metal",
+          "Melodic Black Metal"
+        ]
       }
     ],
     "tags": [
-      "Atmospheric Black Metal"
+      "Atmospheric Black Metal",
+      "Atmospheric Metal",
+      "Melodic Black Metal"
     ]
   },
   {

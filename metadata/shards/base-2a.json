@@ -1053,6 +1053,22 @@
     ]
   },
   {
+    "normalizedName": "crapulamundi",
+    "displayName": "Crapula Mundi",
+    "albums": [
+      {
+        "name": "Dödens harpa",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "crimsontears",
     "displayName": "Crimson Tears",
     "origin": "GB",
@@ -2287,6 +2303,24 @@
     ]
   },
   {
+    "normalizedName": "helytube",
+    "displayName": "Helytube",
+    "albums": [
+      {
+        "name": "Reziduuri",
+        "year": "2026",
+        "genres": [
+          "Heavy Nu Metal",
+          "Thrash Metal, Nu Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Heavy Nu Metal",
+      "Thrash Metal, Nu Metal"
+    ]
+  },
+  {
     "normalizedName": "hematuria",
     "displayName": "H.E.M.A.T.U.R.I.A.",
     "albums": [
@@ -2718,6 +2752,22 @@
     ],
     "tags": [
       "Progressive Death Metal"
+    ]
+  },
+  {
+    "normalizedName": "klapan",
+    "displayName": "Klapan",
+    "albums": [
+      {
+        "name": "Turncloak",
+        "year": "2026",
+        "genres": [
+          "Metalcore"
+        ]
+      }
+    ],
+    "tags": [
+      "Metalcore"
     ]
   },
   {

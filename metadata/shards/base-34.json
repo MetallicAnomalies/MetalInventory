@@ -4975,5 +4975,25 @@
       "Black Metal",
       "Death Metal"
     ]
+  },
+  {
+    "normalizedName": "кнут",
+    "displayName": "Кнут",
+    "albums": [
+      {
+        "name": "Tactics of Total Destruction of the Environment and Morality",
+        "year": "2026",
+        "genres": [
+          "Crossover Metal",
+          "Thrash Metal",
+          "Hardcore"
+        ]
+      }
+    ],
+    "tags": [
+      "Crossover Metal",
+      "Thrash Metal",
+      "Hardcore"
+    ]
   }
 ]

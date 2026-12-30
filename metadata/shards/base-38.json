@@ -4779,6 +4779,15 @@
           "Death Metal",
           "War Metal"
         ]
+      },
+      {
+        "name": "Liturgy of Filth",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Death Metal",
+          "War Metal"
+        ]
       }
     ],
     "tags": [
@@ -4801,6 +4810,22 @@
     ],
     "tags": [
       "Death Metal"
+    ]
+  },
+  {
+    "normalizedName": "silentmenace",
+    "displayName": "Silent Menace",
+    "albums": [
+      {
+        "name": "Possessed by Distortion",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
     ]
   },
   {

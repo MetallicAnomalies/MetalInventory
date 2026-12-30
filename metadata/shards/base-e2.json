@@ -2973,10 +2973,19 @@
         "genres": [
           "Brutal Death Metal"
         ]
+      },
+      {
+        "name": "Xurban  - חורבן",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Brutal Death Metal"
+        ]
       }
     ],
     "tags": [
-      "Brutal Death Metal"
+      "Brutal Death Metal",
+      "Black Metal"
     ]
   },
   {
@@ -3914,6 +3923,22 @@
       }
     ],
     "tags": []
+  },
+  {
+    "normalizedName": "rundgard",
+    "displayName": "Ründgard",
+    "albums": [
+      {
+        "name": "Hünengräber",
+        "year": "2026",
+        "genres": [
+          "Raw Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Raw Black Metal"
+    ]
   },
   {
     "normalizedName": "sandstone",

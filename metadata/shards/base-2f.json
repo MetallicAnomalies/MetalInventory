@@ -2831,6 +2831,14 @@
           "Dungeon Synth, Ambient",
           "Black Metal"
         ]
+      },
+      {
+        "name": "A Beleza do Medo",
+        "year": "2026",
+        "genres": [
+          "Dungeon Synth, Ambient",
+          "Black Metal"
+        ]
       }
     ],
     "tags": [
@@ -3563,6 +3571,26 @@
     "tags": [
       "Heavy Metal",
       "Hard Rock"
+    ]
+  },
+  {
+    "normalizedName": "nowarning",
+    "displayName": "No Warning",
+    "albums": [
+      {
+        "name": "Soul Wounds",
+        "year": "2027",
+        "genres": [
+          "Thrash Metal",
+          "Crossover Punk",
+          "Hardcore Punk"
+        ]
+      }
+    ],
+    "tags": [
+      "Thrash Metal",
+      "Crossover Punk",
+      "Hardcore Punk"
     ]
   },
   {
@@ -4724,6 +4752,22 @@
     "tags": [
       "Brutal Death Metal",
       "Death Metal"
+    ]
+  },
+  {
+    "normalizedName": "taaken",
+    "displayName": "Taaken",
+    "albums": [
+      {
+        "name": "Den stille vinternatten Reh.'26",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
     ]
   },
   {

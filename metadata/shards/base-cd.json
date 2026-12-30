@@ -594,6 +594,36 @@
     ]
   },
   {
+    "normalizedName": "crookgoat",
+    "displayName": "Crookgoat",
+    "albums": [
+      {
+        "name": "Psychological Torment",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      },
+      {
+        "name": "Food for Satan",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      },
+      {
+        "name": "Jesus' Holy Water Is Spilt",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "crowntheempire",
     "displayName": "Crown the Empire",
     "origin": "US",
@@ -1695,6 +1725,22 @@
     "tags": [
       "Hard Rock",
       "Rock"
+    ]
+  },
+  {
+    "normalizedName": "hogusbogus",
+    "displayName": "Hogus Bogus",
+    "albums": [
+      {
+        "name": "Nope",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
     ]
   },
   {

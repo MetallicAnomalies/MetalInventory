@@ -2517,6 +2517,13 @@
         "genres": [
           "Doom Metal"
         ]
+      },
+      {
+        "name": "Fist",
+        "year": "2027",
+        "genres": [
+          "Doom Metal"
+        ]
       }
     ],
     "tags": [
@@ -3788,6 +3795,22 @@
     ],
     "tags": [
       "Raw Black Metal"
+    ]
+  },
+  {
+    "normalizedName": "pilesofflesh",
+    "displayName": "Piles of Flesh",
+    "albums": [
+      {
+        "name": "Flesh Obliteration",
+        "year": "2026",
+        "genres": [
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Death Metal"
     ]
   },
   {

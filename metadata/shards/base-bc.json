@@ -2863,6 +2863,24 @@
     ]
   },
   {
+    "normalizedName": "pandorium",
+    "displayName": "Pandorium",
+    "albums": [
+      {
+        "name": "CybernEthics",
+        "year": "2027",
+        "genres": [
+          "Thrash Metal",
+          "Progressive Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Thrash Metal",
+      "Progressive Metal"
+    ]
+  },
+  {
     "normalizedName": "paracrona",
     "displayName": "Paracrona",
     "albums": [
@@ -3745,11 +3763,21 @@
           "Heavy Metal",
           "Speed Metal"
         ]
+      },
+      {
+        "name": "We Digital Slaves",
+        "year": "2026",
+        "genres": [
+          "Melodic Heavy Metal",
+          "Power Metal"
+        ]
       }
     ],
     "tags": [
       "Heavy Metal",
-      "Speed Metal"
+      "Speed Metal",
+      "Melodic Heavy Metal",
+      "Power Metal"
     ]
   },
   {
@@ -3973,6 +4001,15 @@
         "genres": [
           "Thrash Metal",
           "Progressive Metal"
+        ]
+      },
+      {
+        "name": "Brain Image - Demo Tapes 1997-98 Remastered",
+        "year": "2027",
+        "genres": [
+          "Progressive Metal",
+          "Thrash Metal",
+          "Heavy Metal"
         ]
       }
     ],

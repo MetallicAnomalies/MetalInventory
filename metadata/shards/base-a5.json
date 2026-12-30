@@ -1580,11 +1580,20 @@
           "Death Doom Metal",
           "Atmospheric Death Metal"
         ]
+      },
+      {
+        "name": "Suspiria in Tenebris",
+        "year": "2027",
+        "genres": [
+          "Atmospheric Death Metal",
+          "Doom Metal"
+        ]
       }
     ],
     "tags": [
       "Death Doom Metal",
-      "Atmospheric Death Metal"
+      "Atmospheric Death Metal",
+      "Doom Metal"
     ]
   },
   {
@@ -3073,6 +3082,22 @@
       "Post-Rock",
       "Indie Rock",
       "Rock"
+    ]
+  },
+  {
+    "normalizedName": "monolithicdissension",
+    "displayName": "Monolithic Dissension",
+    "albums": [
+      {
+        "name": "Devoid of Life",
+        "year": "2026",
+        "genres": [
+          "Melodic Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Melodic Black Metal"
     ]
   },
   {

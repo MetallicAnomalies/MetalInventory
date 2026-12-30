@@ -1981,6 +1981,28 @@
     ]
   },
   {
+    "normalizedName": "guerratotal",
+    "displayName": "Guerra Total",
+    "albums": [
+      {
+        "name": "XXX-Three Decades of Cosmic Terror The Ouroboros of Total War",
+        "year": "2026",
+        "genres": [
+          "Speed Metal",
+          "Black Metal",
+          "Death Metal",
+          "Thrash Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Speed Metal",
+      "Black Metal",
+      "Death Metal",
+      "Thrash Metal"
+    ]
+  },
+  {
     "normalizedName": "hailconjurer",
     "displayName": "Hail Conjurer",
     "albums": [
@@ -3464,6 +3486,24 @@
       }
     ],
     "tags": []
+  },
+  {
+    "normalizedName": "rudeforefathers",
+    "displayName": "Rude Forefathers",
+    "albums": [
+      {
+        "name": "No Faith In Fallen Hands",
+        "year": "2026",
+        "genres": [
+          "Melodic Death Metal",
+          "Thrash Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Melodic Death Metal",
+      "Thrash Metal"
+    ]
   },
   {
     "normalizedName": "sandrayatifay",

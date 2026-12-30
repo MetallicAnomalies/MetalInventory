@@ -1130,6 +1130,22 @@
     ]
   },
   {
+    "normalizedName": "destroybabylon",
+    "displayName": "Destroy Babylon",
+    "albums": [
+      {
+        "name": "Liberation Crusades",
+        "year": "2026",
+        "genres": [
+          "Metalcore"
+        ]
+      }
+    ],
+    "tags": [
+      "Metalcore"
+    ]
+  },
+  {
     "normalizedName": "dominuspraelii",
     "displayName": "Dominus Praelii",
     "albums": [
@@ -3553,6 +3569,22 @@
     "tags": [
       "Black Metal",
       "Death Metal"
+    ]
+  },
+  {
+    "normalizedName": "savathann",
+    "displayName": "Savathann",
+    "albums": [
+      {
+        "name": "Savathann",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
     ]
   },
   {

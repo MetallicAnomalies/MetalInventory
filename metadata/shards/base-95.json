@@ -1994,11 +1994,24 @@
           "Heavy Metal",
           "Power Metal"
         ]
+      },
+      {
+        "name": "Barbaria",
+        "year": "2026",
+        "genres": [
+          "Heavy Metal",
+          "Groove Metal",
+          "Metalcore",
+          "RAC"
+        ]
       }
     ],
     "tags": [
       "Heavy Metal",
-      "Power Metal"
+      "Power Metal",
+      "Groove Metal",
+      "Metalcore",
+      "RAC"
     ]
   },
   {

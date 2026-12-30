@@ -2209,6 +2209,24 @@
     ]
   },
   {
+    "normalizedName": "ganggrisne",
+    "displayName": "Ganggrisne",
+    "albums": [
+      {
+        "name": "Nihil",
+        "year": "2026",
+        "genres": [
+          "Death Metal",
+          "Doom Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Death Metal",
+      "Doom Metal"
+    ]
+  },
+  {
     "normalizedName": "gigan",
     "displayName": "Gigan",
     "origin": "US",
@@ -4596,6 +4614,22 @@
     "tags": [
       "Thrash Metal",
       "Death Metal"
+    ]
+  },
+  {
+    "normalizedName": "thymethod",
+    "displayName": "Thy Method",
+    "albums": [
+      {
+        "name": "Fallen Church",
+        "year": "2027",
+        "genres": [
+          "Progressive Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Progressive Metal"
     ]
   },
   {

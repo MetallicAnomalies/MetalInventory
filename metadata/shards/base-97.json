@@ -736,6 +736,13 @@
         "genres": [
           "Thrash Metal"
         ]
+      },
+      {
+        "name": "Self Devour",
+        "year": "2027",
+        "genres": [
+          "Thrash Metal"
+        ]
       }
     ],
     "tags": [
@@ -2028,6 +2035,22 @@
     ],
     "tags": [
       "Melodic Death Metal"
+    ]
+  },
+  {
+    "normalizedName": "incesto",
+    "displayName": "Incesto",
+    "albums": [
+      {
+        "name": "Liturgia Profana",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
     ]
   },
   {
@@ -4569,6 +4592,22 @@
       "Doom Metal",
       "Psychedelic Rock",
       "Stoner Rock"
+    ]
+  },
+  {
+    "normalizedName": "wahnfried",
+    "displayName": "Wahnfried",
+    "albums": [
+      {
+        "name": "Vanitas",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
     ]
   },
   {

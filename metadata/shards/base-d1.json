@@ -2493,6 +2493,14 @@
           "Raw Black Metal",
           "Noise"
         ]
+      },
+      {
+        "name": "WInter Curse",
+        "year": "2026",
+        "genres": [
+          "Raw Black Metal",
+          "Noise"
+        ]
       }
     ],
     "tags": [
@@ -5527,6 +5535,24 @@
     ],
     "tags": [
       "Progressive Metal"
+    ]
+  },
+  {
+    "normalizedName": "whoretuary",
+    "displayName": "Whoretuary",
+    "albums": [
+      {
+        "name": "Concept 26'",
+        "year": "2026",
+        "genres": [
+          "Slam Metal",
+          "Brutal Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Slam Metal",
+      "Brutal Death Metal"
     ]
   },
   {

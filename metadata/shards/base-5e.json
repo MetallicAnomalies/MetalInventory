@@ -1482,6 +1482,22 @@
     ]
   },
   {
+    "normalizedName": "erroiak",
+    "displayName": "Erroiak",
+    "albums": [
+      {
+        "name": "A Kingdom Beyond the Clouds",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "evelin",
     "displayName": "Evelin",
     "albums": [
@@ -4205,10 +4221,18 @@
         "genres": [
           "Funeral Doom Metal"
         ]
+      },
+      {
+        "name": "Milczenie",
+        "year": "2026",
+        "genres": [
+          "Technical Thrash Metal"
+        ]
       }
     ],
     "tags": [
-      "Funeral Doom Metal"
+      "Funeral Doom Metal",
+      "Technical Thrash Metal"
     ]
   },
   {

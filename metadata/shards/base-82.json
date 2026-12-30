@@ -1524,6 +1524,22 @@
     ]
   },
   {
+    "normalizedName": "eingeschneit",
+    "displayName": "Eingeschneit",
+    "albums": [
+      {
+        "name": "Demo",
+        "year": "2026",
+        "genres": [
+          "Raw Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Raw Black Metal"
+    ]
+  },
+  {
     "normalizedName": "electricbanshee",
     "displayName": "Electric Banshee",
     "albums": [
@@ -4235,6 +4251,13 @@
       {
         "name": "ѿ лукáвагѡ",
         "year": "2023",
+        "genres": [
+          "Black Metal"
+        ]
+      },
+      {
+        "name": "Грѣхорадѣнїе",
+        "year": "2026",
         "genres": [
           "Black Metal"
         ]

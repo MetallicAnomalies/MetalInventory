@@ -2569,6 +2569,24 @@
     ]
   },
   {
+    "normalizedName": "overcenturies",
+    "displayName": "Over Centuries",
+    "albums": [
+      {
+        "name": "The Deer",
+        "year": "2026",
+        "genres": [
+          "Melodic Death Metal",
+          "Doom Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Melodic Death Metal",
+      "Doom Metal"
+    ]
+  },
+  {
     "normalizedName": "pavor",
     "displayName": "Pavor",
     "albums": [
@@ -3659,6 +3677,24 @@
     "tags": [
       "Death Metal",
       "Grindcore"
+    ]
+  },
+  {
+    "normalizedName": "windhelm",
+    "displayName": "Windhelm",
+    "albums": [
+      {
+        "name": "November, Misfortune and Loss",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Ambient"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal",
+      "Ambient"
     ]
   },
   {

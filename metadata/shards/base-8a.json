@@ -3749,6 +3749,24 @@
     ]
   },
   {
+    "normalizedName": "schadelsang",
+    "displayName": "Schädelsang",
+    "albums": [
+      {
+        "name": "Tross der Verwirrten",
+        "year": "2026",
+        "genres": [
+          "Death Metal",
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Death Metal",
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "seduce",
     "displayName": "Seduce",
     "albums": [
@@ -5344,6 +5362,24 @@
     ],
     "tags": [
       "Mizrahi"
+    ]
+  },
+  {
+    "normalizedName": "不洁净注射necronoumena",
+    "displayName": "不洁净注射/Necronoumena",
+    "albums": [
+      {
+        "name": "Cursed Life",
+        "year": "2026",
+        "genres": [
+          "Grindcore",
+          "Deathcore"
+        ]
+      }
+    ],
+    "tags": [
+      "Grindcore",
+      "Deathcore"
     ]
   }
 ]

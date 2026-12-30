@@ -4817,6 +4817,24 @@
     ]
   },
   {
+    "normalizedName": "tryptamin",
+    "displayName": "Tryptamin",
+    "albums": [
+      {
+        "name": "Svart magi",
+        "year": "2026",
+        "genres": [
+          "Funeral Doom Metal",
+          "Dungeon Synth"
+        ]
+      }
+    ],
+    "tags": [
+      "Funeral Doom Metal",
+      "Dungeon Synth"
+    ]
+  },
+  {
     "normalizedName": "twelvetribes",
     "displayName": "Twelve Tribes",
     "albums": [
@@ -5137,6 +5155,24 @@
     ],
     "tags": [
       "Black Metal"
+    ]
+  },
+  {
+    "normalizedName": "черныеозера",
+    "displayName": "Чёрные Озёра",
+    "albums": [
+      {
+        "name": "Гамартия",
+        "year": "2026",
+        "genres": [
+          "Atmospheric Metal",
+          "Ambient Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Atmospheric Metal",
+      "Ambient Black Metal"
     ]
   }
 ]

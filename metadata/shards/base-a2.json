@@ -3360,6 +3360,13 @@
         "genres": [
           "Death Metal"
         ]
+      },
+      {
+        "name": "Losgeslagen",
+        "year": "2026",
+        "genres": [
+          "Death Metal"
+        ]
       }
     ],
     "tags": [
@@ -3549,6 +3556,14 @@
         "year": "2026",
         "genres": [
           "Black Metal"
+        ]
+      },
+      {
+        "name": "The Land Beyond Here and There",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Ambient"
         ]
       }
     ],
@@ -3932,6 +3947,22 @@
     ],
     "tags": [
       "Thrash Metal"
+    ]
+  },
+  {
+    "normalizedName": "nerocapra",
+    "displayName": "Nerocapra",
+    "albums": [
+      {
+        "name": "Mirate alla testa",
+        "year": "2027",
+        "genres": [
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Death Metal"
     ]
   },
   {
@@ -5618,6 +5649,22 @@
     "tags": [
       "Thrash Metal",
       "Heavy Metal"
+    ]
+  },
+  {
+    "normalizedName": "ursorg",
+    "displayName": "Ursorg",
+    "albums": [
+      {
+        "name": "Voice of Contempt",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
     ]
   },
   {

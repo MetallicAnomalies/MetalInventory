@@ -301,10 +301,20 @@
         "genres": [
           "Death Doom Metal"
         ]
+      },
+      {
+        "name": "Tetralogy Vol I Part I - Ilusions Ov Silence",
+        "year": "2026",
+        "genres": [
+          "Funeral Doom Metal",
+          "Death Metal"
+        ]
       }
     ],
     "tags": [
-      "Death Doom Metal"
+      "Death Doom Metal",
+      "Funeral Doom Metal",
+      "Death Metal"
     ]
   },
   {
@@ -5124,6 +5134,22 @@
       "Alternative Rock",
       "Ska",
       "Rock"
+    ]
+  },
+  {
+    "normalizedName": "thirstoffaust",
+    "displayName": "Thirst of Faust",
+    "albums": [
+      {
+        "name": "Samsara",
+        "year": "2027",
+        "genres": [
+          "Technical Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Technical Death Metal"
     ]
   },
   {

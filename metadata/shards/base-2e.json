@@ -3367,6 +3367,14 @@
           "Melodic Doom Metal",
           "Death Metal"
         ]
+      },
+      {
+        "name": "Shapes of Meaning",
+        "year": "2027",
+        "genres": [
+          "Melodic Doom Metal",
+          "Death Metal"
+        ]
       }
     ],
     "tags": [
@@ -3575,6 +3583,24 @@
     ]
   },
   {
+    "normalizedName": "nebeprisitaikeliskumas",
+    "displayName": "Nebeprisitaikėliškumas",
+    "albums": [
+      {
+        "name": "Hanging, Drawing, Quortering Christ",
+        "year": "2026",
+        "genres": [
+          "Raw Black Metal",
+          "Dungeon Synth"
+        ]
+      }
+    ],
+    "tags": [
+      "Raw Black Metal",
+      "Dungeon Synth"
+    ]
+  },
+  {
     "normalizedName": "necrophagia",
     "displayName": "Necrophagia",
     "origin": "US",
@@ -3728,6 +3754,22 @@
     ],
     "tags": [
       "Depressive Black Metal"
+    ]
+  },
+  {
+    "normalizedName": "obscuregaze",
+    "displayName": "Obscure Gaze",
+    "albums": [
+      {
+        "name": "Autophagy",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
     ]
   },
   {

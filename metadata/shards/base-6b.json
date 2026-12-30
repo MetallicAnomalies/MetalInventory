@@ -1300,6 +1300,14 @@
           "Atmospheric Metal",
           "Post-Black Metal"
         ]
+      },
+      {
+        "name": "Beauty, Faded into Madness",
+        "year": "2026",
+        "genres": [
+          "Atmospheric Metal",
+          "Post-Black Metal"
+        ]
       }
     ],
     "tags": [
@@ -4513,6 +4521,22 @@
     "tags": [
       "Alternative",
       "Progressive Metal"
+    ]
+  },
+  {
+    "normalizedName": "veridius",
+    "displayName": "Veridius",
+    "albums": [
+      {
+        "name": "Where Shadows Go to Die",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
     ]
   },
   {

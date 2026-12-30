@@ -1269,6 +1269,24 @@
     ]
   },
   {
+    "normalizedName": "eusapia",
+    "displayName": "Eusapia",
+    "albums": [
+      {
+        "name": "Mercy",
+        "year": "2026",
+        "genres": [
+          "Post-Black Metal",
+          "Shoegaze"
+        ]
+      }
+    ],
+    "tags": [
+      "Post-Black Metal",
+      "Shoegaze"
+    ]
+  },
+  {
     "normalizedName": "execrationusa",
     "displayName": "Execration (Usa)",
     "albums": [
@@ -3660,6 +3678,22 @@
     ],
     "tags": [
       "Black Metal"
+    ]
+  },
+  {
+    "normalizedName": "scarnavie",
+    "displayName": "Scârnăvie",
+    "albums": [
+      {
+        "name": "Demo I",
+        "year": "2026",
+        "genres": [
+          "Raw Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Raw Black Metal"
     ]
   },
   {

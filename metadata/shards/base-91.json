@@ -3739,6 +3739,24 @@
     ]
   },
   {
+    "normalizedName": "onsurlso",
+    "displayName": "Onsurlso",
+    "albums": [
+      {
+        "name": "Evig vinter",
+        "year": "2026",
+        "genres": [
+          "Atmospheric Black Metal",
+          "Ambient"
+        ]
+      }
+    ],
+    "tags": [
+      "Atmospheric Black Metal",
+      "Ambient"
+    ]
+  },
+  {
     "normalizedName": "palehorse",
     "displayName": "Palehorse",
     "albums": [
@@ -4015,6 +4033,24 @@
     "tags": [
       "Heavy Thrash Metal",
       "Thrash Metal"
+    ]
+  },
+  {
+    "normalizedName": "psychicshiv",
+    "displayName": "Psychic Shiv",
+    "albums": [
+      {
+        "name": "Grieve",
+        "year": "2026",
+        "genres": [
+          "Doom",
+          "Stoner Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Doom",
+      "Stoner Metal"
     ]
   },
   {

@@ -2170,6 +2170,32 @@
     ]
   },
   {
+    "normalizedName": "lestisleep",
+    "displayName": "Lest I Sleep",
+    "albums": [
+      {
+        "name": "Unholy Stronghold",
+        "year": "2026",
+        "genres": [
+          "Gothic Deathcore",
+          "Doom Metal, Deathcore"
+        ]
+      },
+      {
+        "name": "Declare Forevermore",
+        "year": "2026",
+        "genres": [
+          "Gothic Deathcore",
+          "Doom Metal, Deathcore"
+        ]
+      }
+    ],
+    "tags": [
+      "Gothic Deathcore",
+      "Doom Metal, Deathcore"
+    ]
+  },
+  {
     "normalizedName": "lifehouse",
     "displayName": "Lifehouse",
     "origin": "US",
@@ -2651,6 +2677,24 @@
     ]
   },
   {
+    "normalizedName": "murderangel",
+    "displayName": "Murder Angel",
+    "albums": [
+      {
+        "name": "Demo",
+        "year": "2026",
+        "genres": [
+          "Speed Metal",
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Speed Metal",
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "murdershock",
     "displayName": "Murdershock",
     "origin": "FI",
@@ -2686,6 +2730,13 @@
     "albums": [
       {
         "name": "Relics Lost and by Time Forgotten",
+        "year": "2026",
+        "genres": [
+          "Epic Doom Metal"
+        ]
+      },
+      {
+        "name": "Down in Yon Forest",
         "year": "2026",
         "genres": [
           "Epic Doom Metal"

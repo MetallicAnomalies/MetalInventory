@@ -1353,6 +1353,24 @@
     ]
   },
   {
+    "normalizedName": "deathbanger",
+    "displayName": "DeathBanger",
+    "albums": [
+      {
+        "name": "Thrashing Heads",
+        "year": "2026",
+        "genres": [
+          "Speed Metal",
+          "Thrash Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Speed Metal",
+      "Thrash Metal"
+    ]
+  },
+  {
     "normalizedName": "debustrol",
     "displayName": "Debustrol",
     "albums": [
@@ -2528,6 +2546,13 @@
         "genres": [
           "Death Metal"
         ]
+      },
+      {
+        "name": "Caverns of the Undying",
+        "year": "2027",
+        "genres": [
+          "Death Metal"
+        ]
       }
     ],
     "tags": [
@@ -3060,6 +3085,22 @@
       "Stoner Metal",
       "Stoner Rock",
       "Rock"
+    ]
+  },
+  {
+    "normalizedName": "laje",
+    "displayName": "Láje",
+    "albums": [
+      {
+        "name": "Tančíme v ohni",
+        "year": "2026",
+        "genres": [
+          "Heavy Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Heavy Metal"
     ]
   },
   {

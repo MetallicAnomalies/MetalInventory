@@ -215,6 +215,22 @@
     ]
   },
   {
+    "normalizedName": "akaamelda",
+    "displayName": "Akaamelda",
+    "albums": [
+      {
+        "name": "Masquerade of the Twins",
+        "year": "2026",
+        "genres": [
+          "Melodic Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Melodic Death Metal"
+    ]
+  },
+  {
     "normalizedName": "ammanas",
     "displayName": "Ammanas",
     "albums": [
@@ -3499,6 +3515,22 @@
     ]
   },
   {
+    "normalizedName": "murkurselv",
+    "displayName": "Murkurselv",
+    "albums": [
+      {
+        "name": "Confide in Suicide",
+        "year": "2026",
+        "genres": [
+          "Depressive Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Depressive Black Metal"
+    ]
+  },
+  {
     "normalizedName": "mxpx",
     "displayName": "MxPx",
     "albums": [
@@ -3554,6 +3586,22 @@
     ],
     "tags": [
       "Brutal Death Metal"
+    ]
+  },
+  {
+    "normalizedName": "nattvandrare",
+    "displayName": "Nattvandrare",
+    "albums": [
+      {
+        "name": "Dreamscapes",
+        "year": "2026",
+        "genres": [
+          "Raw Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Raw Black Metal"
     ]
   },
   {
@@ -4921,6 +4969,15 @@
       },
       {
         "name": "A Hollow Prayer",
+        "year": "2027",
+        "genres": [
+          "Drone Doom Metal",
+          "Doom",
+          "Stoner Metal"
+        ]
+      },
+      {
+        "name": "The Bell Begins to Toll from a Distance",
         "year": "2027",
         "genres": [
           "Drone Doom Metal",

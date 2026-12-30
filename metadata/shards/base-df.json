@@ -1928,6 +1928,14 @@
           "Melodic Death Metal",
           "Metalcore"
         ]
+      },
+      {
+        "name": "生生不息",
+        "year": "2026",
+        "genres": [
+          "Melodic Death Metal",
+          "Metalcore"
+        ]
       }
     ],
     "tags": [
@@ -2651,6 +2659,22 @@
     ]
   },
   {
+    "normalizedName": "inclaustro",
+    "displayName": "Inclaustro",
+    "albums": [
+      {
+        "name": "Luctus",
+        "year": "2026",
+        "genres": [
+          "Depressive Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Depressive Black Metal"
+    ]
+  },
+  {
     "normalizedName": "incubusuk",
     "displayName": "Incubus (Uk)",
     "albums": [
@@ -3130,6 +3154,26 @@
     "tags": [
       "Gothic Metal",
       "Progressive Rock"
+    ]
+  },
+  {
+    "normalizedName": "labyrinther",
+    "displayName": "Labyrinther",
+    "albums": [
+      {
+        "name": "Pikeniere",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Folk Synth",
+          "Dungeon Synth"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal",
+      "Folk Synth",
+      "Dungeon Synth"
     ]
   },
   {

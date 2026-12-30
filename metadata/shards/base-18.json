@@ -1130,11 +1130,20 @@
           "Black Death Metal",
           "Death Metal"
         ]
+      },
+      {
+        "name": "Evil Rites of Incineration",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Death Metal"
+        ]
       }
     ],
     "tags": [
       "Black Death Metal",
-      "Death Metal"
+      "Death Metal",
+      "Black Metal"
     ]
   },
   {
@@ -3977,6 +3986,13 @@
       {
         "name": "Megalit Al Putrefacției",
         "year": "2025",
+        "genres": [
+          "Death Metal"
+        ]
+      },
+      {
+        "name": "Desecration of Souls",
+        "year": "2026",
         "genres": [
           "Death Metal"
         ]

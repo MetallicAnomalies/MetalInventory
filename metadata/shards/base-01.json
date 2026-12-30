@@ -963,6 +963,26 @@
     ]
   },
   {
+    "normalizedName": "bouchardsxperiment",
+    "displayName": "Bouchard's Xperiment",
+    "albums": [
+      {
+        "name": "Live or Die",
+        "year": "2026",
+        "genres": [
+          "Symphonic Metal",
+          "Progressive Death Metal",
+          "Groove Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Symphonic Metal",
+      "Progressive Death Metal",
+      "Groove Metal"
+    ]
+  },
+  {
     "normalizedName": "butcher",
     "displayName": "Bütcher",
     "aliases": [
@@ -2012,10 +2032,20 @@
         "genres": [
           "Blackened Thrash Metal"
         ]
+      },
+      {
+        "name": "Eruptio Magna",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Thrash Metal"
+        ]
       }
     ],
     "tags": [
-      "Blackened Thrash Metal"
+      "Blackened Thrash Metal",
+      "Black Metal",
+      "Thrash Metal"
     ]
   },
   {

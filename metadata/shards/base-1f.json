@@ -1221,6 +1221,13 @@
         "genres": [
           "Black Metal"
         ]
+      },
+      {
+        "name": "Solitude Above the Grey Valley",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
       }
     ],
     "tags": [
@@ -3703,6 +3710,24 @@
     ]
   },
   {
+    "normalizedName": "tactic",
+    "displayName": "Tactic",
+    "albums": [
+      {
+        "name": "Building the Foundation",
+        "year": "2027",
+        "genres": [
+          "Heavy Metal",
+          "Speed Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Heavy Metal",
+      "Speed Metal"
+    ]
+  },
+  {
     "normalizedName": "tempelnor",
     "displayName": "Tempel (Nor)",
     "albums": [
@@ -4377,6 +4402,22 @@
     ]
   },
   {
+    "normalizedName": "vallananastaja",
+    "displayName": "Vallananastaja",
+    "albums": [
+      {
+        "name": "Metsälumous",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "vanguardcze",
     "displayName": "Vanguard (Cze)",
     "albums": [
@@ -4452,11 +4493,23 @@
         "genres": [
           "Metalcore"
         ]
+      },
+      {
+        "name": "Visions",
+        "year": "2026",
+        "genres": [
+          "Melodic Black Metal",
+          "Death Metal",
+          "Punk"
+        ]
       }
     ],
     "tags": [
       "Gothic Metal",
-      "Metalcore"
+      "Metalcore",
+      "Melodic Black Metal",
+      "Death Metal",
+      "Punk"
     ]
   },
   {
@@ -5007,6 +5060,22 @@
     ],
     "tags": [
       "Symphonic Black Metal"
+    ]
+  },
+  {
+    "normalizedName": "тишь",
+    "displayName": "Тишь",
+    "albums": [
+      {
+        "name": "Стань пустотой",
+        "year": "2026",
+        "genres": [
+          "Post-Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Post-Black Metal"
     ]
   }
 ]
