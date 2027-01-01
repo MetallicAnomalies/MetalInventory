@@ -3309,10 +3309,18 @@
         "genres": [
           "Hardcore"
         ]
+      },
+      {
+        "name": "The Return",
+        "year": "2027",
+        "genres": [
+          "Metalcore"
+        ]
       }
     ],
     "tags": [
-      "Hardcore"
+      "Hardcore",
+      "Metalcore"
     ]
   },
   {

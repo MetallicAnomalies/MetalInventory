@@ -3126,11 +3126,20 @@
           "Death Metal",
           "Thrash Metal"
         ]
+      },
+      {
+        "name": "Chronicles of Evil: Complete Demo Anthology (1986-1989)",
+        "year": "2026",
+        "genres": [
+          "Thrash Metal",
+          "Speed Metal"
+        ]
       }
     ],
     "tags": [
       "Death Metal",
-      "Thrash Metal"
+      "Thrash Metal",
+      "Speed Metal"
     ]
   },
   {
@@ -5034,6 +5043,22 @@
     ],
     "tags": [
       "Post-Black Metal"
+    ]
+  },
+  {
+    "normalizedName": "死刑",
+    "displayName": "死刑",
+    "albums": [
+      {
+        "name": "Distain for the Fendish Human Society",
+        "year": "2026",
+        "genres": [
+          "Technical Thrash Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Technical Thrash Metal"
     ]
   },
   {

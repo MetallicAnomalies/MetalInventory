@@ -1956,11 +1956,20 @@
           "Black Death Metal",
           "Death Metal"
         ]
+      },
+      {
+        "name": "1101 Years of Conquerage",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Death Metal"
+        ]
       }
     ],
     "tags": [
       "Black Death Metal",
-      "Death Metal"
+      "Death Metal",
+      "Black Metal"
     ]
   },
   {
@@ -3434,6 +3443,22 @@
       }
     ],
     "tags": []
+  },
+  {
+    "normalizedName": "sempiternaldespondency",
+    "displayName": "Sempiternal Despondency",
+    "albums": [
+      {
+        "name": "The Black Castle",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
   },
   {
     "normalizedName": "senttoslaughter",

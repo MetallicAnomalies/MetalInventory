@@ -3320,6 +3320,14 @@
           "Heavy Metal",
           "Groove Metal"
         ]
+      },
+      {
+        "name": "Disembodied",
+        "year": "2026",
+        "genres": [
+          "Heavy Metal",
+          "Groove Metal"
+        ]
       }
     ],
     "tags": [
@@ -5719,6 +5727,26 @@
     ],
     "tags": [
       "Hardcore",
+      "Punk"
+    ]
+  },
+  {
+    "normalizedName": "warriorsofsteel",
+    "displayName": "Warriors of Steel",
+    "albums": [
+      {
+        "name": "Speed Battalion",
+        "year": "2026",
+        "genres": [
+          "Speed Metal",
+          "Heavy Metal",
+          "Punk"
+        ]
+      }
+    ],
+    "tags": [
+      "Speed Metal",
+      "Heavy Metal",
       "Punk"
     ]
   },

@@ -2269,6 +2269,22 @@
     ]
   },
   {
+    "normalizedName": "kagutabamethod",
+    "displayName": "Kagutaba Method",
+    "albums": [
+      {
+        "name": "Displays of Ill Intent",
+        "year": "2026",
+        "genres": [
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Death Metal"
+    ]
+  },
+  {
     "normalizedName": "kaine",
     "displayName": "Kaine",
     "albums": [
@@ -3012,6 +3028,35 @@
     ],
     "tags": [
       "Black Metal"
+    ]
+  },
+  {
+    "normalizedName": "noestalgya",
+    "displayName": "Noestalgya",
+    "albums": [
+      {
+        "name": "Hapiness Was Never There...",
+        "year": "2027",
+        "genres": [
+          "Dark Ambient",
+          "Depressive Black Metal",
+          "Ambient"
+        ]
+      },
+      {
+        "name": "The Awakening of Consciousness",
+        "year": "2026",
+        "genres": [
+          "Dark Ambient",
+          "Depressive Black Metal",
+          "Ambient"
+        ]
+      }
+    ],
+    "tags": [
+      "Dark Ambient",
+      "Depressive Black Metal",
+      "Ambient"
     ]
   },
   {
@@ -4051,6 +4096,24 @@
       }
     ],
     "tags": []
+  },
+  {
+    "normalizedName": "shatnerhair",
+    "displayName": "Shatner Hair",
+    "albums": [
+      {
+        "name": "The Weight of Unseen Stone",
+        "year": "2026",
+        "genres": [
+          "Sludge Metal",
+          "Groove Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Sludge Metal",
+      "Groove Metal"
+    ]
   },
   {
     "normalizedName": "sirocco",

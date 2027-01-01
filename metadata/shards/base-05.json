@@ -2346,6 +2346,22 @@
     ]
   },
   {
+    "normalizedName": "klar",
+    "displayName": "Klär",
+    "albums": [
+      {
+        "name": "Cold Reality",
+        "year": "2026",
+        "genres": [
+          "Depressive Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Depressive Black Metal"
+    ]
+  },
+  {
     "normalizedName": "kormak",
     "displayName": "kormak",
     "origin": "AU",
@@ -3104,10 +3120,19 @@
         "genres": [
           "Black Metal"
         ]
+      },
+      {
+        "name": "Forlorn Sky",
+        "year": "2027",
+        "genres": [
+          "Black Metal",
+          "Doom Metal"
+        ]
       }
     ],
     "tags": [
-      "Black Metal"
+      "Black Metal",
+      "Doom Metal"
     ]
   },
   {

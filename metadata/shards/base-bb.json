@@ -1080,6 +1080,22 @@
     "tags": []
   },
   {
+    "normalizedName": "chaosophia",
+    "displayName": "Chaosophia",
+    "albums": [
+      {
+        "name": "Echoes Of Existence",
+        "year": "2027",
+        "genres": [
+          "Depressive Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Depressive Black Metal"
+    ]
+  },
+  {
     "normalizedName": "chapelofdisease",
     "displayName": "Chapel of Disease",
     "origin": "DE",
@@ -3206,6 +3222,22 @@
     ]
   },
   {
+    "normalizedName": "minaret",
+    "displayName": "Minaret",
+    "albums": [
+      {
+        "name": "Сны",
+        "year": "2026",
+        "genres": [
+          "Post-Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Post-Black Metal"
+    ]
+  },
+  {
     "normalizedName": "minds",
     "displayName": "Minds",
     "albums": [
@@ -4913,6 +4945,22 @@
       "Funeral Doom Metal",
       "Post-Metal",
       "Death Doom Metal"
+    ]
+  },
+  {
+    "normalizedName": "twelfthjuror",
+    "displayName": "Twelfth Juror",
+    "albums": [
+      {
+        "name": "Hymns from the Interregnum",
+        "year": "2027",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
     ]
   },
   {

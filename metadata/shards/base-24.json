@@ -4996,6 +4996,22 @@
     ]
   },
   {
+    "normalizedName": "wiltedhope",
+    "displayName": "Wilted Hope",
+    "albums": [
+      {
+        "name": "Quarantined",
+        "year": "2026",
+        "genres": [
+          "Depressive Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Depressive Black Metal"
+    ]
+  },
+  {
     "normalizedName": "windfall",
     "displayName": "Windfall",
     "albums": [
@@ -5438,6 +5454,26 @@
       "Deathcore",
       "Heavy Metal",
       "Thrash Metal"
+    ]
+  },
+  {
+    "normalizedName": "тиранстабильность",
+    "displayName": "Тиран/Стабильность",
+    "albums": [
+      {
+        "name": "Conscience",
+        "year": "2026",
+        "genres": [
+          "Thrash Metal",
+          "Death Metal",
+          "Grindcore"
+        ]
+      }
+    ],
+    "tags": [
+      "Thrash Metal",
+      "Death Metal",
+      "Grindcore"
     ]
   }
 ]

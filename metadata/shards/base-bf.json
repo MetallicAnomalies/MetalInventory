@@ -1272,6 +1272,22 @@
     ]
   },
   {
+    "normalizedName": "doggystyle",
+    "displayName": "Doggy Style",
+    "albums": [
+      {
+        "name": "A Fresh Coat of Paint",
+        "year": "2027",
+        "genres": [
+          "Goregrind"
+        ]
+      }
+    ],
+    "tags": [
+      "Goregrind"
+    ]
+  },
+  {
     "normalizedName": "doltheeta",
     "displayName": "Dol Theeta",
     "albums": [
@@ -3324,6 +3340,22 @@
     "tags": [
       "Heavy Metal",
       "Speed Metal"
+    ]
+  },
+  {
+    "normalizedName": "popecatapult",
+    "displayName": "Pope Catapult",
+    "albums": [
+      {
+        "name": "Pope Catapult",
+        "year": "2026",
+        "genres": [
+          "Deathcore"
+        ]
+      }
+    ],
+    "tags": [
+      "Deathcore"
     ]
   },
   {

@@ -26,6 +26,22 @@
     ]
   },
   {
+    "normalizedName": "abstrusus",
+    "displayName": "Abstrusus",
+    "albums": [
+      {
+        "name": "Extinctio Lucis Vitae",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "acacia",
     "displayName": "Acacia",
     "origin": "GB",
@@ -5877,6 +5893,22 @@
     ],
     "tags": [
       "Power Metal"
+    ]
+  },
+  {
+    "normalizedName": "wolfsblut",
+    "displayName": "Wolfsblut",
+    "albums": [
+      {
+        "name": "Order of the primitive",
+        "year": "2027",
+        "genres": [
+          "Raw Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Raw Black Metal"
     ]
   },
   {

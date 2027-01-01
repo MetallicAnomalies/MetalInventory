@@ -142,10 +142,18 @@
         "genres": [
           "Metalcore"
         ]
+      },
+      {
+        "name": "Hammer Smashed Face",
+        "year": "2026",
+        "genres": [
+          "Deathcore"
+        ]
       }
     ],
     "tags": [
-      "Metalcore"
+      "Metalcore",
+      "Deathcore"
     ]
   },
   {
@@ -1590,6 +1598,22 @@
     ],
     "tags": [
       "Black Metal"
+    ]
+  },
+  {
+    "normalizedName": "furiousmassturbator",
+    "displayName": "Furious Massturbator",
+    "albums": [
+      {
+        "name": "Anal Molotov",
+        "year": "2026",
+        "genres": [
+          "Goregrind"
+        ]
+      }
+    ],
+    "tags": [
+      "Goregrind"
     ]
   },
   {

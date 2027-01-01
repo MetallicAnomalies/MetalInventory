@@ -3139,6 +3139,32 @@
     ]
   },
   {
+    "normalizedName": "moonthorn",
+    "displayName": "Moonthorn",
+    "albums": [
+      {
+        "name": "Thorns of the Moon",
+        "year": "2026",
+        "genres": [
+          "Atmospheric Black Metal",
+          "Ambient"
+        ]
+      },
+      {
+        "name": "Melancholy...",
+        "year": "2026",
+        "genres": [
+          "Atmospheric Black Metal",
+          "Ambient"
+        ]
+      }
+    ],
+    "tags": [
+      "Atmospheric Black Metal",
+      "Ambient"
+    ]
+  },
+  {
     "normalizedName": "morild",
     "displayName": "Morild",
     "albums": [
@@ -4252,6 +4278,22 @@
     ],
     "tags": [
       "Black Metal"
+    ]
+  },
+  {
+    "normalizedName": "svartscorpio",
+    "displayName": "Svartscorpio",
+    "albums": [
+      {
+        "name": "Fragility of Life (Lo-Fi Ambience)",
+        "year": "2026",
+        "genres": [
+          "Atmospheric Post-Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Atmospheric Post-Black Metal"
     ]
   },
   {

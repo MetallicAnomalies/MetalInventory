@@ -2807,6 +2807,24 @@
     ]
   },
   {
+    "normalizedName": "jimgaianos",
+    "displayName": "Jim Gaianos",
+    "albums": [
+      {
+        "name": "Reflexivities",
+        "year": "2026",
+        "genres": [
+          "Progressive Metal",
+          "Shred"
+        ]
+      }
+    ],
+    "tags": [
+      "Progressive Metal",
+      "Shred"
+    ]
+  },
+  {
     "normalizedName": "kalmah",
     "displayName": "Kalmah",
     "origin": "FI",
@@ -2972,6 +2990,15 @@
     "albums": [
       {
         "name": "Insomnia",
+        "year": "2026",
+        "genres": [
+          "Symphonic Ambient",
+          "Folk Ambient",
+          "Power Metal, Ambient"
+        ]
+      },
+      {
+        "name": "Fist of Lotus",
         "year": "2026",
         "genres": [
           "Symphonic Ambient",

@@ -1542,10 +1542,18 @@
         "genres": [
           "Thrash Metal"
         ]
+      },
+      {
+        "name": "Funeral of Forgotten Memories",
+        "year": "2026",
+        "genres": [
+          "Depressive Black Metal"
+        ]
       }
     ],
     "tags": [
-      "Thrash Metal"
+      "Thrash Metal",
+      "Depressive Black Metal"
     ]
   },
   {
@@ -5976,6 +5984,22 @@
       {
         "name": "Full Confession",
         "year": "2010",
+        "genres": [
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Death Metal"
+    ]
+  },
+  {
+    "normalizedName": "zeregereg",
+    "displayName": "Zeregereg",
+    "albums": [
+      {
+        "name": "Heretic",
+        "year": "2026",
         "genres": [
           "Death Metal"
         ]

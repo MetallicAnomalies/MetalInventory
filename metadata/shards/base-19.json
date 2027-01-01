@@ -395,6 +395,28 @@
     "tags": []
   },
   {
+    "normalizedName": "assaharpaganfire",
+    "displayName": "As Sahar/Paganfire",
+    "albums": [
+      {
+        "name": "Asian Cult Terror",
+        "year": "2027",
+        "genres": [
+          "Black Metal",
+          "Death Metal",
+          "Folk Metal",
+          "Thrash Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal",
+      "Death Metal",
+      "Folk Metal",
+      "Thrash Metal"
+    ]
+  },
+  {
     "normalizedName": "atasteoffreedom",
     "displayName": "A Taste Of Freedom",
     "albums": [
@@ -8165,6 +8187,13 @@
     "albums": [
       {
         "name": "Tenebrae Noctis Aeternae",
+        "year": "2026",
+        "genres": [
+          "Raw Black Metal"
+        ]
+      },
+      {
+        "name": "Flageddù dà Morti Niura",
         "year": "2026",
         "genres": [
           "Raw Black Metal"

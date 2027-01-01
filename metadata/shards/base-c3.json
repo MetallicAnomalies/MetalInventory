@@ -1315,6 +1315,13 @@
         "genres": [
           "Black Metal"
         ]
+      },
+      {
+        "name": "Aetherscape",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
       }
     ],
     "tags": [
@@ -3344,6 +3351,24 @@
     ],
     "tags": [
       "Symphonic Doom Metal"
+    ]
+  },
+  {
+    "normalizedName": "sledged",
+    "displayName": "Sledged",
+    "albums": [
+      {
+        "name": "2nd Demo",
+        "year": "2026",
+        "genres": [
+          "Groove Metal",
+          "Metalcore"
+        ]
+      }
+    ],
+    "tags": [
+      "Groove Metal",
+      "Metalcore"
     ]
   },
   {

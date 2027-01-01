@@ -2001,6 +2001,13 @@
           "Post-Black Metal",
           "Atmospheric Black Metal"
         ]
+      },
+      {
+        "name": "Alja-Landja",
+        "year": "2027",
+        "genres": [
+          "Post-Black Metal"
+        ]
       }
     ],
     "tags": [
@@ -3422,6 +3429,22 @@
     "tags": [
       "Heavy Metal",
       "Speed Metal"
+    ]
+  },
+  {
+    "normalizedName": "justiciar",
+    "displayName": "Justiciar",
+    "albums": [
+      {
+        "name": "Smoke Eminates Beyond Heaven's Gates",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
     ]
   },
   {

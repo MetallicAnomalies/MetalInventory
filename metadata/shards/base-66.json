@@ -882,6 +882,22 @@
     ]
   },
   {
+    "normalizedName": "corvus",
+    "displayName": "Corvus",
+    "albums": [
+      {
+        "name": "Ad Extremum",
+        "year": "2027",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
+    ]
+  },
+  {
     "normalizedName": "cru",
     "displayName": "Crü",
     "albums": [
@@ -1516,6 +1532,22 @@
     ],
     "tags": [
       "Hard Rock"
+    ]
+  },
+  {
+    "normalizedName": "elfenkotze",
+    "displayName": "Elfenkotze",
+    "albums": [
+      {
+        "name": "Langenfelder Heidenkeller Wahnsinn",
+        "year": "2026",
+        "genres": [
+          "Black Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal"
     ]
   },
   {
@@ -2734,12 +2766,21 @@
           "Epic Metal",
           "Atmospheric Black Metal"
         ]
+      },
+      {
+        "name": "Only in Steel Lies the Last Salvation",
+        "year": "2027",
+        "genres": [
+          "Atmospheric Metal",
+          "Epic Black Metal"
+        ]
       }
     ],
     "tags": [
       "Epic Black Metal",
       "Epic Metal",
-      "Atmospheric Black Metal"
+      "Atmospheric Black Metal",
+      "Atmospheric Metal"
     ]
   },
   {

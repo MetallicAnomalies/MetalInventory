@@ -3290,6 +3290,13 @@
           "Folk Rock",
           "Garage Rock"
         ]
+      },
+      {
+        "name": "From the Ashes",
+        "year": "2026",
+        "genres": [
+          "Heavy Metal"
+        ]
       }
     ],
     "tags": [
@@ -3297,7 +3304,8 @@
       "Progressive Rock",
       "Rock",
       "Folk Rock",
-      "Garage Rock"
+      "Garage Rock",
+      "Heavy Metal"
     ]
   },
   {

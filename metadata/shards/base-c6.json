@@ -2316,6 +2316,13 @@
         "genres": [
           "Raw Black Metal"
         ]
+      },
+      {
+        "name": "Nihil",
+        "year": "2026",
+        "genres": [
+          "Raw Black Metal"
+        ]
       }
     ],
     "tags": [
@@ -2878,6 +2885,24 @@
       "Pop",
       "Leftfield",
       "Breakbeat"
+    ]
+  },
+  {
+    "normalizedName": "monolithwithin",
+    "displayName": "Monolith Within",
+    "albums": [
+      {
+        "name": "Cold Tribunal",
+        "year": "2026",
+        "genres": [
+          "Symphonic Black Metal",
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Symphonic Black Metal",
+      "Death Metal"
     ]
   },
   {

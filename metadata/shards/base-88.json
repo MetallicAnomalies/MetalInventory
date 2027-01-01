@@ -2048,11 +2048,19 @@
           "Black Metal",
           "Punk"
         ]
+      },
+      {
+        "name": "God Complex",
+        "year": "2026",
+        "genres": [
+          "Atmospheric Black Metal"
+        ]
       }
     ],
     "tags": [
       "Black Metal",
-      "Punk"
+      "Punk",
+      "Atmospheric Black Metal"
     ]
   },
   {

@@ -2165,6 +2165,22 @@
     ]
   },
   {
+    "normalizedName": "ghouldozer",
+    "displayName": "Ghouldozer",
+    "albums": [
+      {
+        "name": "Killdozer",
+        "year": "2026",
+        "genres": [
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Death Metal"
+    ]
+  },
+  {
     "normalizedName": "gnaw",
     "displayName": "Gnaw",
     "albums": [
@@ -3037,6 +3053,24 @@
     ],
     "tags": [
       "Doom Metal"
+    ]
+  },
+  {
+    "normalizedName": "mortu",
+    "displayName": "MortU",
+    "albums": [
+      {
+        "name": "When I Finally Lay Down",
+        "year": "2026",
+        "genres": [
+          "Melodic Black Metal",
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Melodic Black Metal",
+      "Death Metal"
     ]
   },
   {

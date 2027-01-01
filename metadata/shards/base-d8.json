@@ -1654,6 +1654,22 @@
     ]
   },
   {
+    "normalizedName": "filthspectre",
+    "displayName": "Filthspectre",
+    "albums": [
+      {
+        "name": "Baptism",
+        "year": "2026",
+        "genres": [
+          "Death Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Death Metal"
+    ]
+  },
+  {
     "normalizedName": "freddocosmo",
     "displayName": "Freddo Cosmo",
     "albums": [
@@ -3417,6 +3433,24 @@
     ],
     "tags": [
       "Acoustic Pop"
+    ]
+  },
+  {
+    "normalizedName": "sauberung",
+    "displayName": "S.Ä.U.B.E.R.U.N.G.",
+    "albums": [
+      {
+        "name": "Gaskrieg",
+        "year": "2026",
+        "genres": [
+          "Black Metal",
+          "Grindcore"
+        ]
+      }
+    ],
+    "tags": [
+      "Black Metal",
+      "Grindcore"
     ]
   },
   {

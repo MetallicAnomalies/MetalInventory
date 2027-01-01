@@ -5299,6 +5299,15 @@
         "name": "…And God Said Nothing",
         "year": "2026",
         "genres": []
+      },
+      {
+        "name": "Fermata: A Terrible Realisation",
+        "year": "2027",
+        "genres": [
+          "Sludge Doom Metal",
+          "Doom",
+          "Post-Metal"
+        ]
       }
     ],
     "tags": [
@@ -5306,7 +5315,9 @@
       "Doom Metal",
       "Electronic",
       "Drone Metal",
-      "Alternative Metal"
+      "Alternative Metal",
+      "Sludge Doom Metal",
+      "Doom"
     ]
   },
   {
@@ -5404,6 +5415,22 @@
       "Electronic",
       "Art Rock",
       "Rock"
+    ]
+  },
+  {
+    "normalizedName": "thrashura",
+    "displayName": "Thrashura",
+    "albums": [
+      {
+        "name": "Thrashura",
+        "year": "2026",
+        "genres": [
+          "Heavy Metal"
+        ]
+      }
+    ],
+    "tags": [
+      "Heavy Metal"
     ]
   },
   {

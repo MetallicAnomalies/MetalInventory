@@ -1970,12 +1970,20 @@
         "genres": [
           "Thrash Metal"
         ]
+      },
+      {
+        "name": "Se escucha el Rock",
+        "year": "2026",
+        "genres": [
+          "Heavy Metal"
+        ]
       }
     ],
     "tags": [
       "Thrash Metal",
       "Death Metal",
-      "Industrial Metal"
+      "Industrial Metal",
+      "Heavy Metal"
     ]
   },
   {

@@ -3703,6 +3703,24 @@
     ]
   },
   {
+    "normalizedName": "orgusoxidosacravtr",
+    "displayName": "Orgus/Oxido/Sacra/VTR",
+    "albums": [
+      {
+        "name": "The Terror Years - Vol. 1",
+        "year": "2027",
+        "genres": [
+          "Heavy Metal",
+          "Hard Rock"
+        ]
+      }
+    ],
+    "tags": [
+      "Heavy Metal",
+      "Hard Rock"
+    ]
+  },
+  {
     "normalizedName": "panolepsia",
     "displayName": "Panolepsia",
     "albums": [
@@ -5328,6 +5346,26 @@
     "tags": [
       "Grindcore",
       "Death Metal"
+    ]
+  },
+  {
+    "normalizedName": "ванекtheбасист",
+    "displayName": "Ванёк the Басист",
+    "albums": [
+      {
+        "name": "От обороны к наступлению",
+        "year": "2026",
+        "genres": [
+          "Heavy Metal",
+          "Power Metal",
+          "Hard Rock"
+        ]
+      }
+    ],
+    "tags": [
+      "Heavy Metal",
+      "Power Metal",
+      "Hard Rock"
     ]
   }
 ]
